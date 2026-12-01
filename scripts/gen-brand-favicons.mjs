@@ -48,8 +48,12 @@ function syncFile(rel, next) {
 
 /** @param {number} size @param {boolean} transparent */
 function renderIcon(size, transparent) {
-  const width = size * 0.86
-  const height = width * mark.ratio
+  // The swallow's tight artwork bounds exclude the original SVG padding.
+  // Browser favicons use the full available width; home-screen tiles keep padding.
+  const viewBox = transparent ? '136 119 367 233' : mark.viewBox
+  const ratio = transparent ? 233 / 367 : mark.ratio
+  const width = size * (transparent ? 1 : 0.86)
+  const height = width * ratio
   const x = (size - width) / 2
   const y = (size - height) / 2
   const content = mark.xml
@@ -60,7 +64,7 @@ function renderIcon(size, transparent) {
   const svg =
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">` +
     (transparent ? '' : `<rect width="${size}" height="${size}" fill="#F0F6FF"/>`) +
-    `<svg x="${x}" y="${y}" width="${width}" height="${height}" viewBox="${mark.viewBox}">` +
+    `<svg x="${x}" y="${y}" width="${width}" height="${height}" viewBox="${viewBox}">` +
     content +
     '</svg></svg>'
   return Buffer.from(new Resvg(svg).render().asPng())
