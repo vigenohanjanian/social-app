@@ -31,6 +31,7 @@ const decorationListUrisOverride = process.env
 export const BRAND = {
   /** Display name used in page/tab titles and in-app brand text. */
   name: brand.name,
+  shortName: brand.shortName,
   web: {
     /**
      * First-party web hostnames (bare host, no scheme). A link to one of these
