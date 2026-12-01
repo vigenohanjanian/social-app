@@ -1,10 +1,10 @@
 /**
- * Amsky app-name localization.
+ * Sevagir app-name localization.
  *
  * Only replace the name when a message describes the local client UI.
  * Account hosting, account deletion, moderation, contact-data processing,
  * age verification, external downloads and legal documents remain attributed
- * to the actual provider. Amsky currently uses upstream services and does not
+ * to the actual provider. Sevagir currently uses upstream services and does not
  * operate these services independently.
  *
  * Lingui message IDs are shared across locales. Keep the allowlist explicit;
