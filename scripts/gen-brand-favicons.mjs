@@ -48,10 +48,9 @@ function syncFile(rel, next) {
 
 /** @param {number} size @param {boolean} transparent */
 function renderIcon(size, transparent) {
-  // The swallow's tight artwork bounds exclude the original SVG padding.
-  // Browser favicons use the full available width; home-screen tiles keep padding.
-  const viewBox = transparent ? '136 119 367 233' : mark.viewBox
-  const ratio = transparent ? 233 / 367 : mark.ratio
+  // Use the approved SVG canvas and optical alignment; never crop to the previous mark.
+  const viewBox = mark.viewBox
+  const ratio = mark.ratio
   const width = size * (transparent ? 1 : 0.86)
   const height = width * ratio
   const x = (size - width) / 2
