@@ -2538,3 +2538,1495 @@ msgstr "Պատասխանդ ուղարկվել է"
 
 msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
 msgstr "Հրապարակումներիդ շարքում դատարկ հրապարակումներ կան, որոնք բաց կթողնվեն։ Մնացածները կհրապարակվեն որպես շարք։"
+
+msgid "{0, plural, one {# follower} other {# followers}}"
+msgstr "{0, plural, one {# հետևորդ} other {# հետևորդ}}"
+
+msgid "{0, plural, one {# following} other {# following}}"
+msgstr "{0, plural, one {# հետևած հաշիվ} other {# հետևած հաշիվ}}"
+
+msgid "{0, plural, one {# new join request} other {# new join requests}}"
+msgstr "{0, plural, one {# միանալու նոր հարցում} other {# միանալու նոր հարցում}}"
+
+msgid "{0} added to chat"
+msgstr "{0}-ն ավելացվել է զրույցին"
+
+msgid "{0} and {1} added to chat"
+msgstr "{0}-ն և {1}-ն ավելացվել են զրույցին"
+
+msgid "{0} following"
+msgstr "Հետևում է {0} հաշվի"
+
+msgid "{0} tab, selected"
+msgstr "{0} ներդիրն ընտրված է"
+
+msgid "{0}, {1} and {memberCount, plural, one {# other} other {# others}} added to chat"
+msgstr "{0}-ն, {1}-ը և ևս {memberCount, plural, one {# օգտատեր} other {# օգտատեր}} ավելացվել են զրույցին"
+
+msgid "{0}+ requests"
+msgstr "{0}+ հարցում"
+
+msgid "{count, plural, =0 {No requests to join} one {# request to join} other {# requests to join}}"
+msgstr "{count, plural, =0 {Միանալու հարցումներ չկան} one {# միանալու հարցում} other {# միանալու հարցում}}"
+
+msgid "{count, plural, one {# mutual follower} other {# mutual followers}}"
+msgstr "{count, plural, one {# ընդհանուր հետևորդ} other {# ընդհանուր հետևորդ}}"
+
+msgid "{count, plural, one {# mutual} other {# mutuals}}"
+msgstr "{count, plural, one {# ընդհանուր հետևորդ} other {# ընդհանուր հետևորդ}}"
+
+msgid "{count, plural, one {# new join request} other {# new join requests}}"
+msgstr "{count, plural, one {# միանալու նոր հարցում} other {# միանալու նոր հարցում}}"
+
+msgid "{count, plural, one {# request} other {# requests}}"
+msgstr "{count, plural, one {# հարցում} other {# հարցում}}"
+
+msgid "{count, plural, other {#+ requests to join}}"
+msgstr "{count, plural, other {#+ միանալու հարցում}}"
+
+msgid "{following} following"
+msgstr "Հետևում է {following} հաշվի"
+
+msgid "{JOIN_REQUESTS_THRESHOLD}+ new join requests"
+msgstr "{JOIN_REQUESTS_THRESHOLD}+ միանալու նոր հարցում"
+
+msgctxt "Displayed when there are more than 20 requests to join a group chat"
+msgid "{JOIN_REQUESTS_THRESHOLD}+ new join requests"
+msgstr "{JOIN_REQUESTS_THRESHOLD}+ միանալու նոր հարցում"
+
+msgid "{length} out of {MAX_PRONOUNS} characters"
+msgstr "{length} նիշ՝ {MAX_PRONOUNS}-ից"
+
+msgid "{MAX_DESCRIPTION, plural, other {Bio is too long. The maximum number of characters is #.}}"
+msgstr "{MAX_DESCRIPTION, plural, other {Նկարագրությունը չափազանց երկար է։ Նիշերի առավելագույն քանակը # է։}}"
+
+msgid "{MAX_DISPLAY_NAME, plural, other {Name is too long. The maximum number of characters is #.}}"
+msgstr "{MAX_DISPLAY_NAME, plural, other {Անունը չափազանց երկար է։ Նիշերի առավելագույն քանակը # է։}}"
+
+msgid "{MAX_PRONOUNS, plural, other {Pronouns can be up to # characters.}}"
+msgstr "{MAX_PRONOUNS, plural, other {Դերանունները կարող են պարունակել առավելագույնը # նիշ։}}"
+
+msgid "{name} and {others, plural, one {# other} other {# others}} followed you"
+msgstr "{name}-ը և ևս {others, plural, one {# օգտատեր} other {# օգտատեր}} սկսել են հետևել քեզ"
+
+msgid "{name} and {others, plural, one {# other} other {# others}} liked your custom feed"
+msgstr "{name}-ը և ևս {others, plural, one {# օգտատեր} other {# օգտատեր}} հավանել են քո հատուկ լրահոսը"
+
+msgid "{name} and {others, plural, one {# other} other {# others}} liked your post"
+msgstr "{name}-ը և ևս {others, plural, one {# օգտատեր} other {# օգտատեր}} հավանել են հրապարակումդ"
+
+msgid "{name} and {others, plural, one {# other} other {# others}} liked your repost"
+msgstr "{name}-ը և ևս {others, plural, one {# օգտատեր} other {# օգտատեր}} հավանել են վերահրապարակումդ"
+
+msgid "{name} and {others, plural, one {# other} other {# others}} reposted your post"
+msgstr "{name}-ը և ևս {others, plural, one {# օգտատեր} other {# օգտատեր}} վերահրապարակել են հրապարակումդ"
+
+msgid "{name} and {others, plural, one {# other} other {# others}} reposted your repost"
+msgstr "{name}-ը և ևս {others, plural, one {# օգտատեր} other {# օգտատեր}} վերահրապարակել են վերահրապարակումդ"
+
+msgid "{name} and {secondName} followed you"
+msgstr "{name}-ը և {secondName}-ը սկսել են հետևել քեզ"
+
+msgid "{name} and {secondName} liked your custom feed"
+msgstr "{name}-ը և {secondName}-ը հավանել են քո հատուկ լրահոսը"
+
+msgid "{name} and {secondName} liked your post"
+msgstr "{name}-ը և {secondName}-ը հավանել են հրապարակումդ"
+
+msgid "{name} and {secondName} liked your repost"
+msgstr "{name}-ը և {secondName}-ը հավանել են վերահրապարակումդ"
+
+msgid "{name} and {secondName} reposted your post"
+msgstr "{name}-ը և {secondName}-ը վերահրապարակել են հրապարակումդ"
+
+msgid "{name} and {secondName} reposted your repost"
+msgstr "{name}-ը և {secondName}-ը վերահրապարակել են վերահրապարակումդ"
+
+msgid "{name} followed you back"
+msgstr "{name}-ը նույնպես սկսել է հետևել քեզ"
+
+msgid "{name} followed you back via starter pack {starterPackName}"
+msgstr "{name}-ը նույնպես սկսել է հետևել քեզ՝ {starterPackName} մեկնարկային հավաքածուի միջոցով"
+
+msgid "{name} liked your custom feed"
+msgstr "{name}-ը հավանել է քո հատուկ լրահոսը"
+
+msgid "{name} liked your post"
+msgstr "{name}-ը հավանել է հրապարակումդ"
+
+msgid "{name} liked your repost"
+msgstr "{name}-ը հավանել է վերահրապարակումդ"
+
+msgid "{name} removed their verification from your account"
+msgstr "{name}-ը հեռացրել է քո հաշվի հաստատումը"
+
+msgid "{name} reposted your post"
+msgstr "{name}-ը վերահրապարակել է հրապարակումդ"
+
+msgid "{name} reposted your repost"
+msgstr "{name}-ը վերահրապարակել է վերահրապարակումդ"
+
+msgid "{name} verified you"
+msgstr "{name}-ը հաստատել է հաշիվդ"
+
+msgid "{requestCount, plural, one {# request} other {# requests}}"
+msgstr "{requestCount, plural, one {# հարցում} other {# հարցում}}"
+
+msgid "{requestCount}+ requests"
+msgstr "{requestCount}+ հարցում"
+
+msgid "<0/> and <1/> followed you"
+msgstr "<0/> և <1/> օգտատերերը սկսել են հետևել քեզ"
+
+msgid "<0/> and <1/> liked your custom feed"
+msgstr "<0/> և <1/> օգտատերերը հավանել են քո հատուկ լրահոսը"
+
+msgid "<0/> and <1/> liked your post"
+msgstr "<0/> և <1/> օգտատերերը հավանել են հրապարակումդ"
+
+msgid "<0/> and <1/> liked your repost"
+msgstr "<0/> և <1/> օգտատերերը հավանել են վերահրապարակումդ"
+
+msgid "<0/> and <1/> reposted your post"
+msgstr "<0/> և <1/> օգտատերերը վերահրապարակել են հրապարակումդ"
+
+msgid "<0/> and <1/> reposted your repost"
+msgstr "<0/> և <1/> օգտատերերը վերահրապարակել են վերահրապարակումդ"
+
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> followed you"
+msgstr "<0/> և ևս <1>{others, plural, one {# օգտատեր} other {# օգտատեր}}</1> սկսել են հետևել քեզ"
+
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your custom feed"
+msgstr "<0/> և ևս <1>{others, plural, one {# օգտատեր} other {# օգտատեր}}</1> հավանել են քո հատուկ լրահոսը"
+
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your post"
+msgstr "<0/> և ևս <1>{others, plural, one {# օգտատեր} other {# օգտատեր}}</1> հավանել են հրապարակումդ"
+
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your repost"
+msgstr "<0/> և ևս <1>{others, plural, one {# օգտատեր} other {# օգտատեր}}</1> հավանել են վերահրապարակումդ"
+
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your post"
+msgstr "<0/> և ևս <1>{others, plural, one {# օգտատեր} other {# օգտատեր}}</1> վերահրապարակել են հրապարակումդ"
+
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your repost"
+msgstr "<0/> և ևս <1>{others, plural, one {# օգտատեր} other {# օգտատեր}}</1> վերահրապարակել են վերահրապարակումդ"
+
+msgid "<0/> followed you"
+msgstr "<0/> օգտատերը սկսել է հետևել քեզ"
+
+msgid "<0/> followed you back! 🎉"
+msgstr "<0/> օգտատերը նույնպես սկսել է հետևել քեզ։ 🎉"
+
+msgid "<0/> liked your custom feed"
+msgstr "<0/> օգտատերը հավանել է քո հատուկ լրահոսը"
+
+msgid "<0/> liked your post"
+msgstr "<0/> օգտատերը հավանել է հրապարակումդ"
+
+msgid "<0/> liked your repost"
+msgstr "<0/> օգտատերը հավանել է վերահրապարակումդ"
+
+msgid "<0/> removed their verification from your account"
+msgstr "<0/> օգտատերը հեռացրել է քո հաշվի հաստատումը"
+
+msgid "<0/> reposted your post"
+msgstr "<0/> օգտատերը վերահրապարակել է հրապարակումդ"
+
+msgid "<0/> reposted your repost"
+msgstr "<0/> օգտատերը վերահրապարակել է վերահրապարակումդ"
+
+msgid "<0/> signed up with your starter pack"
+msgstr "<0/> օգտատերը գրանցվել է քո մեկնարկային հավաքածուի միջոցով"
+
+msgid "<0/> verified you"
+msgstr "<0/> օգտատերը հաստատել է հաշիվդ"
+
+msgid "⚠Invalid Handle"
+msgstr "⚠ Անվավեր օգտանուն"
+
+msgid "A network error occurred. Please check your internet connection."
+msgstr "Ցանցային սխալ է տեղի ունեցել։ Ստուգիր համացանցային կապդ։"
+
+msgid "Accept"
+msgstr "Ընդունել"
+
+msgctxt "button"
+msgid "Accept"
+msgstr "Ընդունել"
+
+msgid "Accept chat request"
+msgstr "Ընդունել զրույցի հարցումը"
+
+msgid "Accept join request"
+msgstr "Ընդունել միանալու հարցումը"
+
+msgid "Accept Request"
+msgstr "Ընդունել հարցումը"
+
+msgctxt "toast"
+msgid "Account followed"
+msgstr "Սկսել ես հետևել հաշվին"
+
+msgctxt "toast"
+msgid "Account unblocked"
+msgstr "Հաշվի արգելափակումը չեղարկված է"
+
+msgctxt "toast"
+msgid "Account unfollowed"
+msgstr "Դադարել ես հետևել հաշվին"
+
+msgid "Add a user to this list"
+msgstr "Այս ցանկին ավելացնել օգտատեր"
+
+msgid "Add members"
+msgstr "Ավելացնել անդամներ"
+
+msgid "Add people"
+msgstr "Ավելացնել մարդկանց"
+
+msgid "Add pronouns"
+msgstr "Ավելացնել դերանուններ"
+
+msgid "Add to lists"
+msgstr "Ավելացնել ցանկերին"
+
+msgid "Add to Starter Packs"
+msgstr "Ավելացնել մեկնարկային հավաքածուներին"
+
+msgid "Added by {0}"
+msgstr "Ավելացրել է {0}-ը"
+
+msgid "Added by invite link"
+msgstr "Ավելացվել է հրավերի հղումով"
+
+msgid "Admin"
+msgstr "Ադմինիստրատոր"
+
+msgid "Allow direct messages from"
+msgstr "Թույլատրել անձնական հաղորդագրություններ հետևյալ անձանցից"
+
+msgid "Allow group chat invites from"
+msgstr "Թույլատրել խմբային զրույցների հրավերներ հետևյալ անձանցից"
+
+msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
+msgstr "Հրավերի հղումը մարդկանց թույլ է տալիս միանալ այս խմբային զրույցին՝ առանց ուղղակի ավելացվելու։ Դու ես որոշում, թե ով կարող է միանալ զրույցին։ Ցանկացած պահի կարող ես անջատել հղումը։"
+
+msgid "An issue occurred, please try again."
+msgstr "Խնդիր է առաջացել։ Կրկին փորձիր։"
+
+msgid "Anyone can join instantly"
+msgstr "Բոլորը կարող են անմիջապես միանալ"
+
+msgid "Anyone can request to join"
+msgstr "Բոլորը կարող են միանալու հարցում ուղարկել"
+
+msgid "Anyone who has it will no longer be able to join or request to join. You can always create a new one."
+msgstr "Հղումն ունեցողներն այլևս չեն կարողանա միանալ կամ միանալու հարցում ուղարկել։ Միշտ կարող ես նոր հղում ստեղծել։"
+
+msgid "Appeal submitted"
+msgstr "Բողոքարկումն ուղարկված է"
+
+msgctxt "toast"
+msgid "Appeal submitted"
+msgstr "Բողոքարկումն ուղարկված է"
+
+msgid "Appeal this decision"
+msgstr "Բողոքարկել այս որոշումը"
+
+msgid "Are you sure you want to discard your changes?"
+msgstr "Վստա՞հ ես, որ ցանկանում ես չեղարկել փոփոխություններդ։"
+
+msgid "Are you sure you want to leave {groupName}?"
+msgstr "Վստա՞հ ես, որ ցանկանում ես լքել {groupName} խումբը։"
+
+msgid "Are you sure you want to rescind your request to join {0}?"
+msgstr "Վստա՞հ ես, որ ցանկանում ես հետ կանչել {0} խմբին միանալու հարցումդ։"
+
+msgid "Back to Chats"
+msgstr "Վերադառնալ զրույցներին"
+
+msgid "Before you can accept this chat request, you must first verify your email."
+msgstr "Այս զրույցի հարցումն ընդունելուց առաջ պետք է հաստատես էլ․ փոստիդ հասցեն։"
+
+msgid "Before you can message another user, you must first verify your email."
+msgstr "Այլ օգտատիրոջը հաղորդագրություն ուղարկելուց առաջ պետք է հաստատես էլ․ փոստիդ հասցեն։"
+
+msgid "Block {displayName}"
+msgstr "Արգելափակել {displayName}-ին"
+
+msgid "Block accounts"
+msgstr "Արգելափակել հաշիվները"
+
+msgid "Block list"
+msgstr "Արգելափակել ցանկը"
+
+msgid "Block or report"
+msgstr "Արգելափակել կամ բողոքարկել"
+
+msgid "Block these accounts?"
+msgstr "Արգելափակե՞լ այս հաշիվները։"
+
+msgid "Blocking does not prevent this labeler from placing labels on your account."
+msgstr "Արգելափակումը չի խանգարում այս նշագրող ծառայությանը քո հաշվին նշումներ ավելացնել։"
+
+msgid "Blocking is public. Blocked accounts cannot reply in your threads, mention you, or otherwise interact with you."
+msgstr "Արգելափակումը հանրային է։ Արգելափակված հաշիվները չեն կարող պատասխանել քո հրապարակումներին, հիշատակել քեզ կամ այլ կերպ փոխգործակցել քեզ հետ։"
+
+msgid "Cancel reply"
+msgstr "Չեղարկել պատասխանը"
+
+msgctxt "toast"
+msgid "Chat deleted"
+msgstr "Զրույցը ջնջված է"
+
+msgid "Chat invite link no longer available"
+msgstr "Զրույցի հրավերի հղումն այլևս հասանելի չէ"
+
+msgid "Chat options"
+msgstr "Զրույցի ընտրանքներ"
+
+msgid "Chat requests"
+msgstr "Զրույցի հարցումներ"
+
+msgid "Chat Settings"
+msgstr "Զրույցների կարգավորումներ"
+
+msgid "Choose who can join this group chat and how."
+msgstr "Ընտրիր, թե ով և ինչպես կարող է միանալ այս խմբային զրույցին։"
+
+msgid "Click here to add people to this group chat"
+msgstr "Սեղմիր այստեղ՝ այս խմբային զրույցին մարդկանց ավելացնելու համար"
+
+msgid "Click here to create or manage an invite link for this group chat"
+msgstr "Սեղմիր այստեղ՝ այս խմբային զրույցի հրավերի հղումը ստեղծելու կամ կառավարելու համար"
+
+msgid "Click here to view the invite link for this group chat"
+msgstr "Սեղմիր այստեղ՝ այս խմբային զրույցի հրավերի հղումը դիտելու համար"
+
+msgid "Close banner"
+msgstr "Փակել վահանակը"
+
+msgid "Close the incoming requests banner"
+msgstr "Փակել մուտքային հարցումների վահանակը"
+
+msgid "Collapse list of users"
+msgstr "Ծալել օգտատերերի ցանկը"
+
+msgid "Collapses list of users"
+msgstr "Ծալում է օգտատերերի ցանկը"
+
+msgid "Conversation"
+msgstr "Զրույց"
+
+msgid "Conversation deleted"
+msgstr "Զրույցը ջնջված է"
+
+msgctxt "toast"
+msgid "Conversation deleted"
+msgstr "Զրույցը ջնջված է"
+
+msgid "Conversation not found."
+msgstr "Զրույցը չի գտնվել։"
+
+msgid "Copied!"
+msgstr "Պատճենված է։"
+
+msgid "Copy at:// URI"
+msgstr "Պատճենել at:// հասցեն"
+
+msgid "Copy DID"
+msgstr "Պատճենել DID նույնացուցիչը"
+
+msgid "Copy link to list"
+msgstr "Պատճենել ցանկի հղումը"
+
+msgid "Copy username"
+msgstr "Պատճենել օգտանունը"
+
+msgid "Could not fetch post"
+msgstr "Չհաջողվեց բեռնել հրապարակումը"
+
+msgid "Could not load list"
+msgstr "Չհաջողվեց բեռնել ցանկը"
+
+msgid "Couldn’t load more accounts, please try again"
+msgstr "Չհաջողվեց բեռնել այլ հաշիվներ։ Կրկին փորձիր։"
+
+msgid "Couldn’t load your links. Please try again."
+msgstr "Չհաջողվեց բեռնել հղումներդ։ Կրկին փորձիր։"
+
+msgid "Couldn’t load your links. Retry"
+msgstr "Չհաջողվեց բեռնել հղումներդ։ Կրկին փորձել"
+
+msgid "Couldn’t save your profile. Please try again."
+msgstr "Չհաջողվեց պահպանել անձնական էջդ։ Կրկին փորձիր։"
+
+msgid "Create or modify an invite link for this group chat"
+msgstr "Ստեղծել կամ փոփոխել այս խմբային զրույցի հրավերի հղումը"
+
+msgid "Created {0}"
+msgstr "Ստեղծվել է {0}"
+
+msgid "Delete chat"
+msgstr "Ջնջել զրույցը"
+
+msgid "Delete conversation"
+msgstr "Ջնջել զրույցը"
+
+msgid "Delete list"
+msgstr "Ջնջել ցանկը"
+
+msgid "Delete this list?"
+msgstr "Ջնջե՞լ այս ցանկը։"
+
+msgid "Deleted Account"
+msgstr "Ջնջված հաշիվ"
+
+msgid "Disable"
+msgstr "Անջատել"
+
+msgid "Disable link"
+msgstr "Անջատել հղումը"
+
+msgid "Disable this invite link?"
+msgstr "Անջատե՞լ հրավերի այս հղումը։"
+
+msgid "Discard changes?"
+msgstr "Չեղարկե՞լ փոփոխությունները։"
+
+msgctxt "Notifications section header"
+msgid "Earlier"
+msgstr "Ավելի վաղ"
+
+msgid "Edit group name"
+msgstr "Խմբագրել խմբի անունը"
+
+msgid "Edit invite link"
+msgstr "Խմբագրել հրավերի հղումը"
+
+msgctxt "button"
+msgid "Edit invite link"
+msgstr "Խմբագրել հրավերի հղումը"
+
+msgid "Edit link settings"
+msgstr "Խմբագրել հղման կարգավորումները"
+
+msgid "Edit list details"
+msgstr "Խմբագրել ցանկի տվյալները"
+
+msgid "Edit live status"
+msgstr "Խմբագրել ուղիղ եթերի կարգավիճակը"
+
+msgid "Edit name"
+msgstr "Խմբագրել անունը"
+
+msgid "Edit pronouns"
+msgstr "Խմբագրել դերանունները"
+
+msgid "Edit pronouns: {pronouns}"
+msgstr "Խմբագրել դերանունները՝ {pronouns}"
+
+msgid "Edit this group chat’s name"
+msgstr "Խմբագրել այս խմբային զրույցի անունը"
+
+msgid "End of feed"
+msgstr "Լրահոսի ավարտ"
+
+msgid "Everyone"
+msgstr "Բոլորը"
+
+msgctxt "allow group chat invites from"
+msgid "Everyone"
+msgstr "Բոլորը"
+
+msgctxt "allow messages from"
+msgid "Everyone"
+msgstr "Բոլորը"
+
+msgid "Expand list of users"
+msgstr "Բացել օգտատերերի ցանկը"
+
+msgid "Expands list of users"
+msgstr "Բացում է օգտատերերի ցանկը"
+
+msgid "Export my chat data"
+msgstr "Արտահանել իմ զրույցների տվյալները"
+
+msgctxt "toast"
+msgid "Failed to accept chat"
+msgstr "Չհաջողվեց ընդունել զրույցը"
+
+msgid "Failed to accept join request"
+msgstr "Չհաջողվեց ընդունել միանալու հարցումը"
+
+msgid "Failed to create conversation"
+msgstr "Չհաջողվեց ստեղծել զրույցը"
+
+msgid "Failed to create invite link"
+msgstr "Չհաջողվեց ստեղծել հրավերի հղումը"
+
+msgctxt "toast"
+msgid "Failed to delete chat"
+msgstr "Չհաջողվեց ջնջել զրույցը"
+
+msgid "Failed to disable invite link"
+msgstr "Չհաջողվեց անջատել հրավերի հղումը"
+
+msgid "Failed to edit group chat name"
+msgstr "Չհաջողվեց խմբագրել խմբային զրույցի անունը"
+
+msgid "Failed to edit invite link"
+msgstr "Չհաջողվեց խմբագրել հրավերի հղումը"
+
+msgid "Failed to enable invite link"
+msgstr "Չհաջողվեց միացնել հրավերի հղումը"
+
+msgctxt "toast"
+msgid "Failed to leave group chat"
+msgstr "Չհաջողվեց լքել խմբային զրույցը"
+
+msgid "Failed to load conversations"
+msgstr "Չհաջողվեց բեռնել զրույցները"
+
+msgid "Failed to load notification settings."
+msgstr "Չհաջողվեց բեռնել ծանուցումների կարգավորումները։"
+
+msgid "Failed to load past messages"
+msgstr "Չհաջողվեց բեռնել նախորդ հաղորդագրությունները"
+
+msgid "Failed to lock group chat"
+msgstr "Չհաջողվեց կողպել խմբային զրույցը"
+
+msgid "Failed to mute group chat"
+msgstr "Չհաջողվեց լռեցնել խմբային զրույցը"
+
+msgid "Failed to reject join request"
+msgstr "Չհաջողվեց մերժել միանալու հարցումը"
+
+msgid "Failed to remove group chat member"
+msgstr "Չհաջողվեց հեռացնել խմբային զրույցի անդամին"
+
+msgid "Failed to rescind your request. Please try again."
+msgstr "Չհաջողվեց հետ կանչել հարցումդ։ Կրկին փորձիր։"
+
+msgid "Failed to submit appeal, please try again."
+msgstr "Չհաջողվեց ուղարկել բողոքարկումը։ Կրկին փորձիր։"
+
+msgid "Failed to unlock group chat"
+msgstr "Չհաջողվեց ապակողպել խմբային զրույցը"
+
+msgid "Failed to unpin list"
+msgstr "Չհաջողվեց ապամրացնել ցանկը"
+
+msgid "Failed to update settings"
+msgstr "Չհաջողվեց թարմացնել կարգավորումները"
+
+msgid "Feed by {handle}"
+msgstr "Լրահոսի հեղինակ՝ {handle}"
+
+msgid "Find friends"
+msgstr "Գտնել ընկերներ"
+
+msgid "Find some friends to start getting notifications!"
+msgstr "Գտիր ընկերներ՝ ծանուցումներ ստանալու համար։"
+
+msgid "Follow {displayName}"
+msgstr "Հետևել {displayName}-ին"
+
+msgid "Follow account"
+msgstr "Հետևել հաշվին"
+
+msgctxt "Notifications section header"
+msgid "Followed you"
+msgstr "Սկսել է հետևել քեզ"
+
+msgid "Followers you know"
+msgstr "Քեզ ծանոթ հետևորդներ"
+
+msgid "Following {0}"
+msgstr "Հետևում ես {0}-ին"
+
+msgid "Following {displayName}"
+msgstr "Հետևում ես {displayName}-ին"
+
+msgid "Following {name}"
+msgstr "Հետևում ես {name}-ին"
+
+msgid "Follows you"
+msgstr "Հետևում է քեզ"
+
+msgid "Frontpage"
+msgstr "Գլխավոր էջ"
+
+msgid "Generate invite link"
+msgstr "Ստեղծել հրավերի հղում"
+
+msgid "Generate new invite link"
+msgstr "Ստեղծել հրավերի նոր հղում"
+
+msgid "Generate new link"
+msgstr "Ստեղծել նոր հղում"
+
+msgid "Go Back"
+msgstr "Վերադառնալ"
+
+msgid "Go live"
+msgstr "Սկսել ուղիղ եթեր"
+
+msgid "Go live (disabled)"
+msgstr "Սկսել ուղիղ եթեր (անհասանելի)"
+
+msgid "Go to {name}’s profile"
+msgstr "Անցնել {name}-ի անձնական էջ"
+
+msgid "Go to conversation with {0}"
+msgstr "Անցնել {0}-ի հետ զրույցին"
+
+msgid "Go to the group chat named \"{chatName}\""
+msgstr "Անցնել «{chatName}» խմբային զրույցին"
+
+msgid "Go to user’s profile"
+msgstr "Անցնել օգտատիրոջ անձնական էջ"
+
+msgid "Got it"
+msgstr "Հասկացա"
+
+msgid "Group chat"
+msgstr "Խմբային զրույց"
+
+msgid "Group chat invite link dialog"
+msgstr "Խմբային զրույցի հրավերի հղման պատուհան"
+
+msgctxt "toast"
+msgid "Group chat locked"
+msgstr "Խմբային զրույցը կողպված է"
+
+msgctxt "toast"
+msgid "Group chat muted"
+msgstr "Խմբային զրույցը լռեցված է"
+
+msgctxt "toast"
+msgid "Group chat name updated"
+msgstr "Խմբային զրույցի անունը թարմացվել է"
+
+msgid "Group chat settings"
+msgstr "Խմբային զրույցի կարգավորումներ"
+
+msgctxt "toast"
+msgid "Group chat unlocked"
+msgstr "Խմբային զրույցն ապակողպված է"
+
+msgctxt "toast"
+msgid "Group chat unmuted"
+msgstr "Խմբային զրույցի լռեցումը չեղարկված է"
+
+msgid "Group chats are only available to users 18 and over."
+msgstr "Խմբային զրույցները հասանելի են միայն 18 և ավելի տարեկան օգտատերերին։"
+
+msgid "Group chats can only have a maximum of {0, plural, other {# people}}."
+msgstr "Խմբային զրույցները կարող են ունենալ առավելագույնը {0, plural, other {# անդամ}}։"
+
+msgid "Group name"
+msgstr "Խմբի անուն"
+
+msgid "Group name is too long. {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {The maximum number of characters is #.}}"
+msgstr "Խմբի անունը չափազանց երկար է։ {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {Նիշերի առավելագույն քանակը # է։}}"
+
+msgid "Hidden post"
+msgstr "Թաքցված հրապարակում"
+
+msgid "Hide reposts in feeds"
+msgstr "Թաքցնել վերահրապարակումները լրահոսերում"
+
+msgid "Hmmmm, we couldn't load that moderation service."
+msgstr "Չհաջողվեց բեռնել բովանդակության վերահսկման այս ծառայությունը։"
+
+msgid "If you delete this list, you won't be able to recover it."
+msgstr "Եթե ջնջես այս ցանկը, չես կարողանա վերականգնել այն։"
+
+msgid "in reply to a blocked post"
+msgstr "ի պատասխան արգելափակված հրապարակման"
+
+msgid "in reply to a deleted post"
+msgstr "ի պատասխան ջնջված հրապարակման"
+
+msgid "in reply to you: {previewNode}"
+msgstr "ի պատասխան քեզ՝ {previewNode}"
+
+msgid "Inbox empty"
+msgstr "Մուտքային հաղորդագրություններ չկան"
+
+msgid "Inbox zero!"
+msgstr "Մուտքային հաղորդագրություններ չկան։"
+
+msgid "Invalid rescind request."
+msgstr "Հարցումը հետ կանչելիս սխալ է տեղի ունեցել։"
+
+msgid "Invite link"
+msgstr "Հրավերի հղում"
+
+msgctxt "profile invite"
+msgid "Invite link"
+msgstr "Հրավերի հղում"
+
+msgid "Invite link disabled"
+msgstr "Հրավերի հղումն անջատված է"
+
+msgid "Invited"
+msgstr "Հրավիրված է"
+
+msgid "Join request rescinded."
+msgstr "Միանալու հարցումը հետ է կանչվել։"
+
+msgid "Learn more"
+msgstr "Իմանալ ավելին"
+
+msgctxt "english-only-resource"
+msgid "Learn more"
+msgstr "Իմանալ ավելին"
+
+msgid "Leave"
+msgstr "Լքել"
+
+msgctxt "Button"
+msgid "Leave"
+msgstr "Լքել"
+
+msgid "Leave chat"
+msgstr "Լքել զրույցը"
+
+msgid "Leave group chat"
+msgstr "Լքել խմբային զրույցը"
+
+msgid "Leave this group chat"
+msgstr "Լքել այս խմբային զրույցը"
+
+msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
+msgstr "Այս զրույցը լքելու դեպքում այն վերջնականապես կկողպվի, և չես կարողանա կրկին միանալ։"
+
+msgid "Like this labeler"
+msgstr "Հավանել այս նշագրող ծառայությունը"
+
+msgid "Link to {domain}"
+msgstr "Հղում դեպի {domain}"
+
+msgid "Links"
+msgstr "Հղումներ"
+
+msgctxt "toast"
+msgid "List blocked"
+msgstr "Ցանկն արգելափակված է"
+
+msgid "List by <0/>"
+msgstr "Ցանկի հեղինակ՝ <0/>"
+
+msgid "List by you"
+msgstr "Քո ստեղծած ցանկը"
+
+msgctxt "toast"
+msgid "List deleted"
+msgstr "Ցանկը ջնջված է"
+
+msgid "List Hidden"
+msgstr "Ցանկը թաքցված է"
+
+msgctxt "toast"
+msgid "List muted"
+msgstr "Ցանկը լռեցված է"
+
+msgctxt "toast"
+msgid "List unblocked"
+msgstr "Ցանկի արգելափակումը չեղարկված է"
+
+msgctxt "toast"
+msgid "List unmuted"
+msgstr "Ցանկի լռեցումը չեղարկված է"
+
+msgid "Load new notifications"
+msgstr "Բեռնել նոր ծանուցումները"
+
+msgctxt "placeholder"
+msgid "Loading chat…"
+msgstr "Զրույցը բեռնվում է…"
+
+msgid "Loads more people into this list"
+msgstr "Բեռնում է այս ցանկի այլ օգտատերերի"
+
+msgid "Lock"
+msgstr "Կողպել"
+
+msgid "Lock group chat"
+msgstr "Կողպել խմբային զրույցը"
+
+msgid "Lock group chat?"
+msgstr "Կողպե՞լ խմբային զրույցը։"
+
+msgid "Lock this group chat"
+msgstr "Կողպել այս խմբային զրույցը"
+
+msgid "Locked"
+msgstr "Կողպված է"
+
+msgid "Marked all as read"
+msgstr "Բոլորը նշվել են որպես կարդացված"
+
+msgid "Members"
+msgstr "Անդամներ"
+
+msgid "Members can still read chat history but can’t send new messages."
+msgstr "Անդամները կարող են կարդալ զրույցի պատմությունը, բայց չեն կարող նոր հաղորդագրություններ ուղարկել։"
+
+msgctxt "action"
+msgid "Message"
+msgstr "Հաղորդագրություն"
+
+msgctxt "description"
+msgid "Message"
+msgstr "Հաղորդագրություն"
+
+msgid "Message {displayName}"
+msgstr "Հաղորդագրություն ուղարկել {displayName}-ին"
+
+msgid "Message deleted"
+msgstr "Հաղորդագրությունը ջնջված է"
+
+msgctxt "toast"
+msgid "Message deleted"
+msgstr "Հաղորդագրությունը ջնջված է"
+
+msgid "Message input field"
+msgstr "Հաղորդագրության մուտքագրման դաշտ"
+
+msgid "Message is too long ({graphemeCount}/{MAX_DM_GRAPHEME_LENGTH})"
+msgstr "Հաղորդագրությունը չափազանց երկար է ({graphemeCount}/{MAX_DM_GRAPHEME_LENGTH})"
+
+msgid "Moderation list by <0/>"
+msgstr "Բովանդակության վերահսկման ցանկի հեղինակ՝ <0/>"
+
+msgid "Moderation list by you"
+msgstr "Քո ստեղծած բովանդակության վերահսկման ցանկը"
+
+msgid "Mute accounts"
+msgstr "Լռեցնել հաշիվները"
+
+msgid "Mute list"
+msgstr "Լռեցնել ցանկը"
+
+msgid "Mute these accounts?"
+msgstr "Լռեցնե՞լ այս հաշիվները։"
+
+msgid "Mute this group chat"
+msgstr "Լռեցնել այս խմբային զրույցը"
+
+msgid "Muted"
+msgstr "Լռեցված է"
+
+msgid "Muting is private. Muted accounts can interact with you, but you will not see their posts or receive notifications from them."
+msgstr "Լռեցումը գաղտնի է։ Լռեցված հաշիվները կարող են փոխգործակցել քեզ հետ, սակայն դու չես տեսնի նրանց հրապարակումները և նրանցից ծանուցումներ չես ստանա։"
+
+msgid "Name"
+msgstr "Անուն"
+
+msgid "New chat"
+msgstr "Նոր զրույց"
+
+msgid "New chat with {0}"
+msgstr "Նոր զրույց {0}-ի հետ"
+
+msgid "New chat with {0} and {1}"
+msgstr "Նոր զրույց {0}-ի և {1}-ի հետ"
+
+msgid "New chat with {0}, {1}, and {memberCount, plural, one {{memberCount} more} other {{memberCount} more}}."
+msgstr "Նոր զրույց {0}-ի, {1}-ի և ևս {memberCount, plural, one {{memberCount} օգտատիրոջ} other {{memberCount} օգտատիրոջ}} հետ։"
+
+msgid "New message requests"
+msgstr "Հաղորդագրությունների նոր հարցումներ"
+
+msgid "New messages"
+msgstr "Նոր հաղորդագրություններ"
+
+msgid "New posts from {name} and {others, plural, one {# other} other {# others}}"
+msgstr "Նոր հրապարակումներ {name}-ից և ևս {others, plural, one {# օգտատիրոջից} other {# օգտատիրոջից}}"
+
+msgid "New posts from {name} and {secondName}"
+msgstr "Նոր հրապարակումներ {name}-ից և {secondName}-ից"
+
+msgid "New posts from <0/> and <1/>"
+msgstr "Նոր հրապարակումներ <0/> և <1/> օգտատերերից"
+
+msgid "New posts from <0/> and <1>{others, plural, one {# other} other {# others}}</1>"
+msgstr "Նոր հրապարակումներ <0/> օգտատիրոջից և ևս <1>{others, plural, one {# օգտատիրոջից} other {# օգտատիրոջից}}</1>"
+
+msgid "New reply from {name}"
+msgstr "Նոր պատասխան {name}-ից"
+
+msgid "New reply from <0/>"
+msgstr "Նոր պատասխան <0/> օգտատիրոջից"
+
+msgid "No followers to show yet"
+msgstr "Դեռ ցուցադրելու հետևորդներ չկան"
+
+msgid "No followers yet"
+msgstr "Դեռ հետևորդներ չկան"
+
+msgid "No longer following {0}"
+msgstr "Այլևս չես հետևում {0}-ին"
+
+msgid "No longer following {name}"
+msgstr "Այլևս չես հետևում {name}-ին"
+
+msgid "No messages yet"
+msgstr "Դեռ հաղորդագրություններ չկան"
+
+msgid "No notifications from people you follow yet"
+msgstr "Դեռ ծանուցումներ չկան այն մարդկանցից, որոնց հետևում ես"
+
+msgid "No notifications yet"
+msgstr "Դեռ ծանուցումներ չկան"
+
+msgctxt "allow group chat invites from"
+msgid "No one"
+msgstr "Ոչ ոք"
+
+msgctxt "allow messages from"
+msgid "No one"
+msgstr "Ոչ ոք"
+
+msgctxt "enable for"
+msgid "No one"
+msgstr "Ոչ ոք"
+
+msgid "No one can send messages"
+msgstr "Ոչ ոք չի կարող հաղորդագրություններ ուղարկել"
+
+msgid "No posts here"
+msgstr "Այստեղ հրապարակումներ չկան"
+
+msgid "No posts yet"
+msgstr "Դեռ հրապարակումներ չկան"
+
+msgid "No replies to show yet"
+msgstr "Դեռ ցուցադրելու պատասխաններ չկան"
+
+msgid "Note about sharing"
+msgstr "Նշում կիսվելու վերաբերյալ"
+
+msgid "Notification sounds"
+msgstr "Ծանուցումների ձայներ"
+
+msgid "Only admins can accept join requests."
+msgstr "Միանալու հարցումները կարող են ընդունել միայն ադմինիստրատորները։"
+
+msgid "Only admins can reject join requests."
+msgstr "Միանալու հարցումները կարող են մերժել միայն ադմինիստրատորները։"
+
+msgid "Only people {0} follows can join."
+msgstr "Կարող են միանալ միայն այն մարդիկ, որոնց հետևում է {0}-ը։"
+
+msgid "Open chat member options for {displayName}"
+msgstr "Բացել {displayName} անդամի ընտրանքները"
+
+msgid "Open conversation options"
+msgstr "Բացել զրույցի ընտրանքները"
+
+msgid "Opt out of Starter Pack"
+msgstr "Դուրս գալ մեկնարկային հավաքածուից"
+
+msgid "Opt out of this Starter Pack?"
+msgstr "Դո՞ւրս գալ այս մեկնարկային հավաքածուից։"
+
+msgid "Opt-out undone"
+msgstr "Դուրս գալը չեղարկված է"
+
+msgid "Opted out of Starter Pack"
+msgstr "Դուրս ես եկել մեկնարկային հավաքածուից"
+
+msgid "People {ownerName} follows can join instantly"
+msgstr "Մարդիկ, որոնց հետևում է {ownerName}-ը, կարող են անմիջապես միանալ"
+
+msgid "People {ownerName} follows can request to join"
+msgstr "Մարդիկ, որոնց հետևում է {ownerName}-ը, կարող են միանալու հարցում ուղարկել"
+
+msgid "People I follow can join instantly"
+msgstr "Մարդիկ, որոնց հետևում եմ, կարող են անմիջապես միանալ"
+
+msgid "People I follow can request to join"
+msgstr "Մարդիկ, որոնց հետևում եմ, կարող են միանալու հարցում ուղարկել"
+
+msgid "Pin to home"
+msgstr "Ամրացնել գլխավոր էջում"
+
+msgid "Pinned to your feeds"
+msgstr "Ամրացված է քո լրահոսերում"
+
+msgid "Please explain why you think your chats were incorrectly disabled"
+msgstr "Բացատրիր, թե ինչու ես կարծում, որ զրույցներդ սխալմամբ են անջատվել"
+
+msgctxt "notifications tab"
+msgid "Post alerts"
+msgstr "Հրապարակումների ծանուցումներ"
+
+msgid "Post link"
+msgstr "Հրապարակման հղում"
+
+msgid "Post with media"
+msgstr "Մեդիա պարունակող հրապարակում"
+
+msgid "Press to attempt reconnection"
+msgstr "Սեղմիր՝ կրկին միանալու համար"
+
+msgid "Profile banner placeholder"
+msgstr "Անձնական էջի շապիկի տեղապահ"
+
+msgctxt "toast"
+msgid "Profile updated"
+msgstr "Անձնական էջը թարմացվել է"
+
+msgid "Pronouns"
+msgstr "Դերանուններ"
+
+msgid "Re-enable invite link"
+msgstr "Կրկին միացնել հրավերի հղումը"
+
+msgid "Re-enable link"
+msgstr "Կրկին միացնել հղումը"
+
+msgid "Reconnect"
+msgstr "Կրկին միանալ"
+
+msgid "Reject"
+msgstr "Մերժել"
+
+msgctxt "button"
+msgid "Reject"
+msgstr "Մերժել"
+
+msgid "Reject chat request"
+msgstr "Մերժել զրույցի հարցումը"
+
+msgid "Reject join request"
+msgstr "Մերժել միանալու հարցումը"
+
+msgid "Reload conversations"
+msgstr "Կրկին բեռնել զրույցները"
+
+msgid "Reload links and discard link changes"
+msgstr "Կրկին բեռնել հղումները և չեղարկել դրանց փոփոխությունները"
+
+msgid "Remove {displayName} from this group chat"
+msgstr "Հեռացնել {displayName}-ին այս խմբային զրույցից"
+
+msgid "Remove {displayName}?"
+msgstr "Հեռացնե՞լ {displayName}-ին։"
+
+msgid "Remove embed"
+msgstr "Հեռացնել ներկառուցված բովանդակությունը"
+
+msgid "Remove from chat"
+msgstr "Հեռացնել զրույցից"
+
+msgid "Remove pronouns"
+msgstr "Հեռացնել դերանունները"
+
+msgid "Remove verification"
+msgstr "Հեռացնել հաստատումը"
+
+msgid "replied to a blocked post"
+msgstr "պատասխանել է արգելափակված հրապարակման"
+
+msgid "replied to a deleted post"
+msgstr "պատասխանել է ջնջված հրապարակման"
+
+msgid "replied to you: {previewNode}"
+msgstr "պատասխանել է քեզ՝ {previewNode}"
+
+msgid "Report a link"
+msgstr "Բողոքարկել հղումը"
+
+msgid "Report account"
+msgstr "Բողոքարկել հաշիվը"
+
+msgid "Report conversation"
+msgstr "Բողոքարկել զրույցը"
+
+msgid "Report list"
+msgstr "Բողոքարկել ցանկը"
+
+msgid "Report this group chat"
+msgstr "Բողոքարկել այս խմբային զրույցը"
+
+msgctxt "toast"
+msgid "Reposts will be hidden in feeds"
+msgstr "Վերահրապարակումները կթաքցվեն լրահոսերում"
+
+msgctxt "toast"
+msgid "Reposts will be shown in feeds"
+msgstr "Վերահրապարակումները կցուցադրվեն լրահոսերում"
+
+msgid "Request approved."
+msgstr "Հարցումը հաստատված է։"
+
+msgid "Request rejected."
+msgstr "Հարցումը մերժված է։"
+
+msgid "Requests"
+msgstr "Հարցումներ"
+
+msgid "Requests to join"
+msgstr "Միանալու հարցումներ"
+
+msgid "Rescind request"
+msgstr "Հետ կանչել հարցումը"
+
+msgid "Rescind request to join group chat"
+msgstr "Հետ կանչել խմբային զրույցին միանալու հարցումը"
+
+msgid "Retry loading links"
+msgstr "Կրկին փորձել բեռնել հղումները"
+
+msgid "Returns to previous page"
+msgstr "Վերադարձնում է նախորդ էջ"
+
+msgid "Say hello!"
+msgstr "Ողջունիր։"
+
+msgid "Say hi to someone"
+msgstr "Ողջունիր որևէ մեկին"
+
+msgid "Scroll left"
+msgstr "Ոլորել ձախ"
+
+msgid "Scroll right"
+msgstr "Ոլորել աջ"
+
+msgid "Scroll to top"
+msgstr "Ոլորել վերև"
+
+msgid "Search @{0}'s posts"
+msgstr "Որոնել @{0}-ի հրապարակումներում"
+
+msgid "Search my posts"
+msgstr "Որոնել իմ հրապարակումներում"
+
+msgid "Search..."
+msgstr "Որոնել..."
+
+msgid "See suggested accounts"
+msgstr "Դիտել առաջարկվող հաշիվները"
+
+msgid "Select {0} tab"
+msgstr "Ընտրել {0} ներդիրը"
+
+msgid "Settings for notifications for new message requests"
+msgstr "Հաղորդագրությունների նոր հարցումների ծանուցումների կարգավորումներ"
+
+msgid "Settings for notifications for new messages"
+msgstr "Նոր հաղորդագրությունների ծանուցումների կարգավորումներ"
+
+msgid "Share anyway"
+msgstr "Այնուամենայնիվ կիսվել"
+
+msgid "Show reposts in feeds"
+msgstr "Ցուցադրել վերահրապարակումները լրահոսերում"
+
+msgid "Shows {0} notifications"
+msgstr "Ցուցադրում է {0} ծանուցում"
+
+msgid "Sign in to accept invite."
+msgstr "Մուտք գործիր՝ հրավերն ընդունելու համար։"
+
+msgid "Sign in to request access to this group chat."
+msgstr "Մուտք գործիր՝ այս խմբային զրույցին միանալու հարցում ուղարկելու համար։"
+
+msgid "Something went wrong, please try again."
+msgstr "Ինչ-որ բան սխալ է տեղի ունեցել։ Կրկին փորձիր։"
+
+msgid "Start adding people"
+msgstr "Սկսել մարդկանց ավելացնել"
+
+msgid "Start adding people!"
+msgstr "Սկսիր մարդկանց ավելացնել։"
+
+msgid "Starter pack by {handle}"
+msgstr "Մեկնարկային հավաքածուի հեղինակ՝ {handle}"
+
+msgid "Starter Pack by <0/>"
+msgstr "Մեկնարկային հավաքածուի հեղինակ՝ <0/>"
+
+msgid "Starter Pack by you"
+msgstr "Քո ստեղծած մեկնարկային հավաքածուն"
+
+msgid "Submit"
+msgstr "Ուղարկել"
+
+msgid "Subscribe"
+msgstr "Բաժանորդագրվել"
+
+msgid "Subscribe to @{0} to use these labels:"
+msgstr "Բաժանորդագրվիր @{0}-ին՝ այս նշումներն օգտագործելու համար։"
+
+msgid "Subscribe to Labeler"
+msgstr "Բաժանորդագրվել նշագրող ծառայությանը"
+
+msgid "Subscribe to this labeler"
+msgstr "Բաժանորդագրվել այս նշագրող ծառայությանը"
+
+msgid "Subscribe to this list"
+msgstr "Բաժանորդագրվել այս ցանկին"
+
+msgid "Tell us a bit about yourself"
+msgstr "Մի փոքր պատմիր քո մասին"
+
+msgid "Text input field"
+msgstr "Տեքստի մուտքագրման դաշտ"
+
+msgid "The account will be able to interact with you after unblocking."
+msgstr "Արգելափակումը չեղարկելուց հետո հաշիվը կկարողանա փոխգործակցել քեզ հետ։"
+
+msgid "The member limit has been reached."
+msgstr "Անդամների առավելագույն քանակը լրացել է։"
+
+msgid "There is no invite link for this group chat."
+msgstr "Այս խմբային զրույցի համար հրավերի հղում չկա։"
+
+msgid "There was a problem with your internet connection, please try again"
+msgstr "Համացանցային կապի խնդիր է առաջացել։ Կրկին փորձիր։"
+
+msgid "There was an issue fetching notifications. Tap here to try again."
+msgstr "Ծանուցումները բեռնելիս խնդիր է առաջացել։ Սեղմիր այստեղ՝ կրկին փորձելու համար։"
+
+msgid "There was an issue. Please check your internet connection and try again."
+msgstr "Խնդիր է առաջացել։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "They won’t be able to rejoin unless you invite them again."
+msgstr "Նրանք չեն կարողանա կրկին միանալ, եթե նորից չհրավիրես նրանց։"
+
+msgid "This chat has ended"
+msgstr "Այս զրույցն ավարտվել է"
+
+msgid "This chat is locked"
+msgstr "Այս զրույցը կողպված է"
+
+msgid "This chat is locked by a moderation action"
+msgstr "Այս զրույցը կողպվել է բովանդակության վերահսկման արդյունքում"
+
+msgid "This chat was disconnected"
+msgstr "Այս զրույցն անջատվել է"
+
+msgid "This conversation is with a deleted or a deactivated account. Press for options"
+msgstr "Այս զրույցը ջնջված կամ ապաակտիվացված հաշվի հետ է։ Սեղմիր՝ ընտրանքները տեսնելու համար։"
+
+msgid "This list is empty."
+msgstr "Այս ցանկը դատարկ է։"
+
+msgid "This message is hidden"
+msgstr "Այս հաղորդագրությունը թաքցված է"
+
+msgid "This profile is only visible to logged-in users."
+msgstr "Այս անձնական էջը տեսանելի է միայն մուտք գործած օգտատերերին։"
+
+msgid "This profile is only visible to logged-in users. It won't be visible to people who aren't signed in."
+msgstr "Այս անձնական էջը տեսանելի է միայն մուտք գործած օգտատերերին։ Մյուսները չեն կարող տեսնել այն։"
+
+msgid "This screen is only available for group conversations."
+msgstr "Այս էջը հասանելի է միայն խմբային զրույցների համար։"
+
+msgid "This user doesn't have any followers."
+msgstr "Այս օգտատերը հետևորդներ չունի։"
+
+msgid "This user isn't following anyone."
+msgstr "Այս օգտատերը որևէ մեկին չի հետևում։"
+
+msgid "Today"
+msgstr "Այսօր"
+
+msgctxt "Notifications section header"
+msgid "Today"
+msgstr "Այսօր"
+
+msgid "Unable to fetch join requests."
+msgstr "Չհաջողվեց բեռնել միանալու հարցումները։"
+
+msgid "Unblock"
+msgstr "Չեղարկել արգելափակումը"
+
+msgctxt "action"
+msgid "Unblock"
+msgstr "Չեղարկել արգելափակումը"
+
+msgid "Unblock {displayName}"
+msgstr "Չեղարկել {displayName}-ի արգելափակումը"
+
+msgid "Unblock account"
+msgstr "Չեղարկել հաշվի արգելափակումը"
+
+msgid "Unblock Account?"
+msgstr "Չեղարկե՞լ հաշվի արգելափակումը։"
+
+msgid "Unblock list"
+msgstr "Չեղարկել ցանկի արգելափակումը"
+
+msgid "Undo opt-out"
+msgstr "Չեղարկել դուրս գալը"
+
+msgid "Undo opt-out from Starter Pack"
+msgstr "Չեղարկել մեկնարկային հավաքածուից դուրս գալը"
+
+msgid "Undo opt-out?"
+msgstr "Չեղարկե՞լ դուրս գալը։"
+
+msgid "Unfollow {0}"
+msgstr "Դադարել հետևել {0}-ին"
+
+msgid "Unfollow account"
+msgstr "Դադարել հետևել հաշվին"
+
+msgid "Unlock chat"
+msgstr "Ապակողպել զրույցը"
+
+msgid "Unlock this group chat"
+msgstr "Ապակողպել այս խմբային զրույցը"
+
+msgid "Unmute list"
+msgstr "Չեղարկել ցանկի լռեցումը"
+
+msgid "Unmute this group chat"
+msgstr "Չեղարկել այս խմբային զրույցի լռեցումը"
+
+msgid "Unpin"
+msgstr "Ապամրացնել"
+
+msgid "Unpin moderation list"
+msgstr "Ապամրացնել բովանդակության վերահսկման ցանկը"
+
+msgid "Unpinned from your feeds"
+msgstr "Ապամրացվել է քո լրահոսերից"
+
+msgid "Unpinned list"
+msgstr "Ապամրացված ցանկ"
+
+msgid "Unsubscribe"
+msgstr "Չեղարկել բաժանորդագրությունը"
+
+msgid "Unsubscribe from this labeler"
+msgstr "Չեղարկել այս նշագրող ծառայության բաժանորդագրությունը"
+
+msgid "Update invite link"
+msgstr "Թարմացնել հրավերի հղումը"
+
+msgid "Verify account"
+msgstr "Հաստատել հաշիվը"
+
+msgid "View {0}'s avatar"
+msgstr "Դիտել {0}-ի անձնական նկարը"
+
+msgid "View {0}’s profile"
+msgstr "Դիտել {0}-ի անձնական էջը"
+
+msgid "View {displayName}’s profile"
+msgstr "Դիտել {displayName}-ի անձնական էջը"
+
+msgid "View all"
+msgstr "Դիտել բոլորը"
+
+msgid "View all followers"
+msgstr "Դիտել բոլոր հետևորդներին"
+
+msgid "View all new posts"
+msgstr "Դիտել բոլոր նոր հրապարակումները"
+
+msgid "View all new posts from {name}"
+msgstr "Դիտել {name}-ի բոլոր նոր հրապարակումները"
+
+msgid "View all posts {name} liked"
+msgstr "Դիտել {name}-ի հավանած բոլոր հրապարակումները"
+
+msgid "View all posts {name} reposted"
+msgstr "Դիտել {name}-ի բոլոր վերահրապարակումները"
+
+msgid "View all reposts {name} liked"
+msgstr "Դիտել {name}-ի հավանած բոլոր վերահրապարակումները"
+
+msgid "View all reposts {name} reposted"
+msgstr "Դիտել {name}-ի վերահրապարակած բոլոր վերահրապարակումները"
+
+msgid "View blocked user's profile"
+msgstr "Դիտել արգելափակված օգտատիրոջ անձնական էջը"
+
+msgid "View incoming group chat requests"
+msgstr "Դիտել խմբային զրույցների մուտքային հարցումները"
+
+msgid "View incoming requests"
+msgstr "Դիտել մուտքային հարցումները"
+
+msgid "View incoming requests to join this group chat"
+msgstr "Դիտել այս խմբային զրույցին միանալու մուտքային հարցումները"
+
+msgid "View profile banner"
+msgstr "Դիտել անձնական էջի շապիկը"
+
+msgid "View the avatar"
+msgstr "Դիտել անձնական նկարը"
+
+msgid "View the invite link for this group chat"
+msgstr "Դիտել այս խմբային զրույցի հրավերի հղումը"
+
+msgid "Visit the {0} frontpage"
+msgstr "Այցելել {0}-ի գլխավոր էջը"
+
+msgid "We couldn't load this conversation"
+msgstr "Չհաջողվեց բեռնել այս զրույցը"
+
+msgid "We couldn’t load this conversation’s join requests"
+msgstr "Չհաջողվեց բեռնել այս զրույցին միանալու հարցումները"
+
+msgid "We couldn’t load this conversation’s settings"
+msgstr "Չհաջողվեց բեռնել այս զրույցի կարգավորումները"
+
+msgid "Who can join this group chat and how"
+msgstr "Ով և ինչպես կարող է միանալ այս խմբային զրույցին"
+
+msgid "Whoops!"
+msgstr "Վա՜յ։"
+
+msgid "Wrong kind of conversation"
+msgstr "Զրույցի սխալ տեսակ"
+
+msgid "You are not following anyone yet"
+msgstr "Դեռ որևէ մեկին չես հետևում"
+
+msgid "You are verified. You will lose your verification status if you change your display name. <0>Learn more.</0>"
+msgstr "Հաշիվդ հաստատված է։ Անունդ փոխելու դեպքում կկորցնես հաստատված կարգավիճակդ։ <0>Իմանալ ավելին։</0>"
+
+msgid "You can continue ongoing conversations regardless of which setting you choose."
+msgstr "Կարող ես շարունակել ընթացիկ զրույցները՝ անկախ ընտրված կարգավորումից։"
+
+msgid "You don't follow any users who follow @{name}."
+msgstr "Դու չես հետևում որևէ օգտատիրոջ, որը հետևում է @{name}-ին։"
+
+msgid "You requested to join"
+msgstr "Միանալու հարցում ես ուղարկել"
+
+msgid "You will be eligible to appear in this Starter Pack again."
+msgstr "Կկարողանաս կրկին ներառվել այս մեկնարկային հավաքածուում։"
+
+msgid "You will no longer appear in this Starter Pack. The creator will be able to see that you've opted out and remove you if they wish."
+msgstr "Այլևս չես ցուցադրվի այս մեկնարկային հավաքածուում։ Հեղինակը կտեսնի, որ դուրս ես եկել, և ցանկության դեպքում կարող է հեռացնել քեզ։"
+
+msgid "You won’t be able to rejoin unless you’re invited."
+msgstr "Չես կարողանա կրկին միանալ առանց հրավերի։"
+
+msgid "Your chats have been disabled"
+msgstr "Զրույցներդ անջատված են"
+
+msgid "Your links changed in another app. Reload your links to continue."
+msgstr "Հղումներդ փոփոխվել են այլ հավելվածում։ Շարունակելու համար կրկին բեռնիր դրանք։"
+
+msgid "Your name, avatar, the name of the group chat, and the number of members will be visible to everyone."
+msgstr "Անունդ, անձնական նկարդ, խմբային զրույցի անունը և անդամների քանակը տեսանելի կլինեն բոլորին։"
+
+msgid "Your other profile changes will be kept."
+msgstr "Անձնական էջիդ մյուս փոփոխությունները կպահպանվեն։"
+
+msgid "Your pronouns show next to your handle on your profile."
+msgstr "Դերանուններդ անձնական էջում ցուցադրվում են օգտանվանդ կողքին։"
