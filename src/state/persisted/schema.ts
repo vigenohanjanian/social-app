@@ -2,8 +2,8 @@ import {isDidString} from '@atproto/lex'
 import {PlatformInfo} from '@bsky.app/expo-bluesky-swiss-army'
 import {z} from 'zod'
 
-import {deviceLanguageCodes, deviceLocales} from '#/locale/deviceLocales'
-import {findSupportedAppLanguage} from '#/locale/helpers'
+import {deviceLanguageCodes} from '#/locale/deviceLocales'
+import {AppLanguage} from '#/locale/languages'
 import {logger} from '#/logger'
 
 const externalEmbedOptions = ['show', 'hide'] as const
@@ -203,11 +203,8 @@ export const defaults: Schema = {
     postLanguageHistory: (deviceLanguageCodes || [])
       .concat(['en', 'ja', 'pt', 'de'])
       .slice(0, 6),
-    // try full language tag first, then fallback to language code
-    appLanguage: findSupportedAppLanguage([
-      deviceLocales.at(0)?.languageTag,
-      deviceLanguageCodes[0],
-    ]),
+    // Amsky starts in Armenian; explicit user language choices are persisted.
+    appLanguage: AppLanguage.hy,
   },
   requireAltTextEnabled: false,
   largeAltBadgeEnabled: false,

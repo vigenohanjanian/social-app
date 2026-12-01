@@ -5,7 +5,6 @@ jest.mock('#/locale/deviceLocales', () => ({
   deviceLanguageCodes: ['en'],
   deviceLocales: [{languageTag: 'en'}],
 }))
-jest.mock('#/locale/helpers', () => ({findSupportedAppLanguage: () => 'en'}))
 
 it('accepts obsolete seasonal data without discarding sessions or preferences', () => {
   const account = {
@@ -30,4 +29,17 @@ it('accepts obsolete seasonal data without discarding sessions or preferences', 
   expect(restored?.colorMode).toBe('light')
   expect(restored?.accentColor).toBe('blue')
   expect(tryStringify(restored!)).toBeDefined()
+})
+
+it('defaults the app language to Armenian regardless of the device language', () => {
+  expect(defaults.languagePrefs.appLanguage).toBe('hy')
+  expect(defaults.languagePrefs.postLanguage).toBe('en')
+})
+
+it('preserves an explicitly saved app language', () => {
+  const saved = {
+    ...defaults,
+    languagePrefs: {...defaults.languagePrefs, appLanguage: 'ru'},
+  }
+  expect(tryParse(JSON.stringify(saved))?.languagePrefs.appLanguage).toBe('ru')
 })
