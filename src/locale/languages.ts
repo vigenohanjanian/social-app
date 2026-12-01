@@ -96,7 +96,6 @@ export const APP_LANGUAGES: AppLanguageConfig[] = [
   {code2: AppLanguage.ru, name: 'русский – Russian'},
   {code2: AppLanguage.sv, name: 'svenska – Swedish'},
   {code2: AppLanguage.th, name: 'ภาษาไทย – Thai'},
-  {code2: AppLanguage.tr, name: 'Türkçe – Turkish'},
   {code2: AppLanguage.uk, name: 'українська – Ukrainian'},
   {code2: AppLanguage.vi, name: 'Tiếng Việt – Vietnamese'},
   {code2: AppLanguage.zh_CN, name: '简体中文 – Simplified Chinese'},

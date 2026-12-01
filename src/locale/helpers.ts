@@ -264,8 +264,6 @@ export function sanitizeAppLanguageSetting(appLanguage: string): AppLanguage {
         return AppLanguage.sv
       case 'th':
         return AppLanguage.th
-      case 'tr':
-        return AppLanguage.tr
       case 'uk':
         return AppLanguage.uk
       case 'vi':
@@ -312,7 +310,9 @@ export function fixLegacyLanguageCode(code: string | null): string | null {
  * If no match, returns `en`.
  */
 export function findSupportedAppLanguage(languageTags: (string | undefined)[]) {
-  const supported = new Set(Object.values(AppLanguage))
+  const supported = new Set(
+    Object.values(AppLanguage).filter(lang => lang !== AppLanguage.tr),
+  )
   for (const tag of languageTags) {
     if (!tag) continue
     if (supported.has(tag as AppLanguage)) {
