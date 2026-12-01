@@ -1,96 +1,38 @@
 // @ts-check
 /**
- * Brand favicon generator (white-label).
- *
- * Regenerates the web/SSR favicon set + the Safari pinned-tab mask from ONE
- * master square icon. To rebrand the favicons: replace MASTER with your tile
- * (a square, full-bleed PNG; 1024x1024 recommended) and run
- * `pnpm brand:gen-favicons`. Native app icons + the dynamic-icon set are NOT
- * touched here - Expo fans those out from app.config.js separately.
- *
- * Uses @expo/image-utils (already an Expo dependency; backend is bundled
- * jimp-compact) rather than `sharp`, so it needs no extra install and runs
- * cross-platform. It prints a "consider installing sharp" notice - harmless.
- *
- * Rounded corners: browsers render a favicon's PNG literally (no auto-rounding,
- * unlike iOS home-screen icons), so the rounded-tile look has to be baked into
- * the browser favicons here. apple-touch-icon is the exception - iOS applies its
- * own squircle mask and wants a full-bleed opaque square - so it is left square.
- *
- * The Safari pinned-tab is a monochrome silhouette of the wordmark, generated
- * from the brand logo (brand-logo.generated.json / assets/brand/mark.svg, no
- * raster step); Safari tints it via the
- * <link rel="mask-icon" color="..."> attribute that the web codegen sets from
- * the brand accent.
- *
- *   node scripts/gen-brand-favicons.mjs
- *   node scripts/gen-brand-favicons.mjs --check
+ * Generate web icons from the brand SVG, not from the native app icon.
+ * Run pnpm brand:gen-favicons after changing the mark.
  */
 import {existsSync, readFileSync, writeFileSync} from 'node:fs'
-import {createRequire} from 'node:module'
 import {dirname, join, resolve} from 'node:path'
 import {fileURLToPath} from 'node:url'
-
-const require = createRequire(import.meta.url)
-const {generateImageAsync} = require('@expo/image-utils')
-const Jimp = require('jimp-compact')
+import {Resvg} from '@resvg/resvg-js'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const check = process.argv.includes('--check')
 const drift = []
 
-/** The one master image. Replace this file (or repoint) to rebrand favicons. */
-const MASTER = join(root, 'assets/app-icons/ios_icon_default_next.png')
+const brand = JSON.parse(
+  readFileSync(join(root, 'src/config/brand.json'), 'utf8'),
+)
+const logos = JSON.parse(
+  readFileSync(join(root, 'src/config/brand-logo.generated.json'), 'utf8'),
+)
+const accent = brand.colors.accents[brand.colors.defaultAccent]
+const mark = logos.mark
 
-/** Corner radius as a fraction of icon size (0 = square, 0.5 = circle). */
-const CORNER_RADIUS_RATIO = 0.35
-
-/** [output path relative to repo root, square size in px, round corners?]. */
+/** @type {Array<[string, number, boolean]>} */
 const PNG_TARGETS = [
   ['bskyweb/static/favicon-16x16.png', 16, true],
   ['bskyweb/static/favicon-32x32.png', 32, true],
   ['bskyweb/static/favicon.png', 48, true],
-  // apple-touch-icon: iOS masks it itself and wants a full-bleed opaque square.
   ['bskyweb/static/apple-touch-icon.png', 180, false],
   ['bskyweb/embedr-static/favicon-16x16.png', 16, true],
   ['bskyweb/embedr-static/favicon-32x32.png', 32, true],
   ['bskyweb/embedr-static/favicon.png', 48, true],
-  // Expo web favicon source; Expo downscales it for the web tab icon.
   ['assets/favicon.png', 512, true],
+  ['assets/brand/web-icon.png', 1024, false],
 ]
-
-/**
- * Punch anti-aliased rounded corners into a square RGBA PNG buffer. Multiplies
- * each pixel's alpha by its coverage of the rounded rect (1px feather at the
- * arc edge), so the corners outside the radius become transparent.
- * @param {Buffer} buf
- * @param {number} size
- * @returns {Promise<Buffer>}
- */
-async function roundCorners(buf, size) {
-  const img = await Jimp.read(buf)
-  const {data, width, height} = img.bitmap
-  const r = size * CORNER_RADIUS_RATIO
-  for (let y = 0; y < height; y++) {
-    for (let x = 0; x < width; x++) {
-      const px = x + 0.5
-      const py = y + 0.5
-      // Nearest point on the inset rect whose corners are arc centers; in edge
-      // and center regions dx or dy is 0, so dist is 0 and coverage is 1.
-      const cx = Math.min(Math.max(px, r), width - r)
-      const cy = Math.min(Math.max(py, r), height - r)
-      const dx = px - cx
-      const dy = py - cy
-      const dist = Math.sqrt(dx * dx + dy * dy)
-      const coverage = Math.min(Math.max(r - dist + 0.5, 0), 1)
-      if (coverage < 1) {
-        const idx = (y * width + x) * 4
-        data[idx + 3] = Math.round(data[idx + 3] * coverage)
-      }
-    }
-  }
-  return img.getBufferAsync(Jimp.MIME_PNG)
-}
 
 /** @param {string} rel @param {Buffer} next */
 function syncFile(rel, next) {
@@ -104,49 +46,39 @@ function syncFile(rel, next) {
   }
 }
 
-async function main() {
-  for (const [rel, size, round] of PNG_TARGETS) {
-    const {source} = await generateImageAsync(
-      {},
-      {
-        src: MASTER,
-        name: rel.split('/').pop(),
-        width: size,
-        height: size,
-        // master is a full-bleed square tile -> straight square downscale
-        resizeMode: 'cover',
-      },
-    )
-    const out = round ? await roundCorners(source, size) : source
-    syncFile(rel, out)
-    if (!check) {
-      console.log(`  ${rel}  ${size}x${size}${round ? '  (rounded)' : ''}`)
-    }
-  }
-
-  const logo = JSON.parse(
-    readFileSync(join(root, 'src/config/brand-logo.generated.json'), 'utf8'),
-  )
-  // Monochrome silhouette: the mark SVG with its fills stripped (paths default
-  // to black), which Safari then tints via the <link rel="mask-icon"> colour.
-  const safari = logo.mark.xml.replace(/\sfill="[^"]*"/g, '') + '\n'
-  const safariPath = 'bskyweb/static/safari-pinned-tab.svg'
-  syncFile(safariPath, Buffer.from(safari))
-  if (!check) {
-    console.log(`  ${safariPath}  (monochrome wordmark mask)`)
-    console.log(`\nDone. Master: ${MASTER.replace(root + '/', '')}`)
-  }
-
-  if (check && drift.length) {
-    console.error(
-      `\nbrand favicons out of sync:\n  ${drift.join('\n  ')}\n\nRun: pnpm brand:gen-favicons`,
-    )
-    process.exit(1)
-  }
-  if (check) console.log('brand favicons in sync')
+/** @param {number} size @param {boolean} round */
+function renderIcon(size, round) {
+  const width = size * 0.86
+  const height = width * mark.ratio
+  const x = (size - width) / 2
+  const y = (size - height) / 2
+  const content = mark.xml
+    .replace(/^<svg\b[^>]*>/i, '')
+    .replace(/<\/svg>\s*$/i, '')
+    .replace(/theme:([A-Za-z0-9_]+)/g, (_, key) => accent[key] ?? accent.primary_500)
+    .replace(/currentColor/g, accent.primary_500)
+  const radius = round ? size * 0.23 : 0
+  const svg =
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">` +
+    `<rect width="${size}" height="${size}" rx="${radius}" fill="#F0F6FF"/>` +
+    `<svg x="${x}" y="${y}" width="${width}" height="${height}" viewBox="${mark.viewBox}">` +
+    content +
+    '</svg></svg>'
+  return Buffer.from(new Resvg(svg).render().asPng())
 }
 
-main().catch(err => {
-  console.error(err)
+for (const [rel, size, round] of PNG_TARGETS) {
+  syncFile(rel, renderIcon(size, round))
+  if (!check) console.log(`  ${rel}  ${size}x${size}`)
+}
+
+const safari = mark.xml.replace(/\sfill="[^"]*"/g, '') + '\n'
+syncFile('bskyweb/static/safari-pinned-tab.svg', Buffer.from(safari))
+
+if (check && drift.length) {
+  console.error(
+    `\nbrand favicons out of sync:\n  ${drift.join('\n  ')}\n\nRun: pnpm brand:gen-favicons`,
+  )
   process.exit(1)
-})
+}
+if (check) console.log('brand favicons in sync')

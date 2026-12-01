@@ -89,11 +89,9 @@ module.exports = function (_config) {
       runtimeVersion: {
         policy: 'appVersion',
       },
-      // mu mark. On web this is the source for the PWA / apple-touch-icon
-      // (iOS "Add to Home Screen"); ios_icon_default_next.png is the mu
-      // full-bleed tile. Native build uses the .icon files (ios.icon below) -
-      // that rebrand is a separate pass.
-      icon: './assets/app-icons/ios_icon_default_next.png',
+      // Web PWA and home-screen icon, generated from the Amsky brand SVG.
+      // The platform-specific native icons are configured separately below.
+      icon: './assets/brand/web-icon.png',
       userInterfaceStyle: 'automatic',
       primaryColor: BRAND_ACCENT.primary_500,
       ios: {
