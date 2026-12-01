@@ -43,6 +43,7 @@ import {LoadingPlaceholder} from '#/view/com/util/LoadingPlaceholder'
 import {PressableWithHover} from '#/view/com/util/PressableWithHover'
 import {UserAvatar} from '#/view/com/util/UserAvatar'
 import {NavSignupCard} from '#/view/shell/NavSignupCard'
+import {LogoHero} from '#/view/icons/LogoHero'
 import {
   atoms as a,
   native,
@@ -104,9 +105,11 @@ import {
   CENTER_COLUMN_OFFSET,
   CENTER_COLUMN_WIDTH,
 } from '#/components/Layout/const'
+import {Link} from '#/components/Link'
 import * as Menu from '#/components/Menu'
 import * as Prompt from '#/components/Prompt'
 import {Text} from '#/components/Typography'
+import {BRAND} from '#/config/brand'
 import {useAgeAssurance} from '#/ageAssurance'
 import {useAnalytics} from '#/analytics'
 import {type Events} from '#/analytics/metrics/types'
@@ -181,6 +184,11 @@ function ProfileCard({minimal}: {minimal: boolean}) {
                     a.flex_row,
                     {gap: 6},
                     !minimal && [a.pl_lg, a.pr_md],
+                    IS_WEB && !minimal && {
+                      borderRadius: 12,
+                      paddingHorizontal: 8,
+                      paddingVertical: 6,
+                    },
                   ]}>
                   <View
                     style={[
@@ -191,7 +199,7 @@ function ProfileCard({minimal}: {minimal: boolean}) {
                       ],
                       a.relative,
                       a.z_10,
-                      active && {
+                      IS_NATIVE && active && {
                         transform: [
                           {scale: !minimal ? 2 / 3 : 0.8},
                           {translateX: !minimal ? -22 : 0},
@@ -200,7 +208,7 @@ function ProfileCard({minimal}: {minimal: boolean}) {
                     ]}>
                     <UserAvatar
                       avatar={profile.avatar}
-                      size={LARGE_ELEMENT_SIZE}
+                      size={IS_WEB && !minimal ? 38 : LARGE_ELEMENT_SIZE}
                       type={profile?.associated?.labeler ? 'labeler' : 'user'}
                       live={live}
                     />
@@ -213,8 +221,8 @@ function ProfileCard({minimal}: {minimal: boolean}) {
                           a.transition_opacity,
                           !active && a.transition_delay_50ms,
                           {
-                            marginLeft: tokens.space.xl * -1,
-                            opacity: active ? 1 : 0,
+                            marginLeft: IS_WEB ? 0 : tokens.space.xl * -1,
+                            opacity: IS_WEB || active ? 1 : 0,
                           },
                         ]}>
                         <Text
@@ -240,7 +248,7 @@ function ProfileCard({minimal}: {minimal: boolean}) {
                         style={[
                           t.atoms.text_contrast_medium,
                           a.transition_opacity,
-                          {opacity: active ? 1 : 0},
+                          {opacity: IS_WEB || active ? 1 : 0},
                         ]}
                         size="sm"
                       />
@@ -516,8 +524,8 @@ function NavItem({
     [navigation, href, isCurrent, ax, navItem, onNavigateTab, tab],
   )
 
-  const Icon =
-    isSelected || (!IS_NATIVE && isRelated) ? icons.active : icons.inactive
+  const visuallySelected = isSelected || (!IS_NATIVE && isRelated)
+  const Icon = visuallySelected ? icons.active : icons.inactive
 
   return (
     <PressableWithHover
@@ -529,8 +537,19 @@ function NavItem({
         a.gap_sm,
         a.outline_inset_1,
         a.transition_color,
+        IS_WEB && {
+          borderRadius: 12,
+          minHeight: 44,
+          paddingVertical: 10,
+          gap: 10,
+        },
+        IS_WEB && visuallySelected && {backgroundColor: t.palette.primary_50},
       ]}
-      hoverStyle={t.atoms.bg_contrast_25}
+      hoverStyle={
+        IS_WEB && visuallySelected
+          ? {backgroundColor: t.palette.primary_100}
+          : t.atoms.bg_contrast_25
+      }
       // @ts-expect-error the function signature differs on web -prf
       onPress={onPressWrapped}
       href={href}
@@ -549,7 +568,14 @@ function NavItem({
           },
           a.z_10,
         ]}>
-        <Icon aria-hidden={true} width={NAV_ICON_WIDTH} style={t.atoms.text} />
+        <Icon
+          aria-hidden={true}
+          width={IS_WEB ? 24 : NAV_ICON_WIDTH}
+          style={[
+            t.atoms.text,
+            IS_WEB && visuallySelected && {color: t.palette.primary_600},
+          ]}
+        />
         {typeof count === 'string' && count ? (
           <View
             style={[
@@ -605,7 +631,14 @@ function NavItem({
         ) : null}
       </View>
       {!minimal && (
-        <Text style={[a.text_xl, isSelected ? a.font_bold : a.font_normal]}>
+        <Text
+          numberOfLines={IS_WEB ? 2 : undefined}
+          style={[
+            IS_WEB ? a.text_md : a.text_xl,
+            visuallySelected ? a.font_bold : a.font_normal,
+            IS_WEB && a.flex_1,
+            IS_WEB && visuallySelected && {color: t.palette.primary_600},
+          ]}>
           {label}
         </Text>
       )}
@@ -728,6 +761,24 @@ export function DesktopLeftNav({
 
   const content = (
     <>
+      {IS_WEB && hasSession && (
+        <Link
+          to="/"
+          action="navigate"
+          label={`${BRAND.name} — ${l`Home`}`}
+          style={[
+            a.flex_row,
+            a.align_center,
+            a.gap_sm,
+            a.mb_lg,
+            leftNavMinimal ? a.justify_center : a.px_sm,
+          ]}>
+          <LogoHero width={32} />
+          {!leftNavMinimal && (
+            <Text style={[a.text_2xl, a.font_bold]}>{BRAND.name}</Text>
+          )}
+        </Link>
+      )}
       {hasSession ? (
         <ProfileCard minimal={leftNavMinimal} />
       ) : !leftNavMinimal ? (
