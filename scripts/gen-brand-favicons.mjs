@@ -46,8 +46,8 @@ function syncFile(rel, next) {
   }
 }
 
-/** @param {number} size @param {boolean} round */
-function renderIcon(size, round) {
+/** @param {number} size @param {boolean} transparent */
+function renderIcon(size, transparent) {
   const width = size * 0.86
   const height = width * mark.ratio
   const x = (size - width) / 2
@@ -57,18 +57,17 @@ function renderIcon(size, round) {
     .replace(/<\/svg>\s*$/i, '')
     .replace(/theme:([A-Za-z0-9_]+)/g, (_, key) => accent[key] ?? accent.primary_500)
     .replace(/currentColor/g, accent.primary_500)
-  const radius = round ? size * 0.23 : 0
   const svg =
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">` +
-    `<rect width="${size}" height="${size}" rx="${radius}" fill="#F0F6FF"/>` +
+    (transparent ? '' : `<rect width="${size}" height="${size}" fill="#F0F6FF"/>`) +
     `<svg x="${x}" y="${y}" width="${width}" height="${height}" viewBox="${mark.viewBox}">` +
     content +
     '</svg></svg>'
   return Buffer.from(new Resvg(svg).render().asPng())
 }
 
-for (const [rel, size, round] of PNG_TARGETS) {
-  syncFile(rel, renderIcon(size, round))
+for (const [rel, size, transparent] of PNG_TARGETS) {
+  syncFile(rel, renderIcon(size, transparent))
   if (!check) console.log(`  ${rel}  ${size}x${size}`)
 }
 
