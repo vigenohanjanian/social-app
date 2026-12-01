@@ -1097,3 +1097,1444 @@ msgstr "Անձնական էջիդ լուսանկարը"
 
 msgid "Your username and password will be shared with <0>{host}</0>. If you don’t recognize this provider, double-check your username."
 msgstr "Օգտանունդ և գաղտնաբառդ կփոխանցվեն <0>{host}</0> մատակարարին։ Եթե չես ճանաչում այս մատակարարին, կրկին ստուգիր օգտանունդ։"
+
+msgctxt "Indicates a post has been edited"
+msgid "· Edited"
+msgstr "· Խմբագրված"
+
+msgid "Accept this language suggestion"
+msgstr "Ընդունել լեզվի այս առաջարկը"
+
+msgctxt "toast"
+msgid "Account blocked"
+msgstr "Հաշիվն արգելափակված է"
+
+msgctxt "toast"
+msgid "Account muted"
+msgstr "Հաշվի հրապարակումները լռեցված են"
+
+msgctxt "toast"
+msgid "Account unmuted"
+msgstr "Հաշվի լռեցումը չեղարկված է"
+
+msgid "Add a content warning"
+msgstr "Ավելացնել բովանդակության զգուշացում"
+
+msgid "Add alt text"
+msgstr "Ավելացնել այլընտրանքային տեքստ"
+
+msgid "Add alt text (optional)"
+msgstr "Ավելացնել այլընտրանքային տեքստ (ըստ ցանկության)"
+
+msgid "Add another account"
+msgstr "Ավելացնել այլ հաշիվ"
+
+msgid "Add another post"
+msgstr "Ավելացնել ևս մեկ հրապարակում"
+
+msgid "Add another post to thread"
+msgstr "Շարքին ավելացնել ևս մեկ հրապարակում"
+
+msgid "Add another search filter"
+msgstr "Ավելացնել որոնման ևս մեկ զտիչ"
+
+msgid "Add filter"
+msgstr "Ավելացնել զտիչ"
+
+msgid "Add media to post"
+msgstr "Հրապարակմանն ավելացնել մեդիա"
+
+msgid "Add recommended feeds"
+msgstr "Ավելացնել առաջարկվող լրահոսերը"
+
+msgid "Add this feed to your feeds"
+msgstr "Ավելացնել այս լրահոսը քո լրահոսերին"
+
+msgid "Add to saved posts"
+msgstr "Ավելացնել պահպանված հրապարակումներին"
+
+msgid "Added to saved posts"
+msgstr "Ավելացվել է պահպանված հրապարակումներին"
+
+msgid "Adult"
+msgstr "Մեծահասակների համար"
+
+msgid "Adult Content"
+msgstr "Մեծահասակների համար նախատեսված բովանդակություն"
+
+msgid "Adult Content labels"
+msgstr "Մեծահասակների համար նախատեսված բովանդակության նշումներ"
+
+msgid "All of these words"
+msgstr "Այս բոլոր բառերը"
+
+msgid "Alt text"
+msgstr "Այլընտրանքային տեքստ"
+
+msgid "Alt text describes images for blind and low-vision users, and helps give context to everyone."
+msgstr "Այլընտրանքային տեքստը նկարագրում է պատկերները կույր և թույլ տեսողություն ունեցող օգտատերերի համար և օգնում է բոլորին հասկանալ դրանց բովանդակությունը։"
+
+msgid "An error occurred"
+msgstr "Սխալ է տեղի ունեցել"
+
+msgid "An error occurred while compressing the video."
+msgstr "Տեսանյութը սեղմելիս սխալ է տեղի ունեցել։"
+
+msgid "An error occurred while loading the video. Please try again later."
+msgstr "Տեսանյութը բեռնելիս սխալ է տեղի ունեցել։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "An error occurred while loading the video. Please try again."
+msgstr "Տեսանյութը բեռնելիս սխալ է տեղի ունեցել։ Կրկին փորձիր։"
+
+msgid "An error occurred while uploading the video. {message}"
+msgstr "Տեսանյութը վերբեռնելիս սխալ է տեղի ունեցել։ {message}"
+
+msgid "An error occurred while uploading the video. Please check your internet connection and try again."
+msgstr "Տեսանյութը վերբեռնելիս սխալ է տեղի ունեցել։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "Animated GIF"
+msgstr "Շարժապատկեր (GIF)"
+
+msgid "Any date"
+msgstr "Ցանկացած ամսաթիվ"
+
+msgid "Anyone can interact"
+msgstr "Բոլորը կարող են փոխգործակցել"
+
+msgid "Archived from {0}"
+msgstr "Արխիվացված է {0}-ից"
+
+msgid "Archived post"
+msgstr "Արխիվացված հրապարակում"
+
+msgid "Are you sure you want to remove this from your feeds?"
+msgstr "Վստա՞հ ես, որ ցանկանում ես հեռացնել սա քո լրահոսերից։"
+
+msgid "Are you sure you'd like to discard this post?"
+msgstr "Վստա՞հ ես, որ ցանկանում ես չեղարկել այս հրապարակումը։"
+
+msgid "Author"
+msgstr "Հեղինակ"
+
+msgid "Blocked"
+msgstr "Արգելափակված"
+
+msgid "Browse custom feeds"
+msgstr "Դիտել հատուկ լրահոսերը"
+
+msgid "Browse more accounts"
+msgstr "Դիտել ավելի շատ հաշիվներ"
+
+msgid "Browse more feeds on the Explore page"
+msgstr "Դիտել այլ լրահոսեր «Բացահայտել» բաժնում"
+
+msgid "Browse more suggestions"
+msgstr "Դիտել այլ առաջարկներ"
+
+msgid "Browse more suggestions on the Explore page"
+msgstr "Դիտել այլ առաջարկներ «Բացահայտել» բաժնում"
+
+msgid "Browse other feeds"
+msgstr "Դիտել այլ լրահոսեր"
+
+msgid "Browse topic {0}"
+msgstr "Դիտել {0} թեման"
+
+msgid "By {0}"
+msgstr "Հեղինակ՝ {0}"
+
+msgid "by @{0}"
+msgstr "Հեղինակ՝ @{0}"
+
+msgid "By <0>{0}</0>"
+msgstr "Հեղինակ՝ <0>{0}</0>"
+
+msgid "By you"
+msgstr "Քո կողմից"
+
+msgid "Camera"
+msgstr "Տեսախցիկ"
+
+msgid "Cancel quote post"
+msgstr "Չեղարկել մեջբերմամբ հրապարակումը"
+
+msgid "Cannot interact with a blocked user"
+msgstr "Հնարավոր չէ փոխգործակցել արգելափակված օգտատիրոջ հետ"
+
+msgid "Captions (.vtt)"
+msgstr "Ենթագրեր (.vtt)"
+
+msgid "Captions & alt text"
+msgstr "Ենթագրեր և այլընտրանքային տեքստ"
+
+msgid "Change"
+msgstr "Փոխել"
+
+msgid "Change the source language"
+msgstr "Փոխել սկզբնաղբյուրի լեզուն"
+
+msgid "Choose post languages"
+msgstr "Ընտրել հրապարակման լեզուները"
+
+msgid "Clear"
+msgstr "Մաքրել"
+
+msgctxt "action"
+msgid "Clear"
+msgstr "Մաքրել"
+
+msgctxt "action"
+msgid "Clear all"
+msgstr "Մաքրել բոլորը"
+
+msgid "Clear all recent searches"
+msgstr "Մաքրել բոլոր վերջին որոնումները"
+
+msgid "Clear all recent searches?"
+msgstr "Մաքրե՞լ բոլոր վերջին որոնումները։"
+
+msgid "Clear date"
+msgstr "Մաքրել ամսաթիվը"
+
+msgid "Click for information"
+msgstr "Սեղմիր տեղեկությունների համար"
+
+msgid "Close drawer menu"
+msgstr "Փակել կողային ընտրացանկը"
+
+msgid "Compose new post"
+msgstr "Ստեղծել նոր հրապարակում"
+
+msgid "Compose reply"
+msgstr "Գրել պատասխան"
+
+msgid "Compressing GIF..."
+msgstr "GIF-ը սեղմվում է..."
+
+msgid "Compressing video..."
+msgstr "Տեսանյութը սեղմվում է..."
+
+msgid "Content warnings"
+msgstr "Բովանդակության զգուշացումներ"
+
+msgid "Continue thread"
+msgstr "Շարունակել հրապարակումների շարքը"
+
+msgid "Continue thread..."
+msgstr "Շարունակել հրապարակումների շարքը..."
+
+msgid "Copied link to clipboard"
+msgstr "Հղումը պատճենված է"
+
+msgid "Copied to clipboard"
+msgstr "Պատճենված է"
+
+msgid "Copy post text"
+msgstr "Պատճենել հրապարակման տեքստը"
+
+msgid "Could not connect to custom feed"
+msgstr "Չհաջողվեց միանալ հատուկ լրահոսին"
+
+msgid "Could not connect to feed service"
+msgstr "Չհաջողվեց միանալ լրահոսի ծառայությանը"
+
+msgid "Could not find profile"
+msgstr "Չհաջողվեց գտնել անձնական էջը"
+
+msgid "Could not load drafts. Please try again."
+msgstr "Չհաջողվեց բեռնել սևագրերը։ Կրկին փորձիր։"
+
+msgid "Could not load feed"
+msgstr "Չհաջողվեց բեռնել լրահոսը"
+
+msgid "Could not refresh drafts. Some may be out of date."
+msgstr "Չհաջողվեց թարմացնել սևագրերը։ Դրանցից մի քանիսը կարող են հնացած լինել։"
+
+msgid "Couldn’t load the post to quote"
+msgstr "Չհաջողվեց բեռնել մեջբերվող հրապարակումը"
+
+msgid "Current"
+msgstr "Ընթացիկ"
+
+msgid "Decline this language suggestion"
+msgstr "Մերժել լեզվի այս առաջարկը"
+
+msgid "Delete this post?"
+msgstr "Ջնջե՞լ այս հրապարակումը։"
+
+msgid "Deleted"
+msgstr "Ջնջված է"
+
+msgid "Deleted list"
+msgstr "Ջնջված ցանկ"
+
+msgid "Descriptive alt text"
+msgstr "Նկարագրական այլընտրանքային տեքստ"
+
+msgid "Detach quote"
+msgstr "Անջատել մեջբերումը"
+
+msgid "Detach quote post?"
+msgstr "Անջատե՞լ մեջբերումը։"
+
+msgid "Dialog: Set search filters"
+msgstr "Որոնման զտիչների կարգավորման պատուհան"
+
+msgid "Disable captions"
+msgstr "Անջատել ենթագրերը"
+
+msgid "Discard"
+msgstr "Չեղարկել"
+
+msgid "Discard draft?"
+msgstr "Ջնջե՞լ սևագիրը։"
+
+msgid "Discard post?"
+msgstr "Չեղարկե՞լ հրապարակումը։"
+
+msgid "Discover new custom feeds"
+msgstr "Բացահայտել նոր հատուկ լրահոսեր"
+
+msgid "Dismiss error"
+msgstr "Փակել սխալի հաղորդագրությունը"
+
+msgid "Dismiss interests"
+msgstr "Փակել հետաքրքրությունների առաջարկը"
+
+msgid "Dismiss this suggestion"
+msgstr "Թաքցնել այս առաջարկը"
+
+msgid "Drafts"
+msgstr "Սևագրեր"
+
+msgid "Drop to add images"
+msgstr "Քաշիր այստեղ՝ նկարներ ավելացնելու համար"
+
+msgid "Edit history"
+msgstr "Փոփոխությունների պատմություն"
+
+msgid "Edit image"
+msgstr "Խմբագրել պատկերը"
+
+msgid "Edit interaction settings"
+msgstr "Խմբագրել փոխգործակցության կարգավորումները"
+
+msgid "Edit interests"
+msgstr "Խմբագրել հետաքրքրությունները"
+
+msgid "Edit post"
+msgstr "Խմբագրել հրապարակումը"
+
+msgid "Embed post"
+msgstr "Ներկառուցել հրապարակումը"
+
+msgid "Embedded video player"
+msgstr "Ներկառուցված տեսանյութի նվագարկիչ"
+
+msgid "Enable captions"
+msgstr "Միացնել ենթագրերը"
+
+msgid "Enter fullscreen"
+msgstr "Անցնել ամբողջաէկրան ռեժիմի"
+
+msgid "Entertainment"
+msgstr "Ժամանց"
+
+msgid "Error loading post"
+msgstr "Հրապարակումը բեռնելիս սխալ է տեղի ունեցել"
+
+msgid "Error message"
+msgstr "Սխալի հաղորդագրություն"
+
+msgid "Error: {error}"
+msgstr "Սխալ՝ {error}"
+
+msgid "Exclude"
+msgstr "Բացառել"
+
+msgid "Exit fullscreen"
+msgstr "Դուրս գալ ամբողջաէկրան ռեժիմից"
+
+msgid "Exit reader view"
+msgstr "Դուրս գալ ընթերցման ռեժիմից"
+
+msgid "Expand post text"
+msgstr "Բացել հրապարակման ամբողջ տեքստը"
+
+msgid "Failed to copy link"
+msgstr "Չհաջողվեց պատճենել հղումը"
+
+msgid "Failed to delete post, please try again"
+msgstr "Չհաջողվեց ջնջել հրապարակումը։ Կրկին փորձիր։"
+
+msgid "Failed to load feeds"
+msgstr "Չհաջողվեց բեռնել լրահոսերը"
+
+msgid "Failed to load feeds preferences"
+msgstr "Չհաջողվեց բեռնել լրահոսերի կարգավորումները"
+
+msgid "Failed to load suggested feeds"
+msgstr "Չհաջողվեց բեռնել առաջարկվող լրահոսերը"
+
+msgid "Failed to load suggested follows"
+msgstr "Չհաջողվեց բեռնել առաջարկվող հաշիվները"
+
+msgid "Failed to save draft"
+msgstr "Չհաջողվեց պահպանել սևագիրը"
+
+msgid "Failed to update feeds"
+msgstr "Չհաջողվեց թարմացնել լրահոսերը"
+
+msgid "Feed by {0}"
+msgstr "Լրահոսի հեղինակ՝ {0}"
+
+msgid "Feed creator"
+msgstr "Լրահոսի հեղինակ"
+
+msgid "Feed identifier"
+msgstr "Լրահոսի նույնացուցիչ"
+
+msgid "Feed menu"
+msgstr "Լրահոսի ընտրացանկ"
+
+msgid "Feed unavailable"
+msgstr "Լրահոսն անհասանելի է"
+
+msgctxt "toast"
+msgid "Feedback sent to feed operator"
+msgstr "Կարծիքն ուղարկվել է լրահոսի կառավարչին"
+
+msgctxt "toast"
+msgid "Feeds updated!"
+msgstr "Լրահոսերը թարմացվել են։"
+
+msgid "Filter this search by {0}"
+msgstr "Զտել այս որոնումը ըստ {0}-ի"
+
+msgctxt "search"
+msgid "Filters"
+msgstr "Զտիչներ"
+
+msgid "Find accounts to follow"
+msgstr "Գտիր հաշիվներ՝ հետևելու համար"
+
+msgid "Follow {0}"
+msgstr "Հետևել {0}-ին"
+
+msgid "From these people"
+msgstr "Այս մարդկանց հրապարակումները"
+
+msgid "GIF uploaded"
+msgstr "GIF-ը վերբեռնված է"
+
+msgid "Go to feed"
+msgstr "Անցնել լրահոս"
+
+msgid "Go to profile"
+msgstr "Անցնել անձնական էջ"
+
+msgid "Graphic Media"
+msgstr "Բռնության տեսարաններ պարունակող մեդիա"
+
+msgid "Happening now"
+msgstr "Տեղի է ունենում հիմա"
+
+msgid "Hide post for me"
+msgstr "Թաքցնել հրապարակումն ինձ համար"
+
+msgid "Hide replies"
+msgstr "Թաքցնել պատասխանները"
+
+msgid "Hide reply for everyone"
+msgstr "Թաքցնել պատասխանը բոլորի համար"
+
+msgid "Hide reply for me"
+msgstr "Թաքցնել պատասխանն ինձ համար"
+
+msgid "Hide this card"
+msgstr "Թաքցնել այս քարտը"
+
+msgid "Hide this post?"
+msgstr "Թաքցնե՞լ այս հրապարակումը։"
+
+msgid "Hide this reply?"
+msgstr "Թաքցնե՞լ այս պատասխանը։"
+
+msgid "Hide translation"
+msgstr "Թաքցնել թարգմանությունը"
+
+msgid "If you remove this post, you won't be able to recover it."
+msgstr "Եթե հեռացնես այս հրապարակումը, չես կարողանա վերականգնել այն։"
+
+msgid "Include"
+msgstr "Ներառել"
+
+msgid "Interaction limited"
+msgstr "Փոխգործակցությունը սահմանափակված է"
+
+msgctxt "toast"
+msgid "Invalid interaction settings."
+msgstr "Փոխգործակցության անվավեր կարգավորումներ։"
+
+msgid "Invite friends"
+msgstr "Հրավիրել ընկերներին"
+
+msgid "Keep editing"
+msgstr "Շարունակել խմբագրումը"
+
+msgid "Labels"
+msgstr "Նշումներ"
+
+msgid "Labels added"
+msgstr "Նշումներն ավելացված են"
+
+msgid "Like this feed"
+msgstr "Հավանել այս լրահոսը"
+
+msgid "Liked By"
+msgstr "Հավանել են"
+
+msgid "Liked by {0}"
+msgstr "Հավանել է {0}"
+
+msgid "Liked by {0} and {1}"
+msgstr "Հավանել են {0}-ը և {1}-ը"
+
+msgid "Likes on this post"
+msgstr "Այս հրապարակման հավանումները"
+
+msgid "Linear"
+msgstr "Գծային"
+
+msgid "List by {0}"
+msgstr "Ցանկի հեղինակ՝ {0}"
+
+msgid "List creator"
+msgstr "Ցանկի հեղինակ"
+
+msgid "Load more"
+msgstr "Բեռնել ավելին"
+
+msgid "Load more suggested feeds"
+msgstr "Բեռնել այլ առաջարկվող լրահոսեր"
+
+msgid "Load new posts"
+msgstr "Բեռնել նոր հրապարակումները"
+
+msgid "Mark all chats as read"
+msgstr "Բոլոր զրույցները նշել որպես կարդացված"
+
+msgid "Mark all requests as read"
+msgstr "Բոլոր հարցումները նշել որպես կարդացված"
+
+msgid "Marked all chats as read"
+msgstr "Բոլոր զրույցները նշվել են որպես կարդացված"
+
+msgid "Marked all requests as read"
+msgstr "Բոլոր հարցումները նշվել են որպես կարդացված"
+
+msgid "Me"
+msgstr "Ես"
+
+msgid "Media"
+msgstr "Մեդիա"
+
+msgid "Media stored on {0}"
+msgstr "Մեդիան պահվում է {0}-ում"
+
+msgid "Media stored on another device"
+msgstr "Մեդիան պահվում է այլ սարքում"
+
+msgid "Mentions of these people"
+msgstr "Այս մարդկանց հիշատակումները"
+
+msgid "Message from server: {0}"
+msgstr "Հաղորդագրություն սերվերից՝ {0}"
+
+msgid "Missing media"
+msgstr "Մեդիան բացակայում է"
+
+msgid "More feeds"
+msgstr "Այլ լրահոսեր"
+
+msgid "More languages..."
+msgstr "Այլ լեզուներ..."
+
+msgid "More options"
+msgstr "Այլ տարբերակներ"
+
+msgid "Mute thread"
+msgstr "Լռեցնել հրապարակումների շարքը"
+
+msgid "Mute words & tags"
+msgstr "Լռեցնել բառերն ու պիտակները"
+
+msgid "Newest replies first"
+msgstr "Նախ նոր պատասխանները"
+
+msgid "News"
+msgstr "Նորություններ"
+
+msgid "No author filter"
+msgstr "Հեղինակի զտիչ չկա"
+
+msgid "No custom feeds yet"
+msgstr "Դեռ հատուկ լրահոսեր չկան"
+
+msgid "No drafts yet"
+msgstr "Դեռ սևագրեր չկան"
+
+msgid "No language filter"
+msgstr "Լեզվի զտիչ չկա"
+
+msgid "No likes yet"
+msgstr "Դեռ հավանումներ չկան"
+
+msgid "No media filter"
+msgstr "Մեդիայի զտիչ չկա"
+
+msgid "No post filter"
+msgstr "Հրապարակման զտիչ չկա"
+
+msgid "No quotes yet"
+msgstr "Դեռ մեջբերումներ չկան"
+
+msgid "No reposts yet"
+msgstr "Դեռ վերահրապարակումներ չկան"
+
+msgid "No result"
+msgstr "Արդյունք չկա"
+
+msgid "No results for \"{0}\"."
+msgstr "«{0}» որոնման արդյունքներ չկան։"
+
+msgid "No results found for “<0>{query}</0>”."
+msgstr "«<0>{query}</0>» որոնման արդյունքներ չկան։"
+
+msgid "No results."
+msgstr "Արդյունքներ չկան։"
+
+msgid "Nobody has liked this yet. Maybe you should be the first!"
+msgstr "Դեռ ոչ ոք չի հավանել սա։ Գուցե առաջինը դու լինես։"
+
+msgid "Nobody has quoted this yet. Maybe you should be the first!"
+msgstr "Դեռ ոչ ոք չի մեջբերել սա։ Գուցե առաջինը դու լինես։"
+
+msgid "Nobody has reposted this yet. Maybe you should be the first!"
+msgstr "Դեռ ոչ ոք չի վերահրապարակել սա։ Գուցե առաջինը դու լինես։"
+
+msgid "None of these words"
+msgstr "Այս բառերից ոչ մեկը"
+
+msgid "Note: This post is only visible to logged-in users."
+msgstr "Նշում․ այս հրապարակումը տեսանելի է միայն մուտք գործած օգտատերերին։"
+
+msgid "OK"
+msgstr "Լավ"
+
+msgid "Oldest replies first"
+msgstr "Նախ հին պատասխանները"
+
+msgid "One or more images is missing alt text."
+msgstr "Մեկ կամ մի քանի պատկեր չունի այլընտրանքային տեքստ։"
+
+msgid "One or more of your selected files are not supported."
+msgstr "Ընտրված ֆայլերից մեկը կամ մի քանիսը չեն աջակցվում։"
+
+msgid "One or more videos is missing alt text."
+msgstr "Մեկ կամ մի քանի տեսանյութ չունի այլընտրանքային տեքստ։"
+
+msgid "Only posts"
+msgstr "Միայն հրապարակումներ"
+
+msgid "Only posts with media"
+msgstr "Միայն մեդիա պարունակող հրապարակումներ"
+
+msgid "Only posts with videos"
+msgstr "Միայն տեսանյութ պարունակող հրապարակումներ"
+
+msgid "Only replies"
+msgstr "Միայն պատասխաններ"
+
+msgid "Only WebVTT (.vtt) files are supported"
+msgstr "Աջակցվում են միայն WebVTT (.vtt) ֆայլերը"
+
+msgid "Open advanced search options"
+msgstr "Բացել ընդլայնված որոնման տարբերակները"
+
+msgid "Open camera"
+msgstr "Բացել տեսախցիկը"
+
+msgid "Open draft"
+msgstr "Բացել սևագիրը"
+
+msgid "Open emoji picker"
+msgstr "Բացել էմոջիների ընտրիչը"
+
+msgid "Open feed info screen"
+msgstr "Բացել լրահոսի տեղեկությունների էջը"
+
+msgid "Open feed options menu"
+msgstr "Բացել լրահոսի ընտրացանկը"
+
+msgid "Open in Google Translate"
+msgstr "Բացել Google Translate-ում"
+
+msgid "Open link to {niceUrl}"
+msgstr "Բացել {niceUrl} հղումը"
+
+msgid "Open post options menu"
+msgstr "Բացել հրապարակման ընտրացանկը"
+
+msgid "Open share menu"
+msgstr "Բացել կիսվելու ընտրացանկը"
+
+msgid "Original · {0}"
+msgstr "Բնօրինակ · {0}"
+
+msgid "Other"
+msgstr "Այլ"
+
+msgid "Pause"
+msgstr "Դադար"
+
+msgid "Pause GIF"
+msgstr "Դադարեցնել GIF-ը"
+
+msgid "Pause video"
+msgstr "Դադարեցնել տեսանյութը"
+
+msgid "People I follow"
+msgstr "Մարդիկ, որոնց հետևում եմ"
+
+msgctxt "allow group chat invites from"
+msgid "People I follow"
+msgstr "Մարդիկ, որոնց հետևում եմ"
+
+msgctxt "allow messages from"
+msgid "People I follow"
+msgstr "Մարդիկ, որոնց հետևում եմ"
+
+msgctxt "display posts made by"
+msgid "People I follow"
+msgstr "Մարդիկ, որոնց հետևում եմ"
+
+msgctxt "notifications tab"
+msgid "People I follow"
+msgstr "Մարդիկ, որոնց հետևում եմ"
+
+msgid "Pin feed"
+msgstr "Ամրացնել լրահոսը"
+
+msgid "Pin to Home"
+msgstr "Ամրացնել գլխավոր էջում"
+
+msgid "Pin to your profile"
+msgstr "Ամրացնել անձնական էջում"
+
+msgid "Pinned"
+msgstr "Ամրացված"
+
+msgid "Pinned {0} to Home"
+msgstr "{0}-ն ամրացվել է գլխավոր էջում"
+
+msgid "Play"
+msgstr "Նվագարկել"
+
+msgid "Play GIF"
+msgstr "Նվագարկել GIF-ը"
+
+msgid "Play video"
+msgstr "Նվագարկել տեսանյութը"
+
+msgid "Play Video"
+msgstr "Նվագարկել տեսանյութը"
+
+msgid "Please confirm your email address to upload videos."
+msgstr "Տեսանյութեր վերբեռնելու համար հաստատիր էլ․ փոստիդ հասցեն։"
+
+msgid "Politics"
+msgstr "Քաղաքականություն"
+
+msgctxt "post-number-in-thread"
+msgid "Post {index} of {count}"
+msgstr "Հրապարակում {index}՝ {count}-ից"
+
+msgctxt "action"
+msgid "Post All"
+msgstr "Հրապարակել բոլորը"
+
+msgid "Post anyway"
+msgstr "Այնուամենայնիվ հրապարակել"
+
+msgid "Post blocked"
+msgstr "Հրապարակումն արգելափակված է"
+
+msgctxt "toast"
+msgid "Post deleted"
+msgstr "Հրապարակումը ջնջված է"
+
+msgid "Post has been deleted"
+msgstr "Հրապարակումը ջնջվել է"
+
+msgid "Post language selection"
+msgstr "Հրապարակման լեզվի ընտրություն"
+
+msgid "Post metrics will be reset"
+msgstr "Հրապարակման ցուցանիշները կզրոյացվեն"
+
+msgid "Post not found"
+msgstr "Հրապարակումը չի գտնվել"
+
+msgid "Post type"
+msgstr "Հրապարակման տեսակ"
+
+msgid "Posts hidden"
+msgstr "Հրապարակումները թաքցված են"
+
+msgid "Processing GIF..."
+msgstr "GIF-ը մշակվում է..."
+
+msgid "Processing video..."
+msgstr "Տեսանյութը մշակվում է..."
+
+msgid "Publish post"
+msgstr "Հրապարակել"
+
+msgid "Publish posts"
+msgstr "Հրապարակել բոլորը"
+
+msgid "Publish replies"
+msgstr "Հրապարակել պատասխանները"
+
+msgid "Publish reply"
+msgstr "Հրապարակել պատասխանը"
+
+msgid "Quote post"
+msgstr "Մեջբերել հրապարակումը"
+
+msgid "Quote post was re-attached"
+msgstr "Մեջբերումը կրկին կցվել է"
+
+msgid "Quote post was successfully detached"
+msgstr "Մեջբերումը հաջողությամբ անջատվել է"
+
+msgid "Quote posts disabled"
+msgstr "Մեջբերմամբ հրապարակումներն անջատված են"
+
+msgid "Quotes of this post"
+msgstr "Այս հրապարակման մեջբերումները"
+
+msgid "Re-attach quote"
+msgstr "Կրկին կցել մեջբերումը"
+
+msgid "Read as one post"
+msgstr "Կարդալ որպես մեկ հրապարակում"
+
+msgid "Read more replies"
+msgstr "Կարդալ ավելի շատ պատասխաններ"
+
+msgid "Reader"
+msgstr "Ընթերցման ռեժիմ"
+
+msgid "Recent searches"
+msgstr "Վերջին որոնումներ"
+
+msgid "Remove {q}"
+msgstr "Հեռացնել {q}"
+
+msgid "Remove attachment"
+msgstr "Հեռացնել կցված ֆայլը"
+
+msgid "Remove caption file"
+msgstr "Հեռացնել ենթագրերի ֆայլը"
+
+msgid "Remove feed"
+msgstr "Հեռացնել լրահոսը"
+
+msgid "Remove feed?"
+msgstr "Հեռացնե՞լ լրահոսը։"
+
+msgid "Remove filter"
+msgstr "Հեռացնել զտիչը"
+
+msgid "Remove from my feeds"
+msgstr "Հեռացնել իմ լրահոսերից"
+
+msgid "Remove from saved posts"
+msgstr "Հեռացնել պահպանված հրապարակումներից"
+
+msgid "Remove from your feeds?"
+msgstr "Հեռացնե՞լ քո լրահոսերից։"
+
+msgid "Remove image"
+msgstr "Հեռացնել նկարը"
+
+msgid "Remove profile"
+msgstr "Հեռացնել անձնական էջը"
+
+msgid "Remove repost"
+msgstr "Չեղարկել վերահրապարակումը"
+
+msgid "Remove this feed from your saved feeds"
+msgstr "Հեռացնել այս լրահոսը պահպանված լրահոսերից"
+
+msgid "Removed by author"
+msgstr "Հեռացվել է հեղինակի կողմից"
+
+msgid "Removed by you"
+msgstr "Հեռացվել է քո կողմից"
+
+msgid "Removed from saved posts"
+msgstr "Հեռացվել է պահպանված հրապարակումներից"
+
+msgid "Removed from your feeds"
+msgstr "Հեռացվել է քո լրահոսերից"
+
+msgid "Replace with Discover"
+msgstr "Փոխարինել «Բացահայտել» լրահոսով"
+
+msgctxt "description"
+msgid "Replied to a blocked post"
+msgstr "Պատասխանել է արգելափակված հրապարակման"
+
+msgctxt "description"
+msgid "Replied to a post"
+msgstr "Պատասխանել է հրապարակման"
+
+msgctxt "description"
+msgid "Replied to you"
+msgstr "Պատասխանել է քեզ"
+
+msgid "Reply sorting"
+msgstr "Պատասխանների դասավորում"
+
+msgctxt "toast"
+msgid "Reply visibility updated"
+msgstr "Պատասխանի տեսանելիությունը թարմացվել է"
+
+msgid "Reply was successfully hidden"
+msgstr "Պատասխանը հաջողությամբ թաքցվել է"
+
+msgid "Report feed"
+msgstr "Հաղորդել լրահոսի մասին"
+
+msgid "Repost or quote post"
+msgstr "Վերահրապարակել կամ մեջբերել"
+
+msgctxt "Toast after undoing a repost"
+msgid "Repost removed"
+msgstr "Վերահրապարակումը չեղարկվել է"
+
+msgctxt "Toast after reposting"
+msgid "Reposted"
+msgstr "Վերահրապարակված է"
+
+msgid "Reposted by {reposter}"
+msgstr "Վերահրապարակել է {reposter}-ը"
+
+msgid "Reposted by you"
+msgstr "Վերահրապարակել ես դու"
+
+msgid "Reposts of this post"
+msgstr "Այս հրապարակման վերահրապարակումները"
+
+msgid "Retry loading drafts"
+msgstr "Կրկին փորձել բեռնել սևագրերը"
+
+msgid "Retry refreshing drafts"
+msgstr "Կրկին փորձել թարմացնել սևագրերը"
+
+msgid "Save changes?"
+msgstr "Պահպանե՞լ փոփոխությունները։"
+
+msgid "Save draft"
+msgstr "Պահպանել սևագիրը"
+
+msgid "Save draft?"
+msgstr "Պահպանե՞լ սևագիրը։"
+
+msgid "Save edit"
+msgstr "Պահպանել խմբագրումը"
+
+msgctxt "action"
+msgid "Save Edit"
+msgstr "Պահպանել խմբագրումը"
+
+msgid "Save image"
+msgstr "Պահպանել նկարը"
+
+msgid "Save to my feeds"
+msgstr "Պահպանել իմ լրահոսերում"
+
+msgid "Saved"
+msgstr "Պահպանված է"
+
+msgctxt "link to bookmarks screen"
+msgid "Saved"
+msgstr "Պահպանված է"
+
+msgid "Saved to your feeds"
+msgstr "Պահպանվել է քո լրահոսերում"
+
+msgid "Saving draft…"
+msgstr "Սևագիրը պահպանվում է…"
+
+msgid "Search for “{searchText}”"
+msgstr "Որոնել «{searchText}»"
+
+msgid "Search for {q}"
+msgstr "Որոնել {q}"
+
+msgid "Search for more accounts"
+msgstr "Որոնել այլ հաշիվներ"
+
+msgid "Search for more feeds"
+msgstr "Որոնել այլ լրահոսեր"
+
+msgid "Search is currently unavailable when logged out"
+msgstr "Որոնումն այս պահին հասանելի չէ առանց մուտք գործելու"
+
+msgid "Search query"
+msgstr "Որոնման հարցում"
+
+msgid "See more"
+msgstr "Դիտել ավելին"
+
+msgid "See more suggested profiles"
+msgstr "Դիտել այլ առաջարկվող անձնական էջեր"
+
+msgid "See more trending topics"
+msgstr "Դիտել այլ տարածված թեմաներ"
+
+msgid "Select {langName}"
+msgstr "Ընտրել {langName}"
+
+msgid "Select caption file (.vtt)"
+msgstr "Ընտրել ենթագրերի ֆայլ (.vtt)"
+
+msgid "Select GIF"
+msgstr "Ընտրել GIF"
+
+msgid "Select language..."
+msgstr "Ընտրել լեզու..."
+
+msgid "Select post language"
+msgstr "Ընտրել հրապարակման լեզուն"
+
+msgid "Select the source language"
+msgstr "Ընտրել սկզբնաղբյուրի լեզուն"
+
+msgid "Select up to 3 languages used in this post"
+msgstr "Ընտրիր այս հրապարակման մեջ օգտագործված առավելագույնը 3 լեզու"
+
+msgid "Selecting multiple media types is not supported."
+msgstr "Մեդիայի մի քանի տեսակների միաժամանակյա ընտրությունը չի աջակցվում։"
+
+msgid "Send feedback"
+msgstr "Ուղարկել կարծիք"
+
+msgid "Send via chat"
+msgstr "Ուղարկել զրույցով"
+
+msgid "Share this feed"
+msgstr "Կիսվել այս լրահոսով"
+
+msgid "Share this search"
+msgstr "Կիսվել այս որոնմամբ"
+
+msgid "Share via..."
+msgstr "Կիսվել միջոցով..."
+
+msgid "Share via…"
+msgstr "Կիսվել միջոցով…"
+
+msgid "Show less like this"
+msgstr "Ցուցադրել ավելի քիչ նման հրապարակումներ"
+
+msgid "Show more like this"
+msgstr "Ցուցադրել ավելի շատ նման հրապարակումներ"
+
+msgid "Show more replies"
+msgstr "Ցուցադրել ավելի շատ պատասխաններ"
+
+msgid "Show replies as"
+msgstr "Ցուցադրել պատասխանները հետևյալ ձևով"
+
+msgid "Show reply for everyone"
+msgstr "Ցուցադրել պատասխանը բոլորին"
+
+msgid "Sign in to view post"
+msgstr "Մուտք գործիր՝ հրապարակումը դիտելու համար"
+
+msgid "Sign out?"
+msgstr "Դո՞ւրս գալ։"
+
+msgid "Since"
+msgstr "Սկսած"
+
+msgid "Skip empty posts?"
+msgstr "Բաց թողնե՞լ դատարկ հրապարակումները։"
+
+msgid "Something went wrong. Please try again in a moment."
+msgstr "Ինչ-որ բան սխալ է տեղի ունեցել։ Կրկին փորձիր մի փոքր ուշ։"
+
+msgid "Sports"
+msgstr "Սպորտ"
+
+msgid "Suggested accounts"
+msgstr "Առաջարկվող հաշիվներ"
+
+msgid "Switch account"
+msgstr "Փոխել հաշիվը"
+
+msgid "Switch accounts"
+msgstr "Փոխել հաշիվը"
+
+msgid "Switch to {0}"
+msgstr "Անցնել {0} հաշվին"
+
+msgid "Tap for information"
+msgstr "Սեղմիր տեղեկությունների համար"
+
+msgid "Tap for more information"
+msgstr "Սեղմիր լրացուցիչ տեղեկությունների համար"
+
+msgid "The Discover feed"
+msgstr "«Բացահայտել» լրահոսը"
+
+msgid "The feed has been replaced with Discover."
+msgstr "Լրահոսը փոխարինվել է «Բացահայտել» լրահոսով։"
+
+msgid "The processed video is too large. Please try again with a smaller file."
+msgstr "Մշակված տեսանյութը չափազանց մեծ է։ Կրկին փորձիր ավելի փոքր ֆայլով։"
+
+msgid "The selected video could not be encoded."
+msgstr "Չհաջողվեց կոդավորել ընտրված տեսանյութը։"
+
+msgid "The selected video could not be processed."
+msgstr "Չհաջողվեց մշակել ընտրված տեսանյութը։"
+
+msgid "The selected video has an unsupported aspect ratio."
+msgstr "Ընտրված տեսանյութի կողմերի հարաբերակցությունը չի աջակցվում։"
+
+msgid "The selected video is too long."
+msgstr "Ընտրված տեսանյութը չափազանց երկար է։"
+
+msgid "The selected video uses an unsupported format."
+msgstr "Ընտրված տեսանյութի ձևաչափը չի աջակցվում։"
+
+msgid "The video could not be uploaded to your hosting provider. Please try again."
+msgstr "Չհաջողվեց վերբեռնել տեսանյութը հոսթինգի մատակարարի մոտ։ Կրկին փորձիր։"
+
+msgid "There was an issue contacting the server"
+msgstr "Սերվերին միանալիս խնդիր է առաջացել"
+
+msgid "There was an issue contacting the server, please check your internet connection and try again."
+msgstr "Սերվերին միանալիս խնդիր է առաջացել։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "There was an issue fetching posts. Tap here to try again."
+msgstr "Հրապարակումները բեռնելիս խնդիր է առաջացել։ Սեղմիր այստեղ՝ կրկին փորձելու համար։"
+
+msgid "There was an issue fetching your lists. Tap here to try again."
+msgstr "Ցանկերդ բեռնելիս խնդիր է առաջացել։ Սեղմիր այստեղ՝ կրկին փորձելու համար։"
+
+msgid "There was an issue! {0}"
+msgstr "Խնդիր է առաջացել։ {0}"
+
+msgid "These domains"
+msgstr "Այս տիրույթները"
+
+msgid "These hashtags"
+msgstr "Այս հեշթեգները"
+
+msgid "These URLs"
+msgstr "Այս հղումները"
+
+msgid "This author has chosen to make their posts visible only to people who are signed in."
+msgstr "Հեղինակն իր հրապարակումները տեսանելի է դարձրել միայն մուտք գործած օգտատերերի համար։"
+
+msgid "This can’t be undone, and all of your recent searches will be removed."
+msgstr "Այս գործողությունը հնարավոր չէ հետարկել։ Բոլոր վերջին որոնումները կհեռացվեն։"
+
+msgid "This content is not viewable without a Bluesky account."
+msgstr "Այս բովանդակությունը հնարավոր չէ դիտել առանց Bluesky-ի հաշվի։"
+
+msgid "This draft will be permanently deleted."
+msgstr "Այս սևագիրը վերջնականապես կջնջվի։"
+
+msgid "This exact phrase"
+msgstr "Հենց այս արտահայտությունը"
+
+msgid "This feed is currently receiving high traffic and is temporarily unavailable. Please try again later."
+msgstr "Այս լրահոսը ծանրաբեռնված է և ժամանակավորապես անհասանելի։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "This feed is empty! You may need to follow more users or tune your language settings."
+msgstr "Այս լրահոսը դատարկ է։ Հնարավոր է՝ անհրաժեշտ լինի հետևել ավելի շատ օգտատերերի կամ փոխել լեզվի կարգավորումները։"
+
+msgid "This feed is empty."
+msgstr "Այս լրահոսը դատարկ է։"
+
+msgid "This post has already been edited."
+msgstr "Այս հրապարակումն արդեն խմբագրվել է։"
+
+msgid "This post is only visible to logged-in users."
+msgstr "Այս հրապարակումը տեսանելի է միայն մուտք գործած օգտատերերին։"
+
+msgid "This post will be hidden from feeds and threads. This cannot be undone."
+msgstr "Այս հրապարակումը կթաքցվի լրահոսերից և հրապարակումների շարքերից։ Գործողությունը հնարավոր չէ հետարկել։"
+
+msgid "This post's author has disabled quote posts."
+msgstr "Այս հրապարակման հեղինակն անջատել է մեջբերմամբ հրապարակումները։"
+
+msgid "Thread options"
+msgstr "Հրապարակումների շարքի կարգավորումներ"
+
+msgid "Threaded"
+msgstr "Շարքով"
+
+msgid "Top replies first"
+msgstr "Նախ լավագույն պատասխանները"
+
+msgid "Translated"
+msgstr "Թարգմանված է"
+
+msgid "Translating"
+msgstr "Թարգմանվում է"
+
+msgid "Translating…"
+msgstr "Թարգմանվում է…"
+
+msgid "Trending"
+msgstr "Տարածված թեմաներ"
+
+msgid "Trending options"
+msgstr "Տարածված թեմաների կարգավորումներ"
+
+msgid "Try a different search term or remove some filters."
+msgstr "Փորձիր այլ որոնման բառ կամ հեռացրու որոշ զտիչներ։"
+
+msgid "Try a different search term."
+msgstr "Փորձիր այլ որոնման բառ։"
+
+msgid "Try Google Translate"
+msgstr "Փորձել Google Translate-ը"
+
+msgid "Unavailable feed information"
+msgstr "Լրահոսի տեղեկություններն անհասանելի են"
+
+msgid "Undo"
+msgstr "Հետարկել"
+
+msgctxt "Button label to undo saving/removing a post from saved posts."
+msgid "Undo"
+msgstr "Հետարկել"
+
+msgid "Undo repost"
+msgstr "Չեղարկել վերահրապարակումը"
+
+msgid "Unlike"
+msgstr "Հեռացնել հավանումը"
+
+msgid "Unmute"
+msgstr "Չեղարկել լռեցումը"
+
+msgctxt "video"
+msgid "Unmute"
+msgstr "Չեղարկել լռեցումը"
+
+msgid "Unmute account"
+msgstr "Չեղարկել հաշվի լռեցումը"
+
+msgid "Unmute thread"
+msgstr "Չեղարկել հրապարակումների շարքի լռեցումը"
+
+msgid "Unmute video"
+msgstr "Միացնել տեսանյութի ձայնը"
+
+msgid "Unpin feed"
+msgstr "Ապամրացնել լրահոսը"
+
+msgid "Unpin from home"
+msgstr "Ապամրացնել գլխավոր էջից"
+
+msgid "Unpin from profile"
+msgstr "Ապամրացնել անձնական էջից"
+
+msgid "Unpinned {0} from Home"
+msgstr "{0}-ն ապամրացվել է գլխավոր էջից"
+
+msgid "Unsupported clipboard content"
+msgstr "Պատճենված բովանդակության ձևաչափը չի աջակցվում"
+
+msgid "Unsupported video type: {mimeType}"
+msgstr "Տեսանյութի չաջակցվող տեսակ՝ {mimeType}"
+
+msgid "Until"
+msgstr "Մինչև"
+
+msgid "Uploading GIF..."
+msgstr "GIF-ը վերբեռնվում է..."
+
+msgid "Uploading video..."
+msgstr "Տեսանյութը վերբեռնվում է..."
+
+msgid "Use recommended"
+msgstr "Օգտագործել առաջարկվող տարբերակը"
+
+msgid "Video failed to process"
+msgstr "Չհաջողվեց մշակել տեսանյութը"
+
+msgid "Video Games"
+msgstr "Տեսախաղեր"
+
+msgid "Video not found."
+msgstr "Տեսանյութը չի գտնվել։"
+
+msgid "Video settings"
+msgstr "Տեսանյութի կարգավորումներ"
+
+msgid "Video uploaded"
+msgstr "Տեսանյութը վերբեռնված է"
+
+msgid "Video: {0}"
+msgstr "Տեսանյութ՝ {0}"
+
+msgid "Videos must be 10 minutes or less."
+msgstr "Տեսանյութերը պետք է լինեն առավելագույնը 10 րոպե տևողությամբ։"
+
+msgid "View"
+msgstr "Դիտել"
+
+msgctxt "Action to view the post the user just created"
+msgid "View"
+msgstr "Դիտել"
+
+msgid "View {0}"
+msgstr "Դիտել {0}"
+
+msgid "View edit history"
+msgstr "Դիտել փոփոխությունների պատմությունը"
+
+msgid "View full thread"
+msgstr "Դիտել հրապարակումների ամբողջ շարքը"
+
+msgid "View more"
+msgstr "Դիտել ավելին"
+
+msgid "View post"
+msgstr "Դիտել հրապարակումը"
+
+msgid "View profile"
+msgstr "Դիտել անձնական էջը"
+
+msgid "View replies"
+msgstr "Դիտել պատասխանները"
+
+msgid "View users who like this feed"
+msgstr "Դիտել այս լրահոսը հավանած օգտատերերին"
+
+msgid "View your feeds and explore more"
+msgstr "Դիտել քո լրահոսերը և բացահայտել նորերը"
+
+msgid "Visit site"
+msgstr "Այցելել կայք"
+
+msgid "Volume"
+msgstr "Ձայնի ուժգնություն"
+
+msgid "We’re sorry, but your search could not be completed."
+msgstr "Ցավոք, չհաջողվեց ավարտել որոնումը։"
+
+msgid "We’re sorry, but your search could not be completed. Please try again in a few minutes."
+msgstr "Ցավոք, չհաջողվեց ավարտել որոնումը։ Կրկին փորձիր մի քանի րոպե անց։"
+
+msgid "We're sorry! The post you are replying to has been deleted."
+msgstr "Ցավոք, հրապարակումը, որին պատասխանում ես, ջնջվել է։"
+
+msgid "Would you like to save this as a draft before viewing your drafts?"
+msgstr "Ցանկանո՞ւմ ես սա պահպանել որպես սևագիր՝ նախքան սևագրերդ դիտելը։"
+
+msgid "Would you like to save this as a draft to edit later?"
+msgstr "Ցանկանո՞ւմ ես սա պահպանել որպես սևագիր՝ հետագայում խմբագրելու համար։"
+
+msgid "Write post"
+msgstr "Գրել հրապարակում"
+
+msgid "Write your reply"
+msgstr "Գրիր պատասխանդ"
+
+msgid "Yes, detach"
+msgstr "Այո, անջատել"
+
+msgid "Yes, hide"
+msgstr "Այո, թաքցնել"
+
+msgid "You are not allowed to upload videos."
+msgstr "Դու տեսանյութեր վերբեռնելու թույլտվություն չունես։"
+
+msgid "You can only save drafts up to 1000 characters."
+msgstr "Կարող ես պահպանել առավելագույնը 1000 նիշ պարունակող սևագրեր։"
+
+msgid "You can only select one GIF at a time."
+msgstr "Միաժամանակ կարող ես ընտրել միայն մեկ GIF։"
+
+msgid "You can only select one video at a time."
+msgstr "Միաժամանակ կարող ես ընտրել միայն մեկ տեսանյութ։"
+
+msgid "You have unsaved changes to this draft, would you like to save them?"
+msgstr "Այս սևագրում չպահպանված փոփոխություններ կան։ Ցանկանո՞ւմ ես պահպանել դրանք։"
+
+msgid "You have unsaved changes. Would you like to save them before viewing your drafts?"
+msgstr "Չպահպանված փոփոխություններ ունես։ Ցանկանո՞ւմ ես պահպանել դրանք նախքան սևագրերդ դիտելը։"
+
+msgid "You haven't made any custom feeds yet."
+msgstr "Դեռ որևէ հատուկ լրահոս չես ստեղծել։"
+
+msgid "You need to allow access to your media library."
+msgstr "Անհրաժեշտ է թույլատրել հասանելիությունը մեդիա պահոցին։"
+
+msgid "You will be signed out of all your accounts."
+msgstr "Դուրս կգաս քո բոլոր հաշիվներից։"
+
+msgid "You will no longer receive notifications for this thread"
+msgstr "Այլևս այս հրապարակումների շարքից ծանուցումներ չես ստանա"
+
+msgid "You will now receive notifications for this thread"
+msgstr "Այժմ այս հրապարակումների շարքից ծանուցումներ կստանաս"
+
+msgid "You've reached the end of your feed! Find some more accounts to follow."
+msgstr "Հասել ես լրահոսի ավարտին։ Գտիր այլ հաշիվներ, որոնց կարող ես հետևել։"
+
+msgid "You've reached the maximum number of drafts"
+msgstr "Հասել ես սևագրերի առավելագույն քանակին"
+
+msgid "Your account is not yet old enough to upload videos. Please try again later."
+msgstr "Հաշիվդ դեռ բավական վաղուց չի ստեղծվել տեսանյութեր վերբեռնելու համար։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "Your following feed is empty! Follow more users to see what's happening."
+msgstr "Քո հետևած հաշիվների լրահոսը դատարկ է։ Հետևիր ավելի շատ օգտատերերի՝ տեսնելու, թե ինչ է կատարվում։"
+
+msgid "Your hosting provider does not support videos this large. Please try again with a smaller file."
+msgstr "Հոսթինգի մատակարարդ չի աջակցում այս չափի տեսանյութեր։ Կրկին փորձիր ավելի փոքր ֆայլով։"
+
+msgid "Your interests"
+msgstr "Քո հետաքրքրությունները"
+
+msgid "Your interests help us find what you like!"
+msgstr "Քո հետաքրքրություններն օգնում են մեզ գտնել քեզ դուր եկող բովանդակություն։"
+
+msgid "Your post was sent"
+msgstr "Հրապարակումդ ուղարկվել է"
+
+msgid "Your post was updated"
+msgstr "Հրապարակումդ թարմացվել է"
+
+msgid "Your posts were sent"
+msgstr "Հրապարակումներդ ուղարկվել են"
+
+msgid "Your reply was sent"
+msgstr "Պատասխանդ ուղարկվել է"
+
+msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
+msgstr "Հրապարակումներիդ շարքում դատարկ հրապարակումներ կան, որոնք բաց կթողնվեն։ Մնացածները կհրապարակվեն որպես շարք։"
