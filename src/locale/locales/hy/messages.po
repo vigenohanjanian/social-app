@@ -4030,3 +4030,1860 @@ msgstr "Անձնական էջիդ մյուս փոփոխությունները կ
 
 msgid "Your pronouns show next to your handle on your profile."
 msgstr "Դերանուններդ անձնական էջում ցուցադրվում են օգտանվանդ կողքին։"
+
+msgid "24 hours"
+msgstr "24 ժամ"
+
+msgid "30 days"
+msgstr "30 օր"
+
+msgid "7 days"
+msgstr "7 օր"
+
+msgid "Abusive or discriminatory behavior"
+msgstr "Վիրավորական կամ խտրական վարքագիծ"
+
+msgid "Accent color"
+msgstr "Շեշտադրման գույն"
+
+msgid "Accessibility"
+msgstr "Մատչելիություն"
+
+msgid "Account deactivated"
+msgstr "Հաշիվն ապաակտիվացված է"
+
+msgid "Account deleted"
+msgstr "Հաշիվը ջնջված է"
+
+msgctxt "moderation-inbox-setting"
+msgid "Account labeling notifications"
+msgstr "Հաշվի նշագրումների ծանուցումներ"
+
+msgid "Account Muted"
+msgstr "Հաշիվը լռեցված է"
+
+msgid "Account Muted by List"
+msgstr "Հաշիվը լռեցված է ցանկի միջոցով"
+
+msgid "Account options"
+msgstr "Հաշվի ընտրանքներ"
+
+msgid "Account removed from quick access"
+msgstr "Հաշիվը հեռացվել է արագ հասանելիության ցանկից"
+
+msgid "Account restored"
+msgstr "Հաշիվը վերականգնված է"
+
+msgid "Account status"
+msgstr "Հաշվի կարգավիճակ"
+
+msgid "Account status by {authorName}"
+msgstr "Հաշվի կարգավիճակ՝ ըստ {authorName}-ի"
+
+msgid "Account suspended"
+msgstr "Հաշիվը կասեցված է"
+
+msgid "Account taken down"
+msgstr "Հաշիվը հեռացված է"
+
+msgid "Account unavailable"
+msgstr "Հաշիվն անհասանելի է"
+
+msgid "Account unknown"
+msgstr "Անհայտ հաշիվ"
+
+msgid "Action reversed"
+msgstr "Գործողությունը հետարկված է"
+
+msgid "Action taken"
+msgstr "Գործողություն է կատարվել"
+
+msgid "Activity from others"
+msgstr "Այլ օգտատերերի ակտիվություն"
+
+msgid "Activity notifications"
+msgstr "Ակտիվության ծանուցումներ"
+
+msgid "Add app password"
+msgstr "Ավելացնել հավելվածի գաղտնաբառ"
+
+msgid "Add App Password"
+msgstr "Ավելացնել հավելվածի գաղտնաբառ"
+
+msgid "Add automation label to account"
+msgstr "Հաշվին ավելացնել ավտոմատացման նշում"
+
+msgid "Add more details (optional)"
+msgstr "Ավելացնել մանրամասներ (ըստ ցանկության)"
+
+msgid "Add more languages…"
+msgstr "Ավելացնել այլ լեզուներ…"
+
+msgid "Add mute word with chosen settings"
+msgstr "Ավելացնել լռեցվող բառն ընտրված կարգավորումներով"
+
+msgid "Add muted words and tags"
+msgstr "Ավելացնել լռեցվող բառեր և պիտակներ"
+
+msgid "Add the following DNS record to your domain:"
+msgstr "Ավելացրու հետևյալ DNS գրառումը տիրույթիդ։"
+
+msgid "Additional details (limit 300 characters)"
+msgstr "Լրացուցիչ մանրամասներ (առավելագույնը 300 նիշ)"
+
+msgid "Adult content"
+msgstr "Մեծահասակների համար նախատեսված բովանդակություն"
+
+msgid "Adult content is disabled."
+msgstr "Մեծահասակների համար նախատեսված բովանդակությունն անջատված է։"
+
+msgid "Adult sexual abuse content"
+msgstr "Մեծահասակների նկատմամբ սեռական բռնության բովանդակություն"
+
+msgid "Advanced"
+msgstr "Ընդլայնված"
+
+msgid "All languages will be shown in your feeds."
+msgstr "Քո լրահոսերում կցուցադրվեն բոլոր լեզուներով հրապարակումները։"
+
+msgid "Allow access to your direct messages"
+msgstr "Թույլատրել հասանելիությունն անձնական հաղորդագրություններին"
+
+msgid "Allow others to be notified of your posts"
+msgstr "Թույլատրել մյուսներին ծանուցումներ ստանալ հրապարակումներիդ մասին"
+
+msgid "Allows access to direct messages"
+msgstr "Թույլատրում է հասանելիությունն անձնական հաղորդագրություններին"
+
+msgid "An email has been sent to {0}. It includes a confirmation code which you can enter below."
+msgstr "{0} հասցեին ուղարկվել է նամակ՝ հաստատման կոդով։ Մուտքագրիր այդ կոդը ստորև։"
+
+msgid "An email was sent about your account"
+msgstr "Հաշվիդ վերաբերյալ նամակ է ուղարկվել"
+
+msgid "An issue not included in these options"
+msgstr "Այս տարբերակներում չներառված խնդիր"
+
+msgid "Animal sexual abuse"
+msgstr "Կենդանիների նկատմամբ սեռական բռնություն"
+
+msgid "Animal welfare"
+msgstr "Կենդանիների բարեկեցություն"
+
+msgid "Anyone who follows me"
+msgstr "Բոլորը, ովքեր հետևում են ինձ"
+
+msgid "app data"
+msgstr "հավելվածի տվյալներ"
+
+msgid "App Icon"
+msgstr "Հավելվածի պատկերակ"
+
+msgid "App Password"
+msgstr "Հավելվածի գաղտնաբառ"
+
+msgctxt "toast"
+msgid "App password deleted"
+msgstr "Հավելվածի գաղտնաբառը ջնջված է"
+
+msgid "App password name must be unique"
+msgstr "Հավելվածի գաղտնաբառի անվանումը պետք է եզակի լինի"
+
+msgid "App password names can only contain letters, numbers, spaces, hyphens, and underscores"
+msgstr "Հավելվածի գաղտնաբառերի անվանումները կարող են պարունակել միայն տառեր, թվեր, բացատներ, գծիկներ և ընդգծման նշաններ"
+
+msgid "App password names must be at least 4 characters long"
+msgstr "Հավելվածի գաղտնաբառի անվանումը պետք է պարունակի առնվազն 4 նիշ"
+
+msgid "App passwords"
+msgstr "Հավելվածների գաղտնաբառեր"
+
+msgid "App Passwords"
+msgstr "Հավելվածների գաղտնաբառեր"
+
+msgid "Appeal"
+msgstr "Բողոքարկում"
+
+msgid "Appeal approved"
+msgstr "Բողոքարկումը հաստատված է"
+
+msgid "Appeal denied"
+msgstr "Բողոքարկումը մերժված է"
+
+msgid "Appeal label"
+msgstr "Բողոքարկել նշումը"
+
+msgid "Appeal resolved"
+msgstr "Բողոքարկումը քննվել է"
+
+msgid "Appeal this label"
+msgstr "Բողոքարկել այս նշումը"
+
+msgid "Appeal under review"
+msgstr "Բողոքարկումը քննվում է"
+
+msgid "Applied by the author"
+msgstr "Կիրառվել է հեղինակի կողմից"
+
+msgid "Applied to this account"
+msgstr "Կիրառվել է այս հաշվի նկատմամբ"
+
+msgid "Applied to this post"
+msgstr "Կիրառվել է այս հրապարակման նկատմամբ"
+
+msgid "Are you really, really sure?"
+msgstr "Իսկապե՞ս վստահ ես։"
+
+msgid "Are you sure you want to delete the app password \"{0}\"?"
+msgstr "Վստա՞հ ես, որ ցանկանում ես ջնջել «{0}» հավելվածի գաղտնաբառը։"
+
+msgid "Are you sure?"
+msgstr "Վստա՞հ ես։"
+
+msgid "Ask apps and sites not to show my account to logged-out users"
+msgstr "Խնդրել հավելվածներին և կայքերին չցուցադրել իմ հաշիվը մուտք չգործած օգտատերերին"
+
+msgid "Ask apps to hide my posts from algorithmic recommendations"
+msgstr "Խնդրել հավելվածներին չներառել իմ հրապարակումներն ալգորիթմային առաջարկներում"
+
+msgid "At least 8 characters"
+msgstr "Առնվազն 8 նիշ"
+
+msgid "Automation label"
+msgstr "Ավտոմատացման նշում"
+
+msgid "Automation Label"
+msgstr "Ավտոմատացման նշում"
+
+msgid "Autoplay videos and GIFs"
+msgstr "Ավտոմատ նվագարկել տեսանյութերն ու GIF-երը"
+
+msgid "Awaiting review"
+msgstr "Սպասում է քննության"
+
+msgid "Banned activities or security violations"
+msgstr "Արգելված գործողություններ կամ անվտանգության խախտումներ"
+
+msgid "Banned user returning"
+msgstr "Արգելված օգտատիրոջ վերադարձ"
+
+msgid "Birthdate"
+msgstr "Ծննդյան ամսաթիվ"
+
+msgid "Birthday"
+msgstr "Ծննդյան օր"
+
+msgid "Block account?"
+msgstr "Արգելափակե՞լ հաշիվը։"
+
+msgid "Blocked Accounts"
+msgstr "Արգելափակված հաշիվներ"
+
+msgid "Blocked accounts cannot reply in your threads, mention you, or otherwise interact with you."
+msgstr "Արգելափակված հաշիվները չեն կարող պատասխանել քո հրապարակումների շարքերում, հիշատակել քեզ կամ այլ կերպ փոխգործակցել քեզ հետ։"
+
+msgid "Blocked accounts cannot reply in your threads, mention you, or otherwise interact with you. You will not see their content and they will be prevented from seeing yours."
+msgstr "Արգելափակված հաշիվները չեն կարող պատասխանել քո հրապարակումների շարքերում, հիշատակել քեզ կամ այլ կերպ փոխգործակցել քեզ հետ։ Դու չես տեսնի նրանց բովանդակությունը, իսկ նրանք չեն տեսնի քոնը։"
+
+msgid "Blocked lists"
+msgstr "Արգելափակված ցանկեր"
+
+msgctxt "noun"
+msgid "Blocks"
+msgstr "Արգելափակումներ"
+
+msgid "Blue"
+msgstr "Կապույտ"
+
+msgid "Bluesky Moderation Service"
+msgstr "Bluesky-ի բովանդակության վերահսկման ծառայություն"
+
+msgid "Breaking site rules"
+msgstr "Կայքի կանոնների խախտում"
+
+msgid "Cancel appeal"
+msgstr "Չեղարկել բողոքարկումը"
+
+msgid "Cancel subscription"
+msgstr "Չեղարկել բաժանորդագրությունը"
+
+msgid "Cancel subscription?"
+msgstr "Չեղարկե՞լ բաժանորդագրությունը։"
+
+msgid "Canceling…"
+msgstr "Չեղարկվում է…"
+
+msgid "Change app icon"
+msgstr "Փոխել հավելվածի պատկերակը"
+
+msgid "Change app icon to \"{0}\""
+msgstr "Հավելվածի պատկերակը փոխել «{0}» տարբերակով"
+
+msgid "Change Handle"
+msgstr "Փոխել օգտանունը"
+
+msgid "Change moderation service"
+msgstr "Փոխել բովանդակության վերահսկման ծառայությունը"
+
+msgid "Change password dialog"
+msgstr "Գաղտնաբառի փոփոխման պատուհան"
+
+msgid "Change report category"
+msgstr "Փոխել բողոքի կատեգորիան"
+
+msgid "Change report reason"
+msgstr "Փոխել բողոքի պատճառը"
+
+msgid "Change your password"
+msgstr "Փոխիր գաղտնաբառդ"
+
+msgid "Changes app icon"
+msgstr "Փոխում է հավելվածի պատկերակը"
+
+msgid "Changing your password will sign you out. You’ll need to sign in again with your new password."
+msgstr "Գաղտնաբառը փոխելուց հետո դուրս կգաս հաշվից։ Անհրաժեշտ կլինի կրկին մուտք գործել նոր գաղտնաբառով։"
+
+msgid "Chat not found."
+msgstr "Զրույցը չի գտնվել։"
+
+msgid "Chat owners cannot leave a group chat."
+msgstr "Զրույցի սեփականատերերը չեն կարող լքել խմբային զրույցը։"
+
+msgid "Check <0>{currentEmail}</0> for an email with the confirmation code to enter below:"
+msgstr "Ստուգիր <0>{currentEmail}</0> հասցեին ստացված նամակը և ստորև մուտքագրիր հաստատման կոդը։"
+
+msgid "Checking…"
+msgstr "Ստուգվում է…"
+
+msgid "Child safety"
+msgstr "Երեխաների անվտանգություն"
+
+msgid "Child Sexual Abuse Material (CSAM)"
+msgstr "Երեխաների նկատմամբ սեռական բռնության նյութեր (CSAM)"
+
+msgid "Choose domain verification method"
+msgstr "Ընտրել տիրույթի հաստատման եղանակը"
+
+msgid "Clear all storage data"
+msgstr "Մաքրել պահոցի բոլոր տվյալները"
+
+msgid "Clear all storage data (restart after this)"
+msgstr "Մաքրել պահոցի բոլոր տվյալները (այնուհետև վերագործարկել)"
+
+msgid "Clear image cache"
+msgstr "Մաքրել պատկերների ժամանակավոր պահոցը"
+
+msgid "Click here to resend the email"
+msgstr "Սեղմիր այստեղ՝ նամակը կրկին ուղարկելու համար"
+
+msgid "Color"
+msgstr "Գույն"
+
+msgid "Color mode"
+msgstr "Գունային ռեժիմ"
+
+msgid "Complete"
+msgstr "Ավարտել"
+
+msgid "Configure content filtering setting for category: {name}"
+msgstr "Կարգավորել բովանդակության զտումը հետևյալ կատեգորիայի համար՝ {name}"
+
+msgid "Configured in <0>moderation settings</0>."
+msgstr "Կարգավորվում է <0>բովանդակության վերահսկման կարգավորումներում</0>։"
+
+msgid "Contacts imported"
+msgstr "Կոնտակտները ներմուծված են"
+
+msgid "Contacts removed"
+msgstr "Կոնտակտները հեռացված են"
+
+msgid "Content"
+msgstr "Բովանդակություն"
+
+msgid "Content & Media"
+msgstr "Բովանդակություն և մեդիա"
+
+msgid "Content and media"
+msgstr "Բովանդակություն և մեդիա"
+
+msgid "Content by {authorName}"
+msgstr "Բովանդակության հեղինակ՝ {authorName}"
+
+msgid "Content deleted"
+msgstr "Բովանդակությունը ջնջված է"
+
+msgid "Content filters"
+msgstr "Բովանդակության զտիչներ"
+
+msgid "Content Not Available"
+msgstr "Բովանդակությունն անհասանելի է"
+
+msgid "Content promoting or depicting self-harm"
+msgstr "Ինքնավնասումը խրախուսող կամ պատկերող բովանդակություն"
+
+msgid "Content removed"
+msgstr "Բովանդակությունը հեռացված է"
+
+msgid "Content restored"
+msgstr "Բովանդակությունը վերականգնված է"
+
+msgid "Content service"
+msgstr "Բովանդակության ծառայություն"
+
+msgid "Content services"
+msgstr "Բովանդակության ծառայություններ"
+
+msgid "Content taken down by moderation"
+msgstr "Բովանդակությունը հեռացվել է վերահսկման արդյունքում"
+
+msgid "Content unavailable"
+msgstr "Բովանդակությունն անհասանելի է"
+
+msgid "Content Warning"
+msgstr "Բովանդակության զգուշացում"
+
+msgid "Conversation with {authorName}"
+msgstr "Զրույց {authorName}-ի հետ"
+
+msgid "Copy App Password"
+msgstr "Պատճենել հավելվածի գաղտնաբառը"
+
+msgid "Copy host"
+msgstr "Պատճենել հոսթի հասցեն"
+
+msgid "Copy TXT record value"
+msgstr "Պատճենել TXT գրառման արժեքը"
+
+msgid "Copying…"
+msgstr "Պատճենվում է…"
+
+msgid "Could not cancel. Try again."
+msgstr "Չհաջողվեց չեղարկել։ Կրկին փորձիր։"
+
+msgid "Could not save. Try again."
+msgstr "Չհաջողվեց պահպանել։ Կրկին փորձիր։"
+
+msgid "Create report for {0}"
+msgstr "Ստեղծել բողոք {0}-ի վերաբերյալ"
+
+msgid "Created {createdAt}"
+msgstr "Ստեղծվել է {createdAt}"
+
+msgid "Created {date}"
+msgstr "Ստեղծվել է {date}"
+
+msgid "Credentials revoked"
+msgstr "Մուտքի հավատարմագրերը չեղարկված են"
+
+msgid "Current chat"
+msgstr "Ընթացիկ զրույց"
+
+msgid "Current status:"
+msgstr "Ընթացիկ կարգավիճակ՝"
+
+msgid "Current version of post"
+msgstr "Հրապարակման ընթացիկ տարբերակը"
+
+msgid "Custom"
+msgstr "Անհատական"
+
+msgid "Custom feeds"
+msgstr "Հատուկ լրահոսեր"
+
+msgid "Cyan"
+msgstr "Երկնագույն"
+
+msgid "Dangerous challenges or activities"
+msgstr "Վտանգավոր մարտահրավերներ կամ գործողություններ"
+
+msgid "Dangerous substances or drug abuse"
+msgstr "Վտանգավոր նյութեր կամ թմրամիջոցների չարաշահում"
+
+msgid "Dark theme"
+msgstr "Մուգ թեմա"
+
+msgid "Data to transfer"
+msgstr "Փոխանցվող տվյալներ"
+
+msgid "Deactivate account"
+msgstr "Ապաակտիվացնել հաշիվը"
+
+msgid "Deactivate on {0}"
+msgstr "Ապաակտիվացնել {0}-ում"
+
+msgid "Deactivate your account"
+msgstr "Ապաակտիվացրու հաշիվդ"
+
+msgid "Decoration settings"
+msgstr "Զարդարման կարգավորումներ"
+
+msgid "Deepfake adult content"
+msgstr "Կեղծված ինտիմ բովանդակություն"
+
+msgid "Default"
+msgstr "Լռելյայն"
+
+msgid "Default icons"
+msgstr "Լռելյայն պատկերակներ"
+
+msgid "Delete account “{currentHandle}”"
+msgstr "Ջնջել «{currentHandle}» հաշիվը"
+
+msgid "Delete app password"
+msgstr "Ջնջել հավելվածի գաղտնաբառը"
+
+msgid "Delete app password?"
+msgstr "Ջնջե՞լ հավելվածի գաղտնաբառը։"
+
+msgid "Delete contacts"
+msgstr "Ջնջել կոնտակտները"
+
+msgid "Delete my account"
+msgstr "Ջնջել իմ հաշիվը"
+
+msgid "Delete on {0}"
+msgstr "Ջնջել {0}-ում"
+
+msgid "Delete your account"
+msgstr "Ջնջիր հաշիվդ"
+
+msgid "Description: “{0}”"
+msgstr "Նկարագրություն՝ «{0}»"
+
+msgid "Description: “{description}”"
+msgstr "Նկարագրություն՝ «{description}»"
+
+msgid "Destination content service"
+msgstr "Ստացող բովանդակության ծառայություն"
+
+msgctxt "toast"
+msgid "Developer mode disabled"
+msgstr "Մշակողի ռեժիմն անջատված է"
+
+msgctxt "toast"
+msgid "Developer mode enabled"
+msgstr "Մշակողի ռեժիմը միացված է"
+
+msgid "Developer options"
+msgstr "Մշակողի ընտրանքներ"
+
+msgid "Dim"
+msgstr "Մեղմ մուգ"
+
+msgid "Direct message"
+msgstr "Անձնական հաղորդագրություն"
+
+msgid "Direct message from {authorName}"
+msgstr "Անձնական հաղորդագրություն {authorName}-ից"
+
+msgid "Disable Email 2FA"
+msgstr "Անջատել էլ․ փոստով երկփուլ նույնականացումը"
+
+msgid "Disable haptic feedback"
+msgstr "Անջատել թրթռումային արձագանքը"
+
+msgid "Disabled"
+msgstr "Անջատված"
+
+msgid "Display larger alt text badges"
+msgstr "Ցուցադրել այլընտրանքային տեքստի ավելի մեծ նշաններ"
+
+msgid "Do not apply this mute word to users you follow"
+msgstr "Չկիրառել այս լռեցվող բառը քո հետևած օգտատերերի նկատմամբ"
+
+msgid "Domain verified!"
+msgstr "Տիրույթը հաստատված է։"
+
+msgid "Download chat data"
+msgstr "Ներբեռնել զրույցների տվյալները"
+
+msgctxt "button"
+msgid "Download chat data"
+msgstr "Ներբեռնել զրույցների տվյալները"
+
+msgid "Download profile data"
+msgstr "Ներբեռնել անձնական էջի տվյալները"
+
+msgctxt "button"
+msgid "Download profile data"
+msgstr "Ներբեռնել անձնական էջի տվյալները"
+
+msgid "Doxxing"
+msgstr "Անձնական տվյալների վնասաբեր հրապարակում"
+
+msgid "Duration:"
+msgstr "Տևողություն՝"
+
+msgid "Eating disorders"
+msgstr "Սննդային վարքի խանգարումներ"
+
+msgid "Edit notifications from {0}"
+msgstr "Խմբագրել {0}-ից ստացվող ծանուցումները"
+
+msgctxt "toast"
+msgid "Email 2FA disabled"
+msgstr "Էլ․ փոստով երկփուլ նույնականացումն անջատված է"
+
+msgid "Email 2FA enabled"
+msgstr "Էլ․ փոստով երկփուլ նույնականացումը միացված է"
+
+msgid "Enable adult content"
+msgstr "Միացնել մեծահասակների համար նախատեսված բովանդակությունը"
+
+msgid "Enable media players for"
+msgstr "Միացնել մեդիայի նվագարկիչները հետևյալ ծառայությունների համար"
+
+msgid "Enable push notifications"
+msgstr "Միացնել սարքի ծանուցումները"
+
+msgid "Enable trending topics"
+msgstr "Միացնել տարածված թեմաները"
+
+msgid "Enable trending videos in your Discover feed"
+msgstr "Միացնել տարածված տեսանյութերը «Բացահայտել» լրահոսում"
+
+msgid "Enabled"
+msgstr "Միացված"
+
+msgid "Enter a valid service URL."
+msgstr "Մուտքագրիր ծառայության վավեր հղում։"
+
+msgid "Enter a valid URL."
+msgstr "Մուտքագրիր վավեր հղում։"
+
+msgid "Enter a word or tag"
+msgstr "Մուտքագրիր բառ կամ պիտակ"
+
+msgid "Enter the domain you want to use"
+msgstr "Մուտքագրիր այն տիրույթը, որը ցանկանում ես օգտագործել"
+
+msgid "Enter your birthdate"
+msgstr "Մուտքագրիր ծննդյան ամսաթիվդ"
+
+msgid "Error getting the latest data."
+msgstr "Վերջին տվյալները ստանալիս սխալ է տեղի ունեցել։"
+
+msgid "Error loading preference"
+msgstr "Կարգավորումը բեռնելիս սխալ է տեղի ունեցել"
+
+msgid "Error occurred while saving file"
+msgstr "Ֆայլը պահպանելիս սխալ է տեղի ունեցել"
+
+msgid "Everything else"
+msgstr "Մնացած ամեն ինչ"
+
+msgid "Exclude users you follow"
+msgstr "Բացառել քո հետևած օգտատերերին"
+
+msgid "Experimental"
+msgstr "Փորձարարական"
+
+msgid "Expired"
+msgstr "Ժամկետն ավարտված է"
+
+msgid "Expires {0}"
+msgstr "Ժամկետն ավարտվում է {0}"
+
+msgid "Expires in {0}"
+msgstr "Ժամկետն ավարտվում է {0} հետո"
+
+msgid "Export my data"
+msgstr "Արտահանել իմ տվյալները"
+
+msgid "Export my profile data"
+msgstr "Արտահանել իմ անձնական էջի տվյալները"
+
+msgid "External media"
+msgstr "Արտաքին մեդիա"
+
+msgid "External Media Preferences"
+msgstr "Արտաքին մեդիայի կարգավորումներ"
+
+msgid "Extremist content"
+msgstr "Ծայրահեղական բովանդակություն"
+
+msgid "Failed to change handle. Please try again."
+msgstr "Չհաջողվեց փոխել օգտանունը։ Կրկին փորձիր։"
+
+msgid "Failed to create app password. Please try again."
+msgstr "Չհաջողվեց ստեղծել հավելվածի գաղտնաբառը։ Կրկին փորձիր։"
+
+msgid "Failed to load preference."
+msgstr "Չհաջողվեց բեռնել կարգավորումը։"
+
+msgid "Failed to save settings. Please try again."
+msgstr "Չհաջողվեց պահպանել կարգավորումները։ Կրկին փորձիր։"
+
+msgctxt "toast"
+msgid "Failed to save your interests."
+msgstr "Չհաջողվեց պահպանել հետաքրքրություններդ։"
+
+msgid "Failed to submit appeal. Please try again."
+msgstr "Չհաջողվեց ուղարկել բողոքարկումը։ Կրկին փորձիր։"
+
+msgid "Failed to verify handle. Please try again."
+msgstr "Չհաջողվեց հաստատել օգտանունը։ Կրկին փորձիր։"
+
+msgid "Fake account or bot"
+msgstr "Կեղծ հաշիվ կամ բոտ"
+
+msgid "False information about elections"
+msgstr "Ընտրությունների մասին կեղծ տեղեկություն"
+
+msgid "Feed"
+msgstr "Լրահոս"
+
+msgid "Feed “{0}”"
+msgstr "«{0}» լրահոս"
+
+msgid "File saved successfully!"
+msgstr "Ֆայլը հաջողությամբ պահպանվել է։"
+
+msgid "Find and invite friends"
+msgstr "Գտնել և հրավիրել ընկերներին"
+
+msgid "Find people you know"
+msgstr "Գտնել ծանոթ մարդկանց"
+
+msgid "Following Feed Preferences"
+msgstr "Հետևած հաշիվների լրահոսի կարգավորումներ"
+
+msgid "Font"
+msgstr "Տառատեսակ"
+
+msgid "Font size"
+msgstr "Տառաչափ"
+
+msgid "For security reasons, you won't be able to view this again. If you lose this app password, you'll need to generate a new one."
+msgstr "Անվտանգության նկատառումներով այլևս չես կարողանա դիտել սա։ Եթե կորցնես հավելվածի այս գաղտնաբառը, անհրաժեշտ կլինի նորը ստեղծել։"
+
+msgid "For the best experience, we recommend using the theme font."
+msgstr "Լավագույն տեսքի համար խորհուրդ ենք տալիս օգտագործել թեմայի տառատեսակը։"
+
+msgid "Forever"
+msgstr "Անժամկետ"
+
+msgid "From"
+msgstr "Սկսած"
+
+msgid "Gallery"
+msgstr "Պատկերասրահ"
+
+msgid "Get notifications when people follow you."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ սկսում են հետևել քեզ։"
+
+msgid "Get notifications when people like your posts."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ հավանում են հրապարակումներդ։"
+
+msgid "Get notifications when people like your reposts."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ հավանում են վերահրապարակումներդ։"
+
+msgid "Get notifications when people mention you."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ հիշատակում են քեզ։"
+
+msgid "Get notifications when people quote your posts."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ մեջբերում են հրապարակումներդ։"
+
+msgid "Get notifications when people reply to your posts."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ պատասխանում են հրապարակումներիդ։"
+
+msgid "Get notifications when people repost your posts."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ վերահրապարակում են հրապարակումներդ։"
+
+msgid "Get notifications when people repost your reposts."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ վերահրապարակում են վերահրապարակումներդ։"
+
+msgid "Get notifications when people send you message requests."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ հաղորդագրությունների հարցումներ են ուղարկում քեզ։"
+
+msgid "Get notifications when people send you messages."
+msgstr "Ստացիր ծանուցումներ, երբ մարդիկ հաղորդագրություններ են ուղարկում քեզ։"
+
+msgid "Glorification of violence"
+msgstr "Բռնության գովաբանում"
+
+msgid "Go to account settings"
+msgstr "Անցնել հաշվի կարգավորումներին"
+
+msgid "Graphic violent content"
+msgstr "Բռնության բացահայտ տեսարաններ պարունակող բովանդակություն"
+
+msgid "Green"
+msgstr "Կանաչ"
+
+msgid "Grooming or predatory behavior"
+msgstr "Շահագործման նպատակով վստահության ձեռքբերում կամ գիշատիչ վարքագիծ"
+
+msgid "Hacking or system attacks"
+msgstr "Համակարգերի կոտրում կամ հարձակումներ"
+
+msgid "Handle already taken. Please try a different one."
+msgstr "Օգտանունն արդեն զբաղված է։ Փորձիր մեկ ուրիշը։"
+
+msgid "Handle changed!"
+msgstr "Օգտանունը փոխված է։"
+
+msgid "Handle too long. Please try a shorter one."
+msgstr "Օգտանունը չափազանց երկար է։ Փորձիր ավելի կարճ տարբերակ։"
+
+msgid "Haptics"
+msgstr "Թրթռումային արձագանք"
+
+msgid "Harassment or hate"
+msgstr "Հետապնդում կամ ատելություն"
+
+msgid "Harmful or high-risk activities"
+msgstr "Վնասակար կամ բարձր ռիսկով գործողություններ"
+
+msgid "Harming or endangering minors"
+msgstr "Անչափահասներին վնասելը կամ վտանգելը"
+
+msgid "Hate speech"
+msgstr "Ատելության խոսք"
+
+msgid "Here is your app password!"
+msgstr "Ահա հավելվածի գաղտնաբառդ։"
+
+msgid "Hide subtle interface borders"
+msgstr "Թաքցնել միջերեսի նուրբ եզրագծերը"
+
+msgid "Hide verification badges"
+msgstr "Թաքցնել հաստատման նշանները"
+
+msgid "Hides the content"
+msgstr "Թաքցնում է բովանդակությունը"
+
+msgid "Host:"
+msgstr "Հոսթ՝"
+
+msgid "Human trafficking"
+msgstr "Մարդկանց թրաֆիքինգ"
+
+msgid "I have a code"
+msgstr "Ես կոդ ունեմ"
+
+msgid "I have my own domain"
+msgstr "Ես սեփական տիրույթ ունեմ"
+
+msgid "If none are selected, all languages will be shown in your feeds."
+msgstr "Եթե ոչ մի լեզու չընտրես, լրահոսերում կցուցադրվեն բոլոր լեզուներով հրապարակումները։"
+
+msgid "If this page doesn’t open, your hosting provider can deactivate your account for you."
+msgstr "Եթե այս էջը չի բացվում, հոսթինգի մատակարարդ կարող է ապաակտիվացնել հաշիվդ։"
+
+msgid "If this page doesn’t open, your hosting provider can delete your account for you."
+msgstr "Եթե այս էջը չի բացվում, հոսթինգի մատակարարդ կարող է ջնջել հաշիվդ։"
+
+msgid "If you want to change your password, we will send you a code to verify that this is your account."
+msgstr "Գաղտնաբառդ փոխելու համար կուղարկենք կոդ՝ հաստատելու, որ սա քո հաշիվն է։"
+
+msgid "If you're trying to change your handle or email, do so before you deactivate."
+msgstr "Եթե ցանկանում ես փոխել օգտանունդ կամ էլ․ փոստիդ հասցեն, արա դա ապաակտիվացումից առաջ։"
+
+msgid "Image cache cleared"
+msgstr "Պատկերների ժամանակավոր պահոցը մաքրված է"
+
+msgid "Image cache cleared, freed {0}"
+msgstr "Պատկերների ժամանակավոր պահոցը մաքրված է, ազատվել է {0}"
+
+msgid "Impersonation"
+msgstr "Ուրիշի անունից ներկայանալը"
+
+msgid "In-app"
+msgstr "Հավելվածում"
+
+msgid "In-app notifications"
+msgstr "Հավելվածի ներսում ծանուցումներ"
+
+msgid "In-app, everyone"
+msgstr "Հավելվածում՝ բոլորից"
+
+msgid "In-app, people you follow"
+msgstr "Հավելվածում՝ քո հետևած մարդկանցից"
+
+msgid "In-app, push"
+msgstr "Հավելվածում և սարքում"
+
+msgid "In-app, push, everyone"
+msgstr "Հավելվածում և սարքում՝ բոլորից"
+
+msgid "In-app, push, people you follow"
+msgstr "Հավելվածում և սարքում՝ քո հետևած մարդկանցից"
+
+msgid "Indigo"
+msgstr "Ինդիգո"
+
+msgid "Interaction settings"
+msgstr "Փոխգործակցության կարգավորումներ"
+
+msgid "Interface borders"
+msgstr "Միջերեսի եզրագծեր"
+
+msgid "Invalid handle. Please try a different one."
+msgstr "Անվավեր օգտանուն։ Փորձիր մեկ ուրիշը։"
+
+msgid "Invalid report subject"
+msgstr "Բողոքի անվավեր առարկա"
+
+msgid "Joined {createdAt}"
+msgstr "Միացել է {createdAt}"
+
+msgid "Label applied"
+msgstr "Նշումը կիրառվել է"
+
+msgid "Label removed"
+msgstr "Նշումը հեռացվել է"
+
+msgid "Label: {labelName}"
+msgstr "Նշում՝ {labelName}"
+
+msgid "Labeled by {0}."
+msgstr "Նշագրել է {0}-ը։"
+
+msgid "Labeled by the author."
+msgstr "Նշագրել է հեղինակը։"
+
+msgid "Labeler"
+msgstr "Նշագրող ծառայություն"
+
+msgid "Labels applied to this post"
+msgstr "Այս հրապարակման նկատմամբ կիրառված նշումներ"
+
+msgid "Labels on this account"
+msgstr "Այս հաշվի նշումները"
+
+msgid "Labels on this post"
+msgstr "Այս հրապարակման նշումները"
+
+msgid "Labels on your account"
+msgstr "Քո հաշվի նշումները"
+
+msgid "Larger"
+msgstr "Ավելի մեծ"
+
+msgid "Later"
+msgstr "Ավելի ուշ"
+
+msgid "Learn More"
+msgstr "Իմանալ ավելին"
+
+msgid "Likes of your reposts"
+msgstr "Քո վերահրապարակումների հավանումները"
+
+msgid "Limited profile"
+msgstr "Սահմանափակ անձնական էջ"
+
+msgid "List"
+msgstr "Ցանկ"
+
+msgid "List members"
+msgstr "Ցանկի անդամներ"
+
+msgid "List unavailable"
+msgstr "Ցանկն անհասանելի է"
+
+msgid "Live status"
+msgstr "Ուղիղ եթերի կարգավիճակ"
+
+msgid "Loading notification settings"
+msgstr "Ծանուցումների կարգավորումները բեռնվում են"
+
+msgid "Loading your account data…"
+msgstr "Հաշվիդ տվյալները բեռնվում են…"
+
+msgid "Manage saved feeds"
+msgstr "Կառավարել պահպանված լրահոսերը"
+
+msgid "Manage verification settings"
+msgstr "Կառավարել հաստատման կարգավորումները"
+
+msgid "Manage your muted words and tags"
+msgstr "Կառավարել լռեցված բառերն ու պիտակները"
+
+msgid "Mark all actions as read"
+msgstr "Բոլոր գործողությունները նշել որպես կարդացված"
+
+msgid "Mark all reports as read"
+msgstr "Բոլոր բողոքները նշել որպես կարդացված"
+
+msgid "Mentions"
+msgstr "Հիշատակումներ"
+
+msgid "Minor harassment or bullying"
+msgstr "Անչափահասի հետապնդում կամ ճնշում"
+
+msgid "Misleading"
+msgstr "Մոլորեցնող բովանդակություն"
+
+msgid "Moderation details"
+msgstr "Բովանդակության վերահսկման մանրամասներ"
+
+msgid "Moderation inbox"
+msgstr "Վերահսկման ծանուցումներ"
+
+msgid "Moderation inbox settings"
+msgstr "Վերահսկման ծանուցումների կարգավորումներ"
+
+msgid "Moderation lists"
+msgstr "Բովանդակության վերահսկման ցանկեր"
+
+msgid "Moderation Lists"
+msgstr "Բովանդակության վերահսկման ցանկեր"
+
+msgid "Moderation notice"
+msgstr "Վերահսկման ծանուցում"
+
+msgid "moderation settings"
+msgstr "բովանդակության վերահսկման կարգավորումներ"
+
+msgid "Moderation tools"
+msgstr "Բովանդակության վերահսկման գործիքներ"
+
+msgid "Mute in:"
+msgstr "Լռեցնել հետևյալում՝"
+
+msgid "Mute this word for 24 hours"
+msgstr "Լռեցնել այս բառը 24 ժամով"
+
+msgid "Mute this word for 30 days"
+msgstr "Լռեցնել այս բառը 30 օրով"
+
+msgid "Mute this word for 7 days"
+msgstr "Լռեցնել այս բառը 7 օրով"
+
+msgid "Mute this word in post text and tags"
+msgstr "Լռեցնել այս բառը հրապարակումների տեքստում և պիտակներում"
+
+msgid "Mute this word in tags only"
+msgstr "Լռեցնել այս բառը միայն պիտակներում"
+
+msgid "Mute this word until you unmute it"
+msgstr "Լռեցնել այս բառը մինչև լռեցումը չեղարկես"
+
+msgid "Muted Accounts"
+msgstr "Լռեցված հաշիվներ"
+
+msgid "Muted accounts have their posts removed from your feed and from your notifications. Mutes are completely private."
+msgstr "Լռեցված հաշիվների հրապարակումները հեռացվում են քո լրահոսից և ծանուցումներից։ Լռեցումները լիովին գաղտնի են։"
+
+msgid "Muted lists"
+msgstr "Լռեցված ցանկեր"
+
+msgid "Muted words & tags"
+msgstr "Լռեցված բառեր և պիտակներ"
+
+msgid "My birthdate"
+msgstr "Իմ ծննդյան ամսաթիվը"
+
+msgid "Network services"
+msgstr "Ցանցային ծառայություններ"
+
+msgctxt "action"
+msgid "New"
+msgstr "Նոր"
+
+msgctxt "new content pill"
+msgid "New"
+msgstr "Նոր"
+
+msgctxt "nux-description"
+msgid "New"
+msgstr "Նոր"
+
+msgid "New followers"
+msgstr "Նոր հետևորդներ"
+
+msgid "New handle"
+msgstr "Նոր օգտանուն"
+
+msgid "New list"
+msgstr "Նոր ցանկ"
+
+msgid "News feed settings"
+msgstr "Նորությունների լրահոսի կարգավորումներ"
+
+msgid "No actions against you"
+msgstr "Քո նկատմամբ գործողություններ չեն կատարվել"
+
+msgid "No actions match this filter"
+msgstr "Այս զտիչին համապատասխան գործողություններ չկան"
+
+msgid "No app passwords yet"
+msgstr "Դեռ հավելվածների գաղտնաբառեր չկան"
+
+msgid "No reports match this filter"
+msgstr "Այս զտիչին համապատասխան բողոքներ չկան"
+
+msgid "Non-consensual intimate imagery"
+msgstr "Առանց համաձայնության տարածված ինտիմ պատկերներ"
+
+msgid "None"
+msgstr "Ոչ մեկը"
+
+msgid "Not available on this platform."
+msgstr "Հասանելի չէ այս հարթակում։"
+
+msgid "Notice"
+msgstr "Ծանուցում"
+
+msgid "Notification preferences"
+msgstr "Ծանուցումների նախընտրություններ"
+
+msgid "Notification Settings"
+msgstr "Ծանուցումների կարգավորումներ"
+
+msgid "Off"
+msgstr "Անջատված"
+
+msgid "On"
+msgstr "Միացված"
+
+msgid "Only followers who I follow"
+msgstr "Միայն այն հետևորդները, որոնց ես հետևում եմ"
+
+msgid "Open account"
+msgstr "Բացել հաշիվը"
+
+msgid "Open chat"
+msgstr "Բացել զրույցը"
+
+msgid "Open content"
+msgstr "Բացել բովանդակությունը"
+
+msgid "Open feed"
+msgstr "Բացել լրահոսը"
+
+msgid "Open list"
+msgstr "Բացել ցանկը"
+
+msgid "Open muted words and tags settings"
+msgstr "Բացել լռեցված բառերի և պիտակների կարգավորումները"
+
+msgid "Open post"
+msgstr "Բացել հրապարակումը"
+
+msgid "Open starter pack"
+msgstr "Բացել մեկնարկային հավաքածուն"
+
+msgid "Open system log"
+msgstr "Բացել համակարգային մատյանը"
+
+msgid "Orange"
+msgstr "Նարնջագույն"
+
+msgid "Other child safety issue"
+msgstr "Երեխաների անվտանգության այլ խնդիր"
+
+msgid "Other dangerous content"
+msgstr "Այլ վտանգավոր բովանդակություն"
+
+msgid "Other harassing or hateful content"
+msgstr "Այլ հետապնդող կամ ատելություն արտահայտող բովանդակություն"
+
+msgid "Other misleading content"
+msgstr "Այլ մոլորեցնող բովանդակություն"
+
+msgid "Other network rule-breaking"
+msgstr "Ցանցի կանոնների այլ խախտում"
+
+msgid "Other sexual violence content"
+msgstr "Սեռական բռնության այլ բովանդակություն"
+
+msgid "Other violent content"
+msgstr "Այլ բռնի բովանդակություն"
+
+msgid "Outline"
+msgstr "Եզրագիծ"
+
+msgid "Password must be at least 8 characters long."
+msgstr "Գաղտնաբառը պետք է պարունակի առնվազն 8 նիշ։"
+
+msgid "Password successfully reset. Please sign in with your new password."
+msgstr "Գաղտնաբառը հաջողությամբ վերականգնվել է։ Մուտք գործիր նոր գաղտնաբառով։"
+
+msgid "Photos & videos"
+msgstr "Լուսանկարներ և տեսանյութեր"
+
+msgid "Pink"
+msgstr "Վարդագույն"
+
+msgid "Please enter a password. It must be at least 8 characters long."
+msgstr "Մուտքագրիր գաղտնաբառ։ Այն պետք է պարունակի առնվազն 8 նիշ։"
+
+msgid "Please enter a unique name for this app password or use our randomly generated one."
+msgstr "Մուտքագրիր հավելվածի այս գաղտնաբառի եզակի անվանում կամ օգտագործիր մեր պատահականորեն ստեղծած անվանումը։"
+
+msgid "Please enter a valid word, tag, or phrase to mute"
+msgstr "Մուտքագրիր լռեցման համար վավեր բառ, պիտակ կամ արտահայտություն"
+
+msgid "Please enter the code you received and the new password you would like to use."
+msgstr "Մուտքագրիր ստացված կոդը և նոր գաղտնաբառը, որը ցանկանում ես օգտագործել։"
+
+msgid "Please select a moderation service"
+msgstr "Ընտրիր բովանդակության վերահսկման ծառայություն"
+
+msgid "Please select a reason for this report"
+msgstr "Ընտրիր այս բողոքի պատճառը"
+
+msgid "Post Hidden by Muted Word"
+msgstr "Հրապարակումը թաքցված է լռեցված բառի պատճառով"
+
+msgid "Post Hidden by You"
+msgstr "Հրապարակումը թաքցվել է քո կողմից"
+
+msgid "Post Interaction Settings"
+msgstr "Հրապարակումների փոխգործակցության կարգավորումներ"
+
+msgid "Post unavailable"
+msgstr "Հրապարակումն անհասանելի է"
+
+msgid "Posted {0}"
+msgstr "Հրապարակվել է {0}"
+
+msgid "Posted {date}"
+msgstr "Հրապարակվել է {date}"
+
+msgid "Posts, Replies"
+msgstr "Հրապարակումներ, պատասխաններ"
+
+msgid "Primary language"
+msgstr "Հիմնական լեզու"
+
+msgid "Privacy and Security"
+msgstr "Գաղտնիություն և անվտանգություն"
+
+msgid "Privacy and Security settings"
+msgstr "Գաղտնիության և անվտանգության կարգավորումներ"
+
+msgid "Privacy violation of a minor"
+msgstr "Անչափահասի գաղտնիության խախտում"
+
+msgid "Profile decorations"
+msgstr "Անձնական էջի զարդարանքներ"
+
+msgid "Promoting or selling prohibited items or services"
+msgstr "Արգելված ապրանքների կամ ծառայությունների գովազդ կամ վաճառք"
+
+msgid "Purple"
+msgstr "Մանուշակագույն"
+
+msgid "Push"
+msgstr "Սարքի ծանուցումներ"
+
+msgid "Push notifications"
+msgstr "Սարքի ծանուցումներ"
+
+msgid "Push, everyone"
+msgstr "Սարքում՝ բոլորից"
+
+msgid "Push, people you follow"
+msgstr "Սարքում՝ քո հետևած մարդկանցից"
+
+msgid "Quote settings"
+msgstr "Մեջբերումների կարգավորումներ"
+
+msgid "Quotes"
+msgstr "Մեջբերումներ"
+
+msgid "Read our Community Guidelines"
+msgstr "Կարդալ համայնքի կանոնները"
+
+msgid "Read our Terms of Service"
+msgstr "Կարդալ օգտագործման պայմանները"
+
+msgid "Reason for appeal"
+msgstr "Բողոքարկման պատճառը"
+
+msgid "Reason:"
+msgstr "Պատճառ՝"
+
+msgid "Receive in-app notifications"
+msgstr "Ստանալ ծանուցումներ հավելվածում"
+
+msgid "Receive push notifications"
+msgstr "Ստանալ ծանուցումներ սարքում"
+
+msgid "Red"
+msgstr "Կարմիր"
+
+msgid "Remove account"
+msgstr "Հեռացնել հաշիվը"
+
+msgid "Remove all contacts"
+msgstr "Հեռացնել բոլոր կոնտակտները"
+
+msgid "Remove from quick access?"
+msgstr "Հեռացնե՞լ արագ հասանելիության ցանկից։"
+
+msgid "Remove member"
+msgstr "Հեռացնել անդամին"
+
+msgid "Remove mute word from your list"
+msgstr "Հեռացնել լռեցված բառը քո ցանկից"
+
+msgid "Remove suggestion"
+msgstr "Հեռացնել առաջարկը"
+
+msgid "Remove unavailable moderation services"
+msgstr "Հեռացնել բովանդակության վերահսկման անհասանելի ծառայությունները"
+
+msgid "Renew"
+msgstr "Երկարաձգել"
+
+msgid "Renew duration"
+msgstr "Երկարաձգել տևողությունը"
+
+msgid "Renew mute word"
+msgstr "Երկարաձգել բառի լռեցումը"
+
+msgid "Reply Hidden by Thread Author"
+msgstr "Պատասխանը թաքցվել է հրապարակումների շարքի հեղինակի կողմից"
+
+msgid "Reply Hidden by You"
+msgstr "Պատասխանը թաքցվել է քո կողմից"
+
+msgid "Reply settings"
+msgstr "Պատասխանների կարգավորումներ"
+
+msgid "Report dialog"
+msgstr "Բողոքի պատուհան"
+
+msgid "Report resolved"
+msgstr "Բողոքը քննվել է"
+
+msgid "Report this article"
+msgstr "Բողոքարկել այս հոդվածը"
+
+msgid "Report this conversation"
+msgstr "Բողոքարկել այս զրույցը"
+
+msgid "Report this feed"
+msgstr "Բողոքարկել այս լրահոսը"
+
+msgid "Report this gallery"
+msgstr "Բողոքարկել այս պատկերասրահը"
+
+msgid "Report this link"
+msgstr "Բողոքարկել այս հղումը"
+
+msgid "Report this list"
+msgstr "Բողոքարկել այս ցանկը"
+
+msgid "Report this livestream"
+msgstr "Բողոքարկել այս ուղիղ եթերը"
+
+msgid "Report this message"
+msgstr "Բողոքարկել այս հաղորդագրությունը"
+
+msgid "Report this photo"
+msgstr "Բողոքարկել այս լուսանկարը"
+
+msgid "Report this post"
+msgstr "Բողոքարկել այս հրապարակումը"
+
+msgid "Report this publication"
+msgstr "Բողոքարկել այս հրատարակությունը"
+
+msgid "Report this record"
+msgstr "Բողոքարկել այս գրառումը"
+
+msgid "Report this Starter Pack"
+msgstr "Բողոքարկել այս մեկնարկային հավաքածուն"
+
+msgid "Report this user"
+msgstr "Բողոքարկել այս օգտատիրոջը"
+
+msgid "Reporting restricted"
+msgstr "Բողոքների ուղարկումը սահմանափակված է"
+
+msgid "Reposts of your reposts"
+msgstr "Քո վերահրապարակումների վերահրապարակումները"
+
+msgid "Request code"
+msgstr "Պահանջել կոդ"
+
+msgid "Require alt text before posting"
+msgstr "Հրապարակելուց առաջ պահանջել այլընտրանքային տեքստ"
+
+msgid "Resend email"
+msgstr "Կրկին ուղարկել նամակը"
+
+msgctxt "moderation-report-filter"
+msgid "Resolved"
+msgstr "Քննված է"
+
+msgid "Restart"
+msgstr "Վերագործարկել"
+
+msgid "Restart required"
+msgstr "Անհրաժեշտ է վերագործարկել"
+
+msgid "Save birthdate"
+msgstr "Պահպանել ծննդյան ամսաթիվը"
+
+msgid "Save content service"
+msgstr "Պահպանել բովանդակության ծառայությունը"
+
+msgid "Save image CDN"
+msgstr "Պահպանել պատկերների CDN-ը"
+
+msgid "Save new handle"
+msgstr "Պահպանել նոր օգտանունը"
+
+msgid "Saving…"
+msgstr "Պահպանվում է…"
+
+msgid "Scam"
+msgstr "Խարդախություն"
+
+msgid "Select a reason"
+msgstr "Ընտրել պատճառը"
+
+msgid "Select app language"
+msgstr "Ընտրել հավելվածի լեզուն"
+
+msgid "Select content languages"
+msgstr "Ընտրել բովանդակության լեզուները"
+
+msgid "Select how long to mute this word for."
+msgstr "Ընտրիր այս բառի լռեցման տևողությունը։"
+
+msgid "Select moderation service"
+msgstr "Ընտրել բովանդակության վերահսկման ծառայությունը"
+
+msgid "Select primary language"
+msgstr "Ընտրել հիմնական լեզուն"
+
+msgid "Select translation provider"
+msgstr "Ընտրել թարգմանության մատակարարին"
+
+msgid "Select what content this mute word should apply to."
+msgstr "Ընտրիր, թե որ բովանդակության նկատմամբ պետք է կիրառվի այս բառի լռեցումը։"
+
+msgid "Select which language to use for the app's user interface."
+msgstr "Ընտրիր հավելվածի միջերեսի լեզուն։"
+
+msgid "Select which languages you want your subscribed feeds to include. If none are selected, all languages will be shown."
+msgstr "Ընտրիր այն լեզուները, որոնցով ցանկանում ես տեսնել բովանդակություն քո բաժանորդագրված լրահոսերում։ Եթե ոչ մեկը չընտրես, կցուցադրվեն բոլոր լեզուները։"
+
+msgid "Select your preferred language for translations in your feed."
+msgstr "Ընտրիր լրահոսում թարգմանությունների նախընտրելի լեզուն։"
+
+msgid "Select your preferred notification channels"
+msgstr "Ընտրիր ծանուցումներ ստանալու նախընտրելի եղանակները"
+
+msgid "Self-harm or dangerous behaviors"
+msgstr "Ինքնավնասում կամ վտանգավոր վարքագիծ"
+
+msgctxt "toast"
+msgid "Settings saved"
+msgstr "Կարգավորումները պահպանված են"
+
+msgid "Share my profile"
+msgstr "Կիսվել իմ անձնական էջով"
+
+msgid "Show account status"
+msgstr "Ցուցադրել հաշվի կարգավիճակը"
+
+msgid "Show anyway"
+msgstr "Այնուամենայնիվ ցուցադրել"
+
+msgid "Show automation label"
+msgstr "Ցուցադրել ավտոմատացման նշումը"
+
+msgid "Show post replies in a threaded tree view"
+msgstr "Ցուցադրել հրապարակման պատասխանները ծառաձև կառուցվածքով"
+
+msgid "Show quote posts"
+msgstr "Ցուցադրել մեջբերմամբ հրապարակումները"
+
+msgid "Show replies"
+msgstr "Ցուցադրել պատասխանները"
+
+msgid "Show reposts"
+msgstr "Ցուցադրել վերահրապարակումները"
+
+msgid "Show samples of your saved feeds in your Following feed"
+msgstr "Քո հետևած հաշիվների լրահոսում ցուցադրել պահպանված լրահոսերի օրինակներ"
+
+msgid "Smaller"
+msgstr "Ավելի փոքր"
+
+msgid "Some account features may be restricted."
+msgstr "Հաշվի որոշ գործառույթներ կարող են սահմանափակված լինել։"
+
+msgid "Something went wrong, please try again"
+msgstr "Ինչ-որ բան սխալ է տեղի ունեցել։ Կրկին փորձիր"
+
+msgid "Something went wrong. Please try again."
+msgstr "Ինչ-որ բան սխալ է տեղի ունեցել։ Կրկին փորձիր։"
+
+msgid "Sort replies"
+msgstr "Դասավորել պատասխանները"
+
+msgid "Sort replies by"
+msgstr "Դասավորել պատասխաններն ըստ"
+
+msgid "Sort replies to the same post by:"
+msgstr "Միևնույն հրապարակման պատասխանները դասավորել ըստ՝"
+
+msgid "Source content service"
+msgstr "Սկզբնաղբյուրի բովանդակության ծառայություն"
+
+msgid "Source: {0}"
+msgstr "Աղբյուր՝ {0}"
+
+msgid "Source: <0>{sourceName}</0>"
+msgstr "Աղբյուր՝ <0>{sourceName}</0>"
+
+msgid "Spam"
+msgstr "Սպամ"
+
+msgid "Spam or other inauthentic behavior or deception"
+msgstr "Սպամ, այլ ոչ իսկական վարքագիծ կամ խաբեություն"
+
+msgid "Start over"
+msgstr "Սկսել սկզբից"
+
+msgid "Starter Pack"
+msgstr "Մեկնարկային հավաքածու"
+
+msgid "Starter pack unavailable"
+msgstr "Մեկնարկային հավաքածուն անհասանելի է"
+
+msgid "Starter packs"
+msgstr "Մեկնարկային հավաքածուներ"
+
+msgid "Status unavailable"
+msgstr "Կարգավիճակն անհասանելի է"
+
+msgid "Submit appeal"
+msgstr "Ուղարկել բողոքարկումը"
+
+msgid "Submit report"
+msgstr "Ուղարկել բողոքը"
+
+msgid "System log"
+msgstr "Համակարգային մատյան"
+
+msgid "Tags only"
+msgstr "Միայն պիտակներ"
+
+msgid "Targeted harassment"
+msgstr "Թիրախային հետապնդում"
+
+msgid "Teal"
+msgstr "Կապտականաչ"
+
+msgid "Text & tags"
+msgstr "Տեքստ և պիտակներ"
+
+msgid "The app will be restarted"
+msgstr "Հավելվածը կվերագործարկվի"
+
+msgid "The appeal window has closed."
+msgstr "Բողոքարկման ժամկետն ավարտվել է։"
+
+msgid "The author of this thread has hidden this reply."
+msgstr "Այս հրապարակումների շարքի հեղինակը թաքցրել է պատասխանը։"
+
+msgid "The birthdate you've entered means you are under 18 years old. Certain content and features may be unavailable to you."
+msgstr "Մուտքագրած ծննդյան ամսաթվի համաձայն՝ 18 տարեկանից փոքր ես։ Որոշ բովանդակություն և գործառույթներ կարող են անհասանելի լինել քեզ։"
+
+msgid "The CDN you choose can see your IP address and which images you load."
+msgstr "Քո ընտրած CDN-ը կարող է տեսնել IP հասցեդ և բեռնվող պատկերները։"
+
+msgid "The moderation service is temporarily unavailable. Please try again later."
+msgstr "Բովանդակության վերահսկման ծառայությունը ժամանակավորապես անհասանելի է։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "The service URL must use HTTPS."
+msgstr "Ծառայության հասցեն պետք է օգտագործի HTTPS։"
+
+msgid "The URL must use HTTPS."
+msgstr "Հասցեն պետք է օգտագործի HTTPS։"
+
+msgid "Theme"
+msgstr "Թեմա"
+
+msgid "There is no time limit for account deactivation, come back any time."
+msgstr "Հաշվի ապաակտիվացման ժամկետը սահմանափակված չէ։ Կարող ես վերադառնալ ցանկացած պահի։"
+
+msgid "These settings only apply to the Following feed."
+msgstr "Այս կարգավորումները վերաբերում են միայն քո հետևած հաշիվների լրահոսին։"
+
+msgid "This confirmation code is not valid. Please try again."
+msgstr "Հաստատման այս կոդն անվավեր է։ Կրկին փորձիր։"
+
+msgid "This content is not available because one of the users involved has blocked the other."
+msgstr "Այս բովանդակությունն անհասանելի է, քանի որ ներգրավված օգտատերերից մեկը մյուսին արգելափակել է։"
+
+msgid "This handle is reserved. Please try a different one."
+msgstr "Այս օգտանունն ամրագրված է։ Փորձիր այլ տարբերակ։"
+
+msgid "This information is private and not shared with other users."
+msgstr "Այս տեղեկությունը գաղտնի է և չի փոխանցվում այլ օգտատերերին։"
+
+msgid "This label was applied by the author."
+msgstr "Այս նշումը կիրառվել է հեղինակի կողմից։"
+
+msgid "This label was applied by you."
+msgstr "Այս նշումը կիրառվել է քո կողմից։"
+
+msgid "This subject can no longer be appealed."
+msgstr "Այս առարկայի վերաբերյալ այլևս հնարավոր չէ բողոքարկել։"
+
+msgid "This subject has already been appealed."
+msgstr "Այս առարկայի վերաբերյալ արդեն բողոքարկում է ներկայացվել։"
+
+msgid "This user has blocked you. You cannot view their content."
+msgstr "Այս օգտատերն արգելափակել է քեզ։ Չես կարող դիտել նրա բովանդակությունը։"
+
+msgid "This will deactivate your Atmosphere account and remove access to all apps you use with it."
+msgstr "Սա կապաակտիվացնի Atmosphere հաշիվդ և կդադարեցնի դրա միջոցով օգտագործվող բոլոր հավելվածների հասանելիությունը։"
+
+msgid "This will delete your Atmosphere account and remove access to all apps you use with it."
+msgstr "Սա կջնջի Atmosphere հաշիվդ և կդադարեցնի դրա միջոցով օգտագործվող բոլոր հավելվածների հասանելիությունը։"
+
+msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
+msgstr "Սա անդառնալիորեն կջնջի Bluesky-ի <0>{currentHandle}</0> հաշիվդ և դրա հետ կապված բոլոր տվյալները։ Նկատի ունեցիր, որ դա կազդի նաև այս հաշվով օգտագործվող <1>AT Protocol</1>-ի մյուս ծառայությունների վրա։"
+
+msgid "This will remove @{0} from the quick access list."
+msgstr "Սա կհեռացնի @{0} հաշիվը արագ հասանելիության ցանկից։"
+
+msgid "Thread preferences"
+msgstr "Հրապարակումների շարքի կարգավորումներ"
+
+msgid "Thread Preferences"
+msgstr "Հրապարակումների շարքի կարգավորումներ"
+
+msgid "Threats or incitement"
+msgstr "Սպառնալիքներ կամ հրահրում"
+
+msgid "Timeline"
+msgstr "Ժամանակագրական լրահոս"
+
+msgid "To"
+msgstr "Մինչև"
+
+msgid "Toggle to enable or disable adult content"
+msgstr "Միացնել կամ անջատել մեծահասակների համար նախատեսված բովանդակությունը"
+
+msgid "Translation provider"
+msgstr "Թարգմանության մատակարար"
+
+msgid "Tree view"
+msgstr "Ծառաձև տեսք"
+
+msgid "Trolling"
+msgstr "Սադրիչ վարքագիծ"
+
+msgid "Two-factor authentication (2FA)"
+msgstr "Երկփուլ նույնականացում (2FA)"
+
+msgid "Type:"
+msgstr "Տեսակ՝"
+
+msgctxt "moderation-report-filter"
+msgid "Under review"
+msgstr "Քննման փուլում"
+
+msgid "Unknown report reason"
+msgstr "Բողոքի անհայտ պատճառ"
+
+msgid "Unlabeled adult content"
+msgstr "Առանց նշման՝ մեծահասակների համար նախատեսված բովանդակություն"
+
+msgid "Unlabeled, abusive, or non-consensual adult content"
+msgstr "Առանց նշման, բռնություն պարունակող կամ առանց համաձայնության ինտիմ բովանդակություն"
+
+msgid "Update"
+msgstr "Թարմացնել"
+
+msgid "Updated"
+msgstr "Թարմացված է"
+
+msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
+msgstr "Օգտագործիր հավելվածների գաղտնաբառեր՝ Bluesky-ի այլ հաճախորդային հավելվածներ մուտք գործելու համար՝ առանց հաշվի կամ գաղտնաբառի ամբողջական հասանելիություն տրամադրելու։"
+
+msgid "Use default provider"
+msgstr "Օգտագործել լռելյայն մատակարարին"
+
+msgid "Use in-app browser to open links"
+msgstr "Հղումները բացել հավելվածի ներկառուցված դիտարկիչով"
+
+msgid "Use this to sign in to the other app along with your handle."
+msgstr "Օգտագործիր սա օգտանվանդ հետ միասին՝ մյուս հավելված մուտք գործելու համար։"
+
+msgid "User Blocked"
+msgstr "Օգտատերն արգելափակված է"
+
+msgid "User Blocked by List"
+msgstr "Օգտատերն արգելափակված է ցանկի միջոցով"
+
+msgid "User Blocks You"
+msgstr "Օգտատերն արգելափակել է քեզ"
+
+msgid "Value:"
+msgstr "Արժեք՝"
+
+msgid "Verification settings"
+msgstr "Հաստատման կարգավորումներ"
+
+msgid "Verification Settings"
+msgstr "Հաստատման կարգավորումներ"
+
+msgid "Verifications"
+msgstr "Հաստատումներ"
+
+msgid "Verifying…"
+msgstr "Հաստատվում է…"
+
+msgid "Version {0}"
+msgstr "Տարբերակ {0}"
+
+msgid "View your blocked accounts"
+msgstr "Դիտել արգելափակված հաշիվներդ"
+
+msgid "View your default post interaction settings"
+msgstr "Դիտել հրապարակումների փոխգործակցության լռելյայն կարգավորումները"
+
+msgid "View your moderation inbox"
+msgstr "Դիտել վերահսկման ծանուցումներդ"
+
+msgid "View your moderation lists"
+msgstr "Դիտել բովանդակության վերահսկման ցանկերդ"
+
+msgid "View your muted accounts"
+msgstr "Դիտել լռեցված հաշիվներդ"
+
+msgid "Violence"
+msgstr "Բռնություն"
+
+msgid "Violent or threatening content"
+msgstr "Բռնի կամ սպառնալիք պարունակող բովանդակություն"
+
+msgid "Waiting"
+msgstr "Սպասում է"
+
+msgid "Warn"
+msgstr "Զգուշացնել"
+
+msgid "We couldn’t load your account data. Please try again."
+msgstr "Չհաջողվեց բեռնել հաշվիդ տվյալները։ Կրկին փորձիր։"
+
+msgid "What will be deleted"
+msgstr "Ինչ կջնջվի"
+
+msgid "What will be hidden"
+msgstr "Ինչ կթաքցվի"
+
+msgid "What you reported"
+msgstr "Ինչի վերաբերյալ ես բողոք ներկայացրել"
+
+msgid "Why should this post be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս հրապարակումը։"
+
+msgid "Why should this user be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս օգտատիրոջ հաշիվը։"
+
+msgid "Yellow"
+msgstr "Դեղին"
+
+msgid "Yes, deactivate"
+msgstr "Այո, ապաակտիվացնել"
+
+msgid "Yes, delete my account"
+msgstr "Այո, ջնջել իմ հաշիվը"
+
+msgid "You have blocked this user. You cannot view their content."
+msgstr "Դու արգելափակել ես այս օգտատիրոջը։ Չես կարող դիտել նրա բովանդակությունը։"
+
+msgid "You have hidden this post."
+msgstr "Դու թաքցրել ես այս հրապարակումը։"
+
+msgid "You have muted this account."
+msgstr "Դու լռեցրել ես այս հաշիվը։"
+
+msgid "You haven't muted any words or tags yet"
+msgstr "Դեռ որևէ բառ կամ պիտակ չես լռեցրել"
+
+msgid "You haven’t reported anything yet"
+msgstr "Դեռ որևէ բողոք չես ներկայացրել"
+
+msgid "You hid this reply."
+msgstr "Դու թաքցրել ես այս պատասխանը։"
+
+msgid "You recently changed your birthdate"
+msgstr "Դու վերջերս փոխել ես ծննդյան ամսաթիվդ"
+
+msgid "Your account has been suspended"
+msgstr "Հաշիվդ կասեցված է"
+
+msgid "Your account is suspended"
+msgstr "Հաշիվդ կասեցված է"
+
+msgid "Your account is temporarily suspended"
+msgstr "Հաշիվդ ժամանակավորապես կասեցված է"
+
+msgctxt "moderation-inbox-setting"
+msgid "Your account notifications"
+msgstr "Քո հաշվի ծանուցումները"
+
+msgid "Your account was restored"
+msgstr "Հաշիվդ վերականգնվել է"
+
+msgid "Your account was suspended"
+msgstr "Հաշիվդ կասեցվել է"
+
+msgid "Your appeal has been submitted and is awaiting review."
+msgstr "Բողոքարկումդ ուղարկված է և սպասում է քննության։"
+
+msgid "Your content"
+msgstr "Քո բովանդակությունը"
+
+msgid "Your content was removed"
+msgstr "Բովանդակությունդ հեռացվել է"
+
+msgid "Your content was restored"
+msgstr "Բովանդակությունդ վերականգնվել է"
+
+msgctxt "toast"
+msgid "Your interests have been updated!"
+msgstr "Հետաքրքրություններդ թարմացվել են։"
+
+msgid "Your muted words"
+msgstr "Քո լռեցված բառերը"
+
+msgid "Your note:"
+msgstr "Քո նշումը՝"
+
+msgid "Your post"
+msgstr "Քո հրապարակումը"
+
+msgid "Your post was removed"
+msgstr "Հրապարակումդ հեռացվել է"
+
+msgid "Your post was restored"
+msgstr "Հրապարակումդ վերականգնվել է"
+
+msgid "Your report"
+msgstr "Քո բողոքը"
+
+msgid "Your report will be sent to <0>{0}</0>."
+msgstr "Բողոքդ կուղարկվի <0>{0}</0> ծառայությանը։"
+
+msgid "Your reports"
+msgstr "Քո բողոքները"
+
+msgctxt "moderation-inbox-setting"
+msgid "Your reports notifications"
+msgstr "Քո բողոքների ծանուցումները"
+
+msgid "Your selected interests help us serve you content you care about."
+msgstr "Ընտրած հետաքրքրություններդ օգնում են մեզ ցուցադրել քեզ հետաքրքրող բովանդակություն։"
+
+msgid "Your subscription is active"
+msgstr "Բաժանորդագրությունդ ակտիվ է"
+
+msgid "Your subscription will not renew"
+msgstr "Բաժանորդագրությունդ չի երկարաձգվի"
