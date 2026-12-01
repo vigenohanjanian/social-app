@@ -58,7 +58,7 @@ it('offers a full rainbow in spectrum order', () => {
     'purple',
     'pink',
   ])
-  expect(DEFAULT_ACCENT).toBe('pink')
+  expect(DEFAULT_ACCENT).toBe('blue')
 })
 
 it.each(ACCENT_KEYS)('%s has a complete light-to-dark ALF ramp', key => {
@@ -83,6 +83,8 @@ it.each(
   })),
 )('balances primary_$stop across all accent families', ({stop, lightness}) => {
   for (const key of ACCENT_KEYS) {
+    // Amsky's blue ramp has three explicit brand/accessible color anchors.
+    if (key === 'blue' && (stop === 25 || stop === 300 || stop === 500)) continue
     const actual = perceptualLightness(ACCENTS[key][`primary_${stop}`])
     // Allow for rounding sRGB channels to 8-bit hex values.
     expect(Math.abs(actual - lightness)).toBeLessThan(0.002)
@@ -128,3 +130,12 @@ it.each(ACCENT_KEYS)(
     }
   },
 )
+
+it('uses the Amsky brand palette and accessible interactive blue', () => {
+  expect(brand.colors.neutral.contrast_0).toBe('#FFFFFF')
+  expect(brand.colors.neutral.contrast_25).toBe('#F0F6FF')
+  expect(brand.colors.neutral.contrast_950).toBe('#14243D')
+  expect(ACCENTS.blue.primary_300).toBe('#8DBBFF')
+  expect(ACCENTS.blue.primary_500).toBe('#2466DF')
+  expect(contrast(ACCENTS.blue.primary_500, '#FFFFFF')).toBeGreaterThanOrEqual(4.5)
+})

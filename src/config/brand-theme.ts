@@ -162,10 +162,10 @@ export const BRAND_SUBDUED_PALETTE: Palette = defaultPalettes.subdued
 export const BRAND_GRADIENTS = {
   primary: {
     values: [
-      [0, '#FFBDF2'],
-      [1, '#DB4AA6'],
+      [0, '#8DBBFF'],
+      [1, '#3478F6'],
     ],
-    hover_value: '#E66AB9',
+    hover_value: '#2466DF',
   },
   sky: {
     values: [
