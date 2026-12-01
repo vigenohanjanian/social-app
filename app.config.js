@@ -80,7 +80,7 @@ module.exports = function (_config) {
   return {
     expo: {
       version: VERSION,
-      name: 'mu',
+      name: brandMeta.name,
       slug: 'mu-social',
       scheme: 'bluesky',
       // Expo org slug (the developer org, not the app's store brand). Must match
@@ -89,7 +89,7 @@ module.exports = function (_config) {
       runtimeVersion: {
         policy: 'appVersion',
       },
-      // Web PWA and home-screen icon, generated from the Amsky brand SVG.
+      // Web PWA and home-screen icon, generated from the brand SVG.
       // The platform-specific native icons are configured separately below.
       icon: './assets/brand/web-icon.png',
       userInterfaceStyle: 'automatic',
@@ -116,7 +116,7 @@ module.exports = function (_config) {
             'Used to save images to your library.',
           NSPhotoLibraryUsageDescription:
             'Used for profile pictures, posts, and other kinds of content',
-          CFBundleSpokenName: 'mu',
+          CFBundleSpokenName: brandMeta.name,
           CFBundleLocalizations: [
             'en',
             'an',
