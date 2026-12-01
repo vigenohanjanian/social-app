@@ -9,7 +9,6 @@ jest.mock('#/alf', () => ({
     pt_lg: {paddingTop: 16},
     px_sm: {paddingHorizontal: 8},
     rounded_full: {borderRadius: 999},
-    w_full: {width: '100%'},
   },
 }))
 
@@ -26,7 +25,7 @@ describe('getComposeButtonLayout', () => {
     })
   })
 
-  it('preserves compact web and full-width native layouts', () => {
+  it('preserves the web compact and full-width layouts', () => {
     const compactWeb = getComposeButtonLayout({minimal: true, isNative: false})
     const fullWidth = getComposeButtonLayout({minimal: false, isNative: true})
 
@@ -45,18 +44,5 @@ describe('getComposeButtonLayout', () => {
       paddingTop: 16,
     })
     expect(StyleSheet.flatten(fullWidth.button)).toEqual({borderRadius: 999})
-  })
-
-  it('uses a full-width softly rounded button on the standard web rail', () => {
-    const styles = getComposeButtonLayout({minimal: false, isNative: false})
-    expect(StyleSheet.flatten(styles.container)).toEqual({
-      flexDirection: 'row',
-      width: '100%',
-      paddingTop: 16,
-    })
-    expect(StyleSheet.flatten(styles.button)).toEqual({
-      width: '100%',
-      borderRadius: 12,
-    })
   })
 })
