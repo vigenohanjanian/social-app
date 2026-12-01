@@ -111,11 +111,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     t.atoms.text,
                     web({lineHeight: 1.2, letterSpacing: -0.5}),
                   ]}>
-                  <Trans>Real people.</Trans>
-                  {'\n'}
-                  <Trans>Real conversations.</Trans>
-                  {'\n'}
-                  <Trans>Social media you control.</Trans>
+                  <Trans>A social network that belongs to the people.</Trans>
                 </Text>
               </View>
               <View style={[a.gap_md, a.align_center]}>
