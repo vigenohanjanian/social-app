@@ -13,7 +13,6 @@ import {ButtonIcon} from '#/components/Button'
 import {Hashtag_Stroke2_Corner0_Rounded as FeedsIcon} from '#/components/icons/Hashtag'
 import * as Layout from '#/components/Layout'
 import {Link} from '#/components/Link'
-import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
 
 export function HomeHeaderLayout(props: {
@@ -36,7 +35,6 @@ function HomeHeaderLayoutDesktopAndTablet({
   tabBarAnchor: JSX.Element | null | undefined
 }) {
   const t = useTheme()
-  const {gtTablet} = useBreakpoints()
   const {onLayout} = useShellHeaderLayout()
   const {hasSession} = useSession()
   const {_} = useLingui()
@@ -49,18 +47,9 @@ function HomeHeaderLayoutDesktopAndTablet({
         <Layout.Center>
           <View
             style={[a.flex_row, a.align_center, gutters, a.pt_md, t.atoms.bg]}>
-            {!gtTablet && <View style={{width: 34}} />}
-            <View
-              style={[
-                a.flex_1,
-                a.justify_center,
-                gtTablet ? a.align_start : a.align_center,
-              ]}>
-              {gtTablet ? (
-                <Text style={[a.text_xl, a.font_bold]}>{_(msg`Home`)}</Text>
-              ) : (
-                <Logo width={28} />
-              )}
+            <View style={{width: 34}} />
+            <View style={[a.flex_1, a.align_center, a.justify_center]}>
+              <Logo width={28} />
             </View>
             <Link
               to="/feeds"
