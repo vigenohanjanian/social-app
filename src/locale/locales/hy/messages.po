@@ -511,3 +511,589 @@ msgstr "Այո"
 
 msgid "A social network that belongs to the people."
 msgstr "Սոցիալական ցանց, որը պատկանում է մարդկանց։"
+
+msgid "2FA Confirmation"
+msgstr "Երկփուլ նույնականացման հաստատում"
+
+msgid "Account handle"
+msgstr "Հաշվի օգտանուն"
+
+msgid "Already have a code?"
+msgstr "Արդեն ունե՞ս հաստատման կոդ։"
+
+msgid "Already signed in as @{0}"
+msgstr "Արդեն մուտք ես գործել որպես @{0}"
+
+msgid "An error occurred while fetching suggested accounts."
+msgstr "Առաջարկվող հաշիվները բեռնելիս սխալ է տեղի ունեցել։"
+
+msgid "Automatic"
+msgstr "Ավտոմատ"
+
+msgid "Available"
+msgstr "Հասանելի է"
+
+msgid "Avatar creator"
+msgstr "Անձնական պատկերի ստեղծում"
+
+msgid "By creating an account you agree to the <0>Privacy Policy</0>."
+msgstr "Հաշիվ ստեղծելով՝ համաձայնում ես <0>գաղտնիության քաղաքականությանը</0>։"
+
+msgid "By creating an account you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
+msgstr "Հաշիվ ստեղծելով՝ համաձայնում ես <0>օգտագործման պայմաններին</0> և <1>գաղտնիության քաղաքականությանը</1>։"
+
+msgid "By creating an account you agree to the <0>Terms of Service</0>."
+msgstr "Հաշիվ ստեղծելով՝ համաձայնում ես <0>օգտագործման պայմաններին</0>։"
+
+msgid "Change hosting provider"
+msgstr "Փոխել հոսթինգի մատակարարին"
+
+msgid "Check my status"
+msgstr "Ստուգել իմ կարգավիճակը"
+
+msgid "Check your email for a sign in code and enter it here."
+msgstr "Ստուգիր էլ․ փոստդ և այստեղ մուտքագրիր մուտքի կոդը։"
+
+msgid "Choose at least {MIN_ONBOARDING_INTERESTS} interests"
+msgstr "Ընտրիր առնվազն {MIN_ONBOARDING_INTERESTS} հետաքրքրություն"
+
+msgid "Choose at least {MIN_ONBOARDING_INTERESTS} interests to continue"
+msgstr "Շարունակելու համար ընտրիր առնվազն {MIN_ONBOARDING_INTERESTS} հետաքրքրություն"
+
+msgid "Choose at least {MIN_ONBOARDING_INTERESTS} interests."
+msgstr "Ընտրիր առնվազն {MIN_ONBOARDING_INTERESTS} հետաքրքրություն։"
+
+msgid "Choose your hosting provider"
+msgstr "Ընտրիր հոսթինգի մատակարարին"
+
+msgid "Choose your password"
+msgstr "Ընտրիր գաղտնաբառ"
+
+msgid "Choose your username"
+msgstr "Ընտրիր օգտանուն"
+
+msgid "Click here to restart the verification process."
+msgstr "Սեղմիր այստեղ՝ հաստատման գործընթացը նորից սկսելու համար։"
+
+msgid "Click here to update your email"
+msgstr "Սեղմիր այստեղ՝ էլ․ փոստիդ հասցեն թարմացնելու համար"
+
+msgid "Close alert"
+msgstr "Փակել զգուշացումը"
+
+msgid "Complete the challenge"
+msgstr "Ավարտել ստուգումը"
+
+msgid "Confirmation code"
+msgstr "Հաստատման կոդ"
+
+msgid "Connecting to service..."
+msgstr "Միանում է ծառայությանը..."
+
+msgid "Connecting to service…"
+msgstr "Միանում է ծառայությանը…"
+
+msgid "Connecting…"
+msgstr "Միանում է…"
+
+msgid "Contact support"
+msgstr "Կապ հաստատել աջակցության ծառայության հետ"
+
+msgid "Continue signing in"
+msgstr "Շարունակել մուտքը"
+
+msgid "Continue to next step"
+msgstr "Անցնել հաջորդ քայլին"
+
+msgid "Couldn't reach the server for that account. Check your Internet connection and try again."
+msgstr "Հնարավոր չեղավ կապ հաստատել հաշվի սերվերի հետ։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "Create a new {0} account"
+msgstr "Ստեղծել նոր {0} հաշիվ"
+
+msgid "Create a new account"
+msgstr "Ստեղծել նոր հաշիվ"
+
+msgid "Create an avatar instead"
+msgstr "Փոխարենը ստեղծել անձնական պատկեր"
+
+msgid "Create new account"
+msgstr "Ստեղծել նոր հաշիվ"
+
+msgid "Date of birth"
+msgstr "Ծննդյան ամսաթիվ"
+
+msgid "Disable 2FA"
+msgstr "Անջատել երկփուլ նույնականացումը"
+
+msgid "Disable email 2FA"
+msgstr "Անջատել էլ․ փոստով երկփուլ նույնականացումը"
+
+msgid "Don't have a code or need a new one? <0>Click here.</0>"
+msgstr "Կոդ չունե՞ս կամ նո՞ր կոդ է անհրաժեշտ։ <0>Սեղմիր այստեղ։</0>"
+
+msgid "Don't see an email? <0>Click here to resend.</0>"
+msgstr "Նամակը չե՞ս ստացել։ <0>Սեղմիր կրկին ուղարկելու համար։</0>"
+
+msgid "Email sent!"
+msgstr "Նամակն ուղարկված է։"
+
+msgid "Email verification complete!"
+msgstr "Էլ․ փոստը հաստատված է։"
+
+msgid "Enable"
+msgstr "Միացնել"
+
+msgid "Enable email 2FA"
+msgstr "Միացնել էլ․ փոստով երկփուլ նույնականացումը"
+
+msgid "Enter a password"
+msgstr "Մուտքագրիր գաղտնաբառ"
+
+msgid "Enter code"
+msgstr "Մուտքագրիր կոդը"
+
+msgid "Enter the code from your email or authenticator app"
+msgstr "Մուտքագրիր էլ․ փոստով ստացված կամ նույնականացման հավելվածում ցուցադրված կոդը"
+
+msgid "Enter the handle of the account you want to sign in with"
+msgstr "Մուտքագրիր այն հաշվի օգտանունը, որով ցանկանում ես մուտք գործել"
+
+msgid "Enter the sign in code from your email or authenticator app."
+msgstr "Մուտքագրիր մուտքի կոդը՝ ստացված էլ․ փոստով կամ նույնականացման հավելվածից։"
+
+msgid "Enter the username or email address you used when you created your account"
+msgstr "Մուտքագրիր հաշիվը ստեղծելիս օգտագործած օգտանունը կամ էլ․ փոստի հասցեն"
+
+msgid "Enter your email address"
+msgstr "Մուտքագրիր էլ․ փոստիդ հասցեն"
+
+msgid "Enter your handle, e.g. name.bsky.social"
+msgstr "Մուտքագրիր օգտանունդ, օրինակ՝ name.bsky.social"
+
+msgid "Enter your password"
+msgstr "Մուտքագրիր գաղտնաբառդ"
+
+msgid "Enter your username and password"
+msgstr "Մուտքագրիր օգտանունդ և գաղտնաբառդ"
+
+msgid "Error receiving captcha response."
+msgstr "Անվտանգության ստուգման պատասխանը ստանալիս սխալ է տեղի ունեցել։"
+
+msgid "Everything look right?"
+msgstr "Ամեն ինչ ճի՞շտ է։"
+
+msgid "Failed to send email, please try again."
+msgstr "Չհաջողվեց ուղարկել նամակը։ Կրկին փորձիր։"
+
+msgid "Failed to update email 2FA settings"
+msgstr "Չհաջողվեց թարմացնել էլ․ փոստով երկփուլ նույնականացման կարգավորումները"
+
+msgid "Failed to update email, please try again."
+msgstr "Չհաջողվեց թարմացնել էլ․ փոստիդ հասցեն։ Կրկին փորձիր։"
+
+msgid "Failed to verify email, please try again."
+msgstr "Չհաջողվեց հաստատել էլ․ փոստիդ հասցեն։ Կրկին փորձիր։"
+
+msgid "Finalizing"
+msgstr "Ավարտվում է"
+
+msgid "Find people to follow"
+msgstr "Գտիր մարդկանց, որոնց ցանկանում ես հետևել"
+
+msgid "Find your people"
+msgstr "Գտիր քեզ հարազատ մարդկանց"
+
+msgid "Follow all"
+msgstr "Հետևել բոլորին"
+
+msgid "Follow all accounts"
+msgstr "Հետևել բոլոր հաշիվներին"
+
+msgid "Followed all accounts!"
+msgstr "Դու արդեն հետևում ես բոլոր հաշիվներին։"
+
+msgid "For You"
+msgstr "Քեզ համար"
+
+msgid "Forgot Password"
+msgstr "Գաղտնաբառի վերականգնում"
+
+msgid "Forgot?"
+msgstr "Մոռացե՞լ ես։"
+
+msgid "Get started"
+msgstr "Սկսել"
+
+msgid "Go back"
+msgstr "Վերադառնալ"
+
+msgid "Go back to previous step"
+msgstr "Վերադառնալ նախորդ քայլին"
+
+msgid "Go to next"
+msgstr "Անցնել հաջորդին"
+
+msgid "Have a code? <0>Click here.</0>"
+msgstr "Կոդ ունե՞ս։ <0>Սեղմիր այստեղ։</0>"
+
+msgid "Having trouble?"
+msgstr "Խնդիրնե՞ր ունես։"
+
+msgid "Hosting provider"
+msgstr "Հոսթինգի մատակարար"
+
+msgid "Hosting provider: {0}"
+msgstr "Հոսթինգի մատակարար՝ {0}"
+
+msgid "Hosting provider: Bluesky"
+msgstr "Հոսթինգի մատակարար՝ Bluesky"
+
+msgid "If you need to update your email, <0>click here</0>."
+msgstr "Եթե անհրաժեշտ է թարմացնել էլ․ փոստիդ հասցեն, <0>սեղմիր այստեղ</0>։"
+
+msgid "If you update your email address, email 2FA will be disabled."
+msgstr "Էլ․ փոստիդ հասցեն փոխելու դեպքում էլ․ փոստով երկփուլ նույնականացումը կանջատվի։"
+
+msgid "Import contacts"
+msgstr "Ներմուծել կոնտակտները"
+
+msgid "Incorrect username or password"
+msgstr "Սխալ օգտանուն կամ գաղտնաբառ"
+
+msgid "Input new password"
+msgstr "Մուտքագրիր նոր գաղտնաբառը"
+
+msgid "Input the code which has been emailed to you"
+msgstr "Մուտքագրիր էլ․ փոստով ստացված կոդը"
+
+msgid "Invalid 2FA confirmation code."
+msgstr "Երկփուլ նույնականացման հաստատման կոդը սխալ է։"
+
+msgid "Invite code"
+msgstr "Հրավերի կոդ"
+
+msgid "Invite code not accepted. Check that you input it correctly and try again."
+msgstr "Հրավերի կոդը չի ընդունվել։ Ստուգիր այն և կրկին փորձիր։"
+
+msgid "It's correct"
+msgstr "Ճիշտ է"
+
+msgid "Learn more."
+msgstr "Իմանալ ավելին։"
+
+msgid "Let's get your password reset!"
+msgstr "Վերականգնենք գաղտնաբառդ։"
+
+msgid "Let's go!"
+msgstr "Սկսենք։"
+
+msgid "Manual"
+msgstr "Ձեռքով"
+
+msgid "Maybe later"
+msgstr "Գուցե ավելի ուշ"
+
+msgid "Navigates to the next screen"
+msgstr "Անցնում է հաջորդ էկրանին"
+
+msgid "New email address"
+msgstr "Նոր էլ․ փոստի հասցե"
+
+msgid "New password"
+msgstr "Նոր գաղտնաբառ"
+
+msgid "Okay"
+msgstr "Լավ"
+
+msgid "Open avatar creator"
+msgstr "Բացել անձնական պատկերի ստեղծման գործիքը"
+
+msgid "Password updated"
+msgstr "Գաղտնաբառը թարմացվել է"
+
+msgid "Password updated!"
+msgstr "Գաղտնաբառը թարմացվել է։"
+
+msgid "Please choose your handle."
+msgstr "Ընտրիր օգտանունդ։"
+
+msgid "Please choose your password."
+msgstr "Ընտրիր գաղտնաբառդ։"
+
+msgid "Please complete the verification captcha."
+msgstr "Ավարտիր անվտանգության ստուգումը։"
+
+msgid "Please double-check that you have entered your email address correctly."
+msgstr "Կրկին ստուգիր էլ․ փոստիդ հասցեի ճշտությունը։"
+
+msgid "Please enter a password."
+msgstr "Մուտքագրիր գաղտնաբառ։"
+
+msgid "Please enter a valid code."
+msgstr "Մուտքագրիր վավեր կոդ։"
+
+msgid "Please enter a valid email address."
+msgstr "Մուտքագրիր վավեր էլ․ փոստի հասցե։"
+
+msgid "Please enter the code we sent to <0>{0}</0> below."
+msgstr "Ստորև մուտքագրիր <0>{0}</0> հասցեին ուղարկված կոդը։"
+
+msgid "Please enter the security code we sent to your previous email address."
+msgstr "Մուտքագրիր նախկին էլ․ փոստիդ հասցեին ուղարկված անվտանգության կոդը։"
+
+msgid "Please enter your date of birth."
+msgstr "Մուտքագրիր ծննդյան ամսաթիվդ։"
+
+msgid "Please enter your email."
+msgstr "Մուտքագրիր էլ․ փոստիդ հասցեն։"
+
+msgid "Please enter your handle"
+msgstr "Մուտքագրիր օգտանունդ"
+
+msgid "Please enter your handle to sign in."
+msgstr "Մուտք գործելու համար մուտքագրիր օգտանունդ։"
+
+msgid "Please enter your invite code."
+msgstr "Մուտքագրիր հրավերի կոդը։"
+
+msgid "Please enter your new email address."
+msgstr "Մուտքագրիր նոր էլ․ փոստիդ հասցեն։"
+
+msgid "Please enter your password"
+msgstr "Մուտքագրիր գաղտնաբառդ"
+
+msgid "Please enter your username"
+msgstr "Մուտքագրիր օգտանունդ"
+
+msgid "Please verify your email"
+msgstr "Հաստատիր էլ․ փոստիդ հասցեն"
+
+msgid "Press to retry"
+msgstr "Սեղմիր կրկին փորձելու համար"
+
+msgid "Require an email code to sign in to your account."
+msgstr "Հաշիվ մուտք գործելիս պահանջել էլ․ փոստով ստացված կոդ։"
+
+msgid "Required for this provider"
+msgstr "Պարտադիր է այս մատակարարի համար"
+
+msgid "Resend"
+msgstr "Կրկին ուղարկել"
+
+msgid "Reset code"
+msgstr "Վերականգնման կոդ"
+
+msgid "Reset your password by sending a code to your email"
+msgstr "Վերականգնիր գաղտնաբառդ էլ․ փոստով ստացված կոդի միջոցով"
+
+msgid "Security step required"
+msgstr "Անհրաժեշտ է անվտանգության ստուգում"
+
+msgid "Select {0}"
+msgstr "Ընտրել {0}"
+
+msgid "Select a color"
+msgstr "Ընտրել գույն"
+
+msgid "Select account"
+msgstr "Ընտրել հաշիվ"
+
+msgid "Select an avatar"
+msgstr "Ընտրել անձնական պատկեր"
+
+msgid "Select an emoji"
+msgstr "Ընտրել էմոջի"
+
+msgid "Select from an existing account"
+msgstr "Ընտրիր արդեն գոյություն ունեցող հաշիվը"
+
+msgid "Select your date of birth"
+msgstr "Ընտրիր ծննդյան ամսաթիվդ"
+
+msgid "Select your interests from the options below"
+msgstr "Ստորև ներկայացված տարբերակներից ընտրիր հետաքրքրություններդ"
+
+msgid "Send email"
+msgstr "Ուղարկել նամակ"
+
+msgid "Send verification email"
+msgstr "Ուղարկել հաստատման նամակ"
+
+msgid "Server address"
+msgstr "Սերվերի հասցե"
+
+msgid "Set new password"
+msgstr "Սահմանել նոր գաղտնաբառ"
+
+msgid "Set up your account"
+msgstr "Կարգավորիր հաշիվդ"
+
+msgid "set your hosting provider manually"
+msgstr "ձեռքով ընտրել հոսթինգի մատակարարին"
+
+msgid "Set your hosting provider manually"
+msgstr "Ձեռքով ընտրել հոսթինգի մատակարարին"
+
+msgid "Sign in as…"
+msgstr "Մուտք գործել որպես…"
+
+msgid "Sign in or create your account to join the conversation!"
+msgstr "Մուտք գործիր կամ ստեղծիր հաշիվ՝ զրույցին միանալու համար։"
+
+msgid "Sign in with a username and password instead"
+msgstr "Փոխարենը մուտք գործել օգտանունով և գաղտնաբառով"
+
+msgid "Sign in with password"
+msgstr "Մուտք գործել գաղտնաբառով"
+
+msgid "Sign in with your handle via OAuth"
+msgstr "Մուտք գործել օգտանունով՝ OAuth-ի միջոցով"
+
+msgid "Sign in with your password to change your email"
+msgstr "Մուտք գործիր գաղտնաբառով՝ էլ․ փոստիդ հասցեն փոխելու համար"
+
+msgid "Sign in with your password to manage email 2FA"
+msgstr "Մուտք գործիր գաղտնաբառով՝ էլ․ փոստով երկփուլ նույնականացումը կառավարելու համար"
+
+msgid "Signed in as @{0}"
+msgstr "Մուտք ես գործել որպես @{0}"
+
+msgid "Signs in with your password"
+msgstr "Մուտք է գործում գաղտնաբառով"
+
+msgid "Skip"
+msgstr "Բաց թողնել"
+
+msgid "Skip introduction and start using your account"
+msgstr "Բաց թողնել ներածությունը և սկսել օգտվել հաշվից"
+
+msgid "Skip to next step"
+msgstr "Անցնել հաջորդ քայլին"
+
+msgid "Sorry, we're unable to load account suggestions at this time."
+msgstr "Ներողություն, այս պահին հնարավոր չէ բեռնել առաջարկվող հաշիվները։"
+
+msgid "Step {0} of {1}"
+msgstr "Քայլ {0}՝ {1}-ից"
+
+msgid "Success!"
+msgstr "Հաջողվեց։"
+
+msgid "Suggested for you"
+msgstr "Առաջարկվում է քեզ"
+
+msgid "That username is already taken"
+msgstr "Այս օգտանունն արդեն զբաղված է"
+
+msgid "This email is already associated with your account."
+msgstr "Այս էլ․ փոստի հասցեն արդեն կապված է հաշվիդ հետ։"
+
+msgid "This image could not be used. Try a different format like .jpg or .png."
+msgstr "Հնարավոր չէ օգտագործել այս պատկերը։ Փորձիր այլ ձևաչափ, օրինակ՝ .jpg կամ .png։"
+
+msgid "This is just a one-time security check, since we haven't seen this account on this device before."
+msgstr "Սա անվտանգության միանգամյա ստուգում է, քանի որ այս սարքում նախկինում չես օգտվել այս հաշվից։"
+
+msgid "This service has not provided terms of service or a privacy policy."
+msgstr "Այս ծառայությունը չի տրամադրել օգտագործման պայմաններ կամ գաղտնիության քաղաքականություն։"
+
+msgid "Unable to contact your service. Please check your Internet connection."
+msgstr "Հնարավոր չէ կապ հաստատել ծառայության հետ։ Ստուգիր համացանցային կապդ։"
+
+msgid "Update email"
+msgstr "Թարմացնել էլ․ փոստի հասցեն"
+
+msgid "Update your email"
+msgstr "Թարմացրու էլ․ փոստիդ հասցեն"
+
+msgid "Upload a photo instead"
+msgstr "Փոխարենը վերբեռնել լուսանկար"
+
+msgid "Username cannot begin or end with a hyphen"
+msgstr "Օգտանունը չի կարող սկսվել կամ ավարտվել գծիկով"
+
+msgid "Username is available"
+msgstr "Օգտանունը հասանելի է"
+
+msgid "Username must only contain letters (a-z), numbers, and hyphens"
+msgstr "Օգտանունը կարող է պարունակել միայն լատինատառ տառեր (a-z), թվեր և գծիկներ"
+
+msgid "Username or email"
+msgstr "Օգտանուն կամ էլ․ փոստ"
+
+msgid "Username or email address"
+msgstr "Օգտանուն կամ էլ․ փոստի հասցե"
+
+msgctxt "action"
+msgid "Verify code"
+msgstr "Հաստատել կոդը"
+
+msgid "Verify email code"
+msgstr "Հաստատել էլ․ փոստով ստացված կոդը"
+
+msgid "Verify on {0}"
+msgstr "Հաստատել {0}-ում"
+
+msgid "Verify your email"
+msgstr "Հաստատիր էլ․ փոստիդ հասցեն"
+
+msgid "We couldn't find an account with that handle. Double-check it and try again."
+msgstr "Այս օգտանունով հաշիվ չգտնվեց։ Ստուգիր օգտանունը և կրկին փորձիր։"
+
+msgid "We sent an email to <0>{0}</0> containing a link. Please click on it to complete the email verification process."
+msgstr "<0>{0}</0> հասցեին հղումով նամակ ենք ուղարկել։ Սեղմիր հղումը՝ էլ․ փոստիդ հաստատումն ավարտելու համար։"
+
+msgid "We'll send an email to <0>{0}</0> containing a link. Please click on it to complete the email verification process."
+msgstr "<0>{0}</0> հասցեին հղումով նամակ կուղարկենք։ Սեղմիր հղումը՝ էլ․ փոստիդ հաստատումն ավարտելու համար։"
+
+msgid "What are your interests?"
+msgstr "Ինչո՞վ ես հետաքրքրվում։"
+
+msgid "You are in line."
+msgstr "Դու հերթում ես։"
+
+msgid "You can now sign in with your new password."
+msgstr "Այժմ կարող ես մուտք գործել նոր գաղտնաբառով։"
+
+msgid "You have entered an invalid code. It should look like XXXXX-XXXXX."
+msgstr "Մուտքագրել ես անվավեր կոդ։ Այն պետք է ունենա XXXXX-XXXXX տեսքը։"
+
+msgid "You have successfully verified your email address. You can close this dialog."
+msgstr "Հաջողությամբ հաստատել ես էլ․ փոստիդ հասցեն։ Կարող ես փակել այս պատուհանը։"
+
+msgid "You need to verify your email address before you can enable email 2FA."
+msgstr "Էլ․ փոստով երկփուլ նույնականացումը միացնելուց առաջ պետք է հաստատես էլ․ փոստիդ հասցեն։"
+
+msgid "You'll be sent to your account's hosting provider to sign in securely."
+msgstr "Անվտանգ մուտք գործելու համար կտեղափոխվես հաշվիդ հոսթինգի մատակարարի էջ։"
+
+msgid "You're in line"
+msgstr "Դու հերթում ես"
+
+msgid "Your account"
+msgstr "Քո հաշիվը"
+
+msgid "Your birth date"
+msgstr "Ծննդյան ամսաթիվդ"
+
+msgid "Your email appears to be invalid."
+msgstr "Կարծես էլ․ փոստիդ հասցեն անվավեր է։"
+
+msgid "Your hosting provider can’t be detected from an email address, so the default Bluesky service will be used. Enter your username instead, or set your provider manually."
+msgstr "Հոսթինգի մատակարարը հնարավոր չէ որոշել էլ․ փոստի հասցեով, ուստի կօգտագործվի Bluesky-ի լռելյայն ծառայությունը։ Փոխարենը մուտքագրիր օգտանունդ կամ ձեռքով ընտրիր մատակարարին։"
+
+msgid "Your hosting provider is detected automatically from the username you enter."
+msgstr "Հոսթինգի մատակարարը որոշվում է ավտոմատ՝ ըստ մուտքագրված օգտանվան։"
+
+msgid "Your location has been updated."
+msgstr "Գտնվելու վայրդ թարմացվել է։"
+
+msgid "Your password must be at least 8 characters long."
+msgstr "Գաղտնաբառդ պետք է բաղկացած լինի առնվազն 8 նիշից։"
+
+msgid "Your profile picture"
+msgstr "Անձնական էջիդ լուսանկարը"
+
+msgid "Your username and password will be shared with <0>{host}</0>. If you don’t recognize this provider, double-check your username."
+msgstr "Օգտանունդ և գաղտնաբառդ կփոխանցվեն <0>{host}</0> մատակարարին։ Եթե չես ճանաչում այս մատակարարին, կրկին ստուգիր օգտանունդ։"
