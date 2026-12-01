@@ -54,7 +54,7 @@ msgid "Blocked accounts"
 msgstr "Արգելափակված հաշիվներ"
 
 msgid "Bookmarks"
-msgstr "Պահպանված"
+msgstr "Պահպանված հրապարակումներ"
 
 msgid "Cancel"
 msgstr "Չեղարկել"
@@ -114,7 +114,7 @@ msgid "Copy link to profile"
 msgstr "Պատճենել անձնական էջի հղումը"
 
 msgid "Create account"
-msgstr "Գրանցվել"
+msgstr "Ստեղծել հաշիվ"
 
 msgid "Create an account"
 msgstr "Ստեղծել հաշիվ"
@@ -198,28 +198,28 @@ msgid "Follow"
 msgstr "Հետևել"
 
 msgid "Follow back"
-msgstr "Հետևել փոխադարձաբար"
+msgstr "Հետևել ի պատասխան"
 
 msgid "Following"
 msgstr "Հետևում եմ"
 
 msgctxt "feed-name"
 msgid "Following"
-msgstr "Հետևում եմ"
+msgstr "Հետևած հաշիվներ"
 
 msgid "Following feed preferences"
-msgstr "Հետևվողների լրահոսի կարգավորումներ"
+msgstr "Հետևած հաշիվների լրահոսի կարգավորումներ"
 
 msgctxt "notifications tab"
 msgid "Follows"
-msgstr "Հետևում է"
+msgstr "Նոր հետևորդներ"
 
 msgctxt "noun"
 msgid "Follows"
-msgstr "Հետևում է"
+msgstr "Հետևումներ"
 
 msgid "Forgot password?"
-msgstr "Մոռացե՞լ ես գաղտնաբառը։"
+msgstr "Մոռացե՞լ ես գաղտնաբառդ։"
 
 msgid "Handle"
 msgstr "Օգտանուն"
@@ -231,7 +231,7 @@ msgid "Hide"
 msgstr "Թաքցնել"
 
 msgid "Home"
-msgstr "Գլխավոր"
+msgstr "Գլխավոր էջ"
 
 msgid "Join"
 msgstr "Միանալ"
@@ -300,7 +300,7 @@ msgstr "Լռեցնել"
 
 msgctxt "video"
 msgid "Mute"
-msgstr "Լռեցնել"
+msgstr "Անջատել ձայնը"
 
 msgid "Mute account"
 msgstr "Լռեցնել հաշիվը"
@@ -350,7 +350,7 @@ msgid "Photo"
 msgstr "Լուսանկար"
 
 msgid "Post"
-msgstr "Հրապարակել"
+msgstr "Հրապարակում"
 
 msgctxt "action"
 msgid "Post"
@@ -358,7 +358,7 @@ msgstr "Հրապարակել"
 
 msgctxt "description"
 msgid "Post"
-msgstr "Հրապարակել"
+msgstr "Հրապարակում"
 
 msgid "Posts"
 msgstr "Հրապարակումներ"
@@ -403,10 +403,10 @@ msgid "Reply"
 msgstr "Պատասխանել"
 
 msgid "Report"
-msgstr "Բողոքարկել"
+msgstr "Բողոք ներկայացնել"
 
 msgid "Report post"
-msgstr "Բողոքարկել հրապարակումը"
+msgstr "Բողոք ներկայացնել հրապարակման վերաբերյալ"
 
 msgctxt "action"
 msgid "Repost"
@@ -450,7 +450,7 @@ msgid "Show"
 msgstr "Ցուցադրել"
 
 msgid "Show less"
-msgstr "Ցուցադրել քիչ"
+msgstr "Ցուցադրել ավելի քիչ"
 
 msgid "Show more"
 msgstr "Ցուցադրել ավելին"
@@ -486,11 +486,11 @@ msgid "Translate"
 msgstr "Թարգմանել"
 
 msgid "Try again"
-msgstr "Փորձել կրկին"
+msgstr "Կրկին փորձել"
 
 msgctxt "action"
 msgid "Try again"
-msgstr "Փորձել կրկին"
+msgstr "Կրկին փորձել"
 
 msgctxt "moderation-report-filter"
 msgid "Unread"
@@ -503,7 +503,7 @@ msgid "Website"
 msgstr "Կայք"
 
 msgid "What's up?"
-msgstr "Ի՞նչ կա նոր։"
+msgstr "Ի՞նչ նորություն կա։"
 
 msgctxt "Answer to a yes/no question"
 msgid "Yes"
@@ -513,7 +513,7 @@ msgid "A social network that belongs to the people."
 msgstr "Սոցիալական ցանց, որը պատկանում է մարդկանց։"
 
 msgid "2FA Confirmation"
-msgstr "Երկփուլ նույնականացման հաստատում"
+msgstr "Երկփուլ նույնականացման կոդի հաստատում"
 
 msgid "Account handle"
 msgstr "Հաշվի օգտանուն"
@@ -1309,10 +1309,10 @@ msgid "Compose reply"
 msgstr "Գրել պատասխան"
 
 msgid "Compressing GIF..."
-msgstr "GIF-ը սեղմվում է..."
+msgstr "GIF-ի ծավալը փոքրացվում է..."
 
 msgid "Compressing video..."
-msgstr "Տեսանյութը սեղմվում է..."
+msgstr "Տեսանյութի ծավալը փոքրացվում է..."
 
 msgid "Content warnings"
 msgstr "Բովանդակության զգուշացումներ"
@@ -2017,7 +2017,7 @@ msgid "Reply was successfully hidden"
 msgstr "Պատասխանը հաջողությամբ թաքցվել է"
 
 msgid "Report feed"
-msgstr "Հաղորդել լրահոսի մասին"
+msgstr "Բողոք ներկայացնել լրահոսի վերաբերյալ"
 
 msgid "Repost or quote post"
 msgstr "Վերահրապարակել կամ մեջբերել"
@@ -2072,7 +2072,7 @@ msgstr "Պահպանված է"
 
 msgctxt "link to bookmarks screen"
 msgid "Saved"
-msgstr "Պահպանված է"
+msgstr "Պահպանված"
 
 msgid "Saved to your feeds"
 msgstr "Պահպանվել է քո լրահոսերում"
@@ -2341,7 +2341,7 @@ msgstr "Չեղարկել լռեցումը"
 
 msgctxt "video"
 msgid "Unmute"
-msgstr "Չեղարկել լռեցումը"
+msgstr "Միացնել ձայնը"
 
 msgid "Unmute account"
 msgstr "Չեղարկել հաշվի լռեցումը"
@@ -2861,7 +2861,7 @@ msgid "Block list"
 msgstr "Արգելափակել ցանկը"
 
 msgid "Block or report"
-msgstr "Արգելափակել կամ բողոքարկել"
+msgstr "Արգելափակել կամ բողոք ներկայացնել"
 
 msgid "Block these accounts?"
 msgstr "Արգելափակե՞լ այս հաշիվները։"
@@ -2883,7 +2883,7 @@ msgid "Chat invite link no longer available"
 msgstr "Զրույցի հրավերի հղումն այլևս հասանելի չէ"
 
 msgid "Chat options"
-msgstr "Զրույցի ընտրանքներ"
+msgstr "Զրույցի տարբերակներ"
 
 msgid "Chat requests"
 msgstr "Զրույցի հարցումներ"
@@ -3524,10 +3524,10 @@ msgid "Only people {0} follows can join."
 msgstr "Կարող են միանալ միայն այն մարդիկ, որոնց հետևում է {0}-ը։"
 
 msgid "Open chat member options for {displayName}"
-msgstr "Բացել {displayName} անդամի ընտրանքները"
+msgstr "Բացել {displayName} անդամի գործողությունների ընտրացանկը"
 
 msgid "Open conversation options"
-msgstr "Բացել զրույցի ընտրանքները"
+msgstr "Բացել զրույցի տարբերակները"
 
 msgid "Opt out of Starter Pack"
 msgstr "Դուրս գալ մեկնարկային հավաքածուից"
@@ -3576,7 +3576,7 @@ msgid "Press to attempt reconnection"
 msgstr "Սեղմիր՝ կրկին միանալու համար"
 
 msgid "Profile banner placeholder"
-msgstr "Անձնական էջի շապիկի տեղապահ"
+msgstr "Անձնական էջի շապիկի դատարկ պատկեր"
 
 msgctxt "toast"
 msgid "Profile updated"
@@ -3641,19 +3641,19 @@ msgid "replied to you: {previewNode}"
 msgstr "պատասխանել է քեզ՝ {previewNode}"
 
 msgid "Report a link"
-msgstr "Բողոքարկել հղումը"
+msgstr "Բողոք ներկայացնել հղման վերաբերյալ"
 
 msgid "Report account"
-msgstr "Բողոքարկել հաշիվը"
+msgstr "Բողոք ներկայացնել հաշվի վերաբերյալ"
 
 msgid "Report conversation"
-msgstr "Բողոքարկել զրույցը"
+msgstr "Բողոք ներկայացնել զրույցի վերաբերյալ"
 
 msgid "Report list"
-msgstr "Բողոքարկել ցանկը"
+msgstr "Բողոք ներկայացնել ցանկի վերաբերյալ"
 
 msgid "Report this group chat"
-msgstr "Բողոքարկել այս խմբային զրույցը"
+msgstr "Բողոք ներկայացնել այս խմբային զրույցի վերաբերյալ"
 
 msgctxt "toast"
 msgid "Reposts will be hidden in feeds"
@@ -3814,7 +3814,7 @@ msgid "This chat was disconnected"
 msgstr "Այս զրույցն անջատվել է"
 
 msgid "This conversation is with a deleted or a deactivated account. Press for options"
-msgstr "Այս զրույցը ջնջված կամ ապաակտիվացված հաշվի հետ է։ Սեղմիր՝ ընտրանքները տեսնելու համար։"
+msgstr "Այս զրույցը ջնջված կամ ապաակտիվացված հաշվի հետ է։ Սեղմիր՝ տարբերակները տեսնելու համար։"
 
 msgid "This list is empty."
 msgstr "Այս ցանկը դատարկ է։"
@@ -4066,7 +4066,7 @@ msgid "Account Muted by List"
 msgstr "Հաշիվը լռեցված է ցանկի միջոցով"
 
 msgid "Account options"
-msgstr "Հաշվի ընտրանքներ"
+msgstr "Հաշվի տարբերակներ"
 
 msgid "Account removed from quick access"
 msgstr "Հաշիվը հեռացվել է արագ հասանելիության ցանկից"
@@ -4202,7 +4202,7 @@ msgid "App Passwords"
 msgstr "Հավելվածների գաղտնաբառեր"
 
 msgid "Appeal"
-msgstr "Բողոքարկում"
+msgstr "Բողոքարկել"
 
 msgid "Appeal approved"
 msgstr "Բողոքարկումը հաստատված է"
@@ -4280,7 +4280,7 @@ msgid "Blocked Accounts"
 msgstr "Արգելափակված հաշիվներ"
 
 msgid "Blocked accounts cannot reply in your threads, mention you, or otherwise interact with you."
-msgstr "Արգելափակված հաշիվները չեն կարող պատասխանել քո հրապարակումների շարքերում, հիշատակել քեզ կամ այլ կերպ փոխգործակցել քեզ հետ։"
+msgstr "Արգելափակված հաշիվները չեն կարող պատասխանել հրապարակումներիդ, հիշատակել քեզ կամ այլ կերպ փոխգործակցել քեզ հետ։"
 
 msgid "Blocked accounts cannot reply in your threads, mention you, or otherwise interact with you. You will not see their content and they will be prevented from seeing yours."
 msgstr "Արգելափակված հաշիվները չեն կարող պատասխանել քո հրապարակումների շարքերում, հիշատակել քեզ կամ այլ կերպ փոխգործակցել քեզ հետ։ Դու չես տեսնի նրանց բովանդակությունը, իսկ նրանք չեն տեսնի քոնը։"
@@ -4473,7 +4473,7 @@ msgid "Created {date}"
 msgstr "Ստեղծվել է {date}"
 
 msgid "Credentials revoked"
-msgstr "Մուտքի հավատարմագրերը չեղարկված են"
+msgstr "Մուտքի տվյալներն անվավեր են ճանաչվել"
 
 msgid "Current chat"
 msgstr "Ընթացիկ զրույց"
@@ -4565,7 +4565,7 @@ msgid "Developer mode enabled"
 msgstr "Մշակողի ռեժիմը միացված է"
 
 msgid "Developer options"
-msgstr "Մշակողի ընտրանքներ"
+msgstr "Մշակողի տարբերակներ"
 
 msgid "Dim"
 msgstr "Մեղմ մուգ"
@@ -5352,46 +5352,46 @@ msgid "Report resolved"
 msgstr "Բողոքը քննվել է"
 
 msgid "Report this article"
-msgstr "Բողոքարկել այս հոդվածը"
+msgstr "Բողոք ներկայացնել այս հոդվածի վերաբերյալ"
 
 msgid "Report this conversation"
-msgstr "Բողոքարկել այս զրույցը"
+msgstr "Բողոք ներկայացնել այս զրույցի վերաբերյալ"
 
 msgid "Report this feed"
-msgstr "Բողոքարկել այս լրահոսը"
+msgstr "Բողոք ներկայացնել այս լրահոսի վերաբերյալ"
 
 msgid "Report this gallery"
-msgstr "Բողոքարկել այս պատկերասրահը"
+msgstr "Բողոք ներկայացնել այս պատկերասրահի վերաբերյալ"
 
 msgid "Report this link"
-msgstr "Բողոքարկել այս հղումը"
+msgstr "Բողոք ներկայացնել այս հղման վերաբերյալ"
 
 msgid "Report this list"
-msgstr "Բողոքարկել այս ցանկը"
+msgstr "Բողոք ներկայացնել այս ցանկի վերաբերյալ"
 
 msgid "Report this livestream"
-msgstr "Բողոքարկել այս ուղիղ եթերը"
+msgstr "Բողոք ներկայացնել այս ուղիղ եթերի վերաբերյալ"
 
 msgid "Report this message"
-msgstr "Բողոքարկել այս հաղորդագրությունը"
+msgstr "Բողոք ներկայացնել այս հաղորդագրության վերաբերյալ"
 
 msgid "Report this photo"
-msgstr "Բողոքարկել այս լուսանկարը"
+msgstr "Բողոք ներկայացնել այս լուսանկարի վերաբերյալ"
 
 msgid "Report this post"
-msgstr "Բողոքարկել այս հրապարակումը"
+msgstr "Բողոք ներկայացնել այս հրապարակման վերաբերյալ"
 
 msgid "Report this publication"
-msgstr "Բողոքարկել այս հրատարակությունը"
+msgstr "Բողոք ներկայացնել այս հրատարակության վերաբերյալ"
 
 msgid "Report this record"
-msgstr "Բողոքարկել այս գրառումը"
+msgstr "Բողոք ներկայացնել այս գրառման վերաբերյալ"
 
 msgid "Report this Starter Pack"
-msgstr "Բողոքարկել այս մեկնարկային հավաքածուն"
+msgstr "Բողոք ներկայացնել այս մեկնարկային հավաքածուի վերաբերյալ"
 
 msgid "Report this user"
-msgstr "Բողոքարկել այս օգտատիրոջը"
+msgstr "Բողոք ներկայացնել այս օգտատիրոջ վերաբերյալ"
 
 msgid "Reporting restricted"
 msgstr "Բողոքների ուղարկումը սահմանափակված է"
@@ -5703,7 +5703,7 @@ msgid "Updated"
 msgstr "Թարմացված է"
 
 msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "Օգտագործիր հավելվածների գաղտնաբառեր՝ Bluesky-ի այլ հաճախորդային հավելվածներ մուտք գործելու համար՝ առանց հաշվի կամ գաղտնաբառի ամբողջական հասանելիություն տրամադրելու։"
+msgstr "Օգտագործիր հավելվածների գաղտնաբառեր՝ Bluesky-ի այլ հավելվածներ մուտք գործելու համար՝ առանց ամբողջական հասանելիություն տրամադրելու հաշվիդ կամ գաղտնաբառիդ։"
 
 msgid "Use default provider"
 msgstr "Օգտագործել լռելյայն մատակարարին"
@@ -5889,7 +5889,7 @@ msgid "Your subscription will not renew"
 msgstr "Բաժանորդագրությունդ չի երկարաձգվի"
 
 msgid "(blocked message hidden)"
-msgstr "（Արգելափակված հաղորդագրությունը թաքցված է）"
+msgstr "(Արգելափակված հաղորդագրությունը թաքցված է)"
 
 msgid "(chat invite link)"
 msgstr "(Զրույցի հրավերի հղում)"
@@ -6385,7 +6385,7 @@ msgid "Article"
 msgstr "Հոդված"
 
 msgid "Article options"
-msgstr "Հոդվածի ընտրանքներ"
+msgstr "Հոդվածի տարբերակներ"
 
 msgid "Audio"
 msgstr "Ձայն"
@@ -6617,7 +6617,7 @@ msgid "Close this moment"
 msgstr "Փակել այս պահը"
 
 msgid "Close tool options"
-msgstr "Փակել գործիքի ընտրանքները"
+msgstr "Փակել գործիքի տարբերակները"
 
 msgid "Color theme"
 msgstr "Գունային թեմա"
@@ -6831,7 +6831,7 @@ msgid "Custom service URL"
 msgstr "Ծառայության անհատական հասցե"
 
 msgid "Customization options"
-msgstr "Անհատականացման ընտրանքներ"
+msgstr "Անհատականացման տարբերակներ"
 
 msgid "Customize news feed"
 msgstr "Անհատականացնել նորությունների լրահոսը"
@@ -7603,7 +7603,7 @@ msgid "Hidden list"
 msgstr "Թաքցված ցանկ"
 
 msgid "Hide customization options"
-msgstr "Թաքցնել անհատականացման ընտրանքները"
+msgstr "Թաքցնել անհատականացման տարբերակները"
 
 msgid "Hide earlier comments"
 msgstr "Թաքցնել նախորդ մեկնաբանությունները"
@@ -7684,7 +7684,7 @@ msgid "Image is unavailable."
 msgstr "Պատկերն անհասանելի է։"
 
 msgid "Image options"
-msgstr "Պատկերի ընտրանքներ"
+msgstr "Պատկերի տարբերակներ"
 
 msgid "Image saved"
 msgstr "Պատկերը պահպանված է"
@@ -7928,7 +7928,7 @@ msgid "Livestream"
 msgstr "Ուղիղ եթեր"
 
 msgid "Livestream options"
-msgstr "Ուղիղ եթերի ընտրանքներ"
+msgstr "Ուղիղ եթերի տարբերակներ"
 
 msgid "Load new posts from the people you follow"
 msgstr "Բեռնել քո հետևած մարդկանց նոր հրապարակումները"
@@ -7991,7 +7991,7 @@ msgid "Message failed to send."
 msgstr "Չհաջողվեց ուղարկել հաղորդագրությունը։"
 
 msgid "Message options"
-msgstr "Հաղորդագրության ընտրանքներ"
+msgstr "Հաղորդագրության տարբերակներ"
 
 msgid "Messages from this person are hidden while they are blocking you."
 msgstr "Այս անձի հաղորդագրությունները թաքցված են, քանի դեռ նա արգելափակել է քեզ։"
@@ -8372,7 +8372,7 @@ msgid "Open link"
 msgstr "Բացել հղումը"
 
 msgid "Open message options"
-msgstr "Բացել հաղորդագրության ընտրանքները"
+msgstr "Բացել հաղորդագրության տարբերակները"
 
 msgid "Open news feed"
 msgstr "Բացել նորությունների լրահոսը"
@@ -8390,7 +8390,7 @@ msgid "Open QR code scanner"
 msgstr "Բացել QR կոդի սկաները"
 
 msgid "Open sharing options"
-msgstr "Բացել կիսվելու ընտրանքները"
+msgstr "Բացել կիսվելու տարբերակները"
 
 msgid "Open Starter Pack menu"
 msgstr "Բացել մեկնարկային հավաքածուի ընտրացանկը"
@@ -8516,7 +8516,7 @@ msgid "Opted out of this Starter Pack"
 msgstr "Դուրս ես եկել այս մեկնարկային հավաքածուից"
 
 msgid "Options:"
-msgstr "Ընտրանքներ՝"
+msgstr "Տարբերակներ՝"
 
 msgid "Or, continue with another account."
 msgstr "Կամ շարունակիր այլ հաշվով։"
@@ -8570,7 +8570,7 @@ msgid "Phone number verified"
 msgstr "Հեռախոսահամարը հաստատված է"
 
 msgid "Photo options"
-msgstr "Լուսանկարի ընտրանքներ"
+msgstr "Լուսանկարի տարբերակներ"
 
 msgid "Photography"
 msgstr "Լուսանկարչություն"
@@ -8659,7 +8659,7 @@ msgid "Publication"
 msgstr "Հրատարակություն"
 
 msgid "Publication options"
-msgstr "Հրատարակության ընտրանքներ"
+msgstr "Հրատարակության տարբերակներ"
 
 msgid "Publish changes"
 msgstr "Հրապարակել փոփոխությունները"
@@ -8816,28 +8816,28 @@ msgid "Reply to the selected post"
 msgstr "Պատասխանել ընտրված հրապարակմանը"
 
 msgid "Report article"
-msgstr "Բողոքարկել հոդվածը"
+msgstr "Բողոք ներկայացնել հոդվածի վերաբերյալ"
 
 msgid "Report link"
-msgstr "Բողոքարկել հղումը"
+msgstr "Բողոք ներկայացնել հղման վերաբերյալ"
 
 msgid "Report livestream"
-msgstr "Բողոքարկել ուղիղ եթերը"
+msgstr "Բողոք ներկայացնել ուղիղ եթերի վերաբերյալ"
 
 msgid "Report message"
-msgstr "Բողոքարկել հաղորդագրությունը"
+msgstr "Բողոք ներկայացնել հաղորդագրության վերաբերյալ"
 
 msgid "Report photo"
-msgstr "Բողոքարկել լուսանկարը"
+msgstr "Բողոք ներկայացնել լուսանկարի վերաբերյալ"
 
 msgid "Report publication"
-msgstr "Բողոքարկել հրատարակությունը"
+msgstr "Բողոք ներկայացնել հրատարակության վերաբերյալ"
 
 msgid "Report sent"
 msgstr "Բողոքն ուղարկված է"
 
 msgid "Report Starter Pack"
-msgstr "Բողոքարկել մեկնարկային հավաքածուն"
+msgstr "Բողոք ներկայացնել մեկնարկային հավաքածուի վերաբերյալ"
 
 msgid "Report submitted"
 msgstr "Բողոքը ներկայացված է"
@@ -8915,7 +8915,7 @@ msgid "Retry loading posts"
 msgstr "Կրկին փորձել բեռնել հրապարակումները"
 
 msgid "Retry loading report options"
-msgstr "Կրկին փորձել բեռնել բողոքի ընտրանքները"
+msgstr "Կրկին փորձել բեռնել բողոքի տարբերակները"
 
 msgid "Return to previous page"
 msgstr "Վերադառնալ նախորդ էջ"
@@ -8960,7 +8960,7 @@ msgid "Save section"
 msgstr "Պահպանել բաժինը"
 
 msgid "Save these options for next time"
-msgstr "Պահպանել այս ընտրանքները հաջորդ անգամվա համար"
+msgstr "Պահպանել այս տարբերակները հաջորդ անգամվա համար"
 
 msgid "Saved Feeds"
 msgstr "Պահպանված լրահոսեր"
@@ -9221,7 +9221,7 @@ msgid "Show cover photo at the top"
 msgstr "Վերևում ցուցադրել շապիկի նկարը"
 
 msgid "Show customization options"
-msgstr "Ցուցադրել անհատականացման ընտրանքները"
+msgstr "Ցուցադրել անհատականացման տարբերակները"
 
 msgid "Show every topic"
 msgstr "Ցուցադրել բոլոր թեմաները"
@@ -10297,7 +10297,7 @@ msgid "Your account cannot submit reports while it is suspended."
 msgstr "Հաշիվդ չի կարող բողոքներ ներկայացնել կասեցման ընթացքում։"
 
 msgid "Your account credentials were revoked"
-msgstr "Հաշվիդ մուտքի հավատարմագրերը չեղարկվել են"
+msgstr "Հաշվիդ մուտքի տվյալներն անվավեր են ճանաչվել"
 
 msgid "Your account doesn’t have any records yet."
 msgstr "Հաշիվդ դեռ որևէ գրառում չունի։"
@@ -11336,7 +11336,7 @@ msgid "This will delete \"{0}\" from your muted words. You can always add it bac
 msgstr "Սա կջնջի «{0}» բառը լռեցված բառերիդ ցանկից։ Հետագայում կարող ես այն կրկին ավելացնել։"
 
 msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
-msgstr "Սա բոլոր օգտատերերի համար կհեռացնի հրապարակումդ այս մեջբերմամբ հրապարակումից և կփոխարինի տեղապահ նշումով։"
+msgstr "Սա բոլոր օգտատերերի համար կհեռացնի հրապարակումդ այս մեջբերմամբ հրապարակումից և դրա փոխարեն կցուցադրի փոխարինող նշում։"
 
 msgid "Time remaining: {0, plural, one {# second} other {# seconds}}"
 msgstr "Մնացած ժամանակը՝ {0, plural, one {# վայրկյան} other {# վայրկյան}}"
@@ -13040,7 +13040,7 @@ msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took ac
 msgstr "Շնորհակալություն Bluesky-ի անվտանգությանը նպաստելու համար։ Քննել ենք բողոքդ և գործողություն կատարել։ Կարդա մեր <0>համայնքի կանոնները</0>։"
 
 msgid "The account you reported has been restored after another review. You can mute or block it if you’d rather not see its content. Read our <0>Community Guidelines</0>."
-msgstr "Քո բողոքարկած հաշիվը կրկնակի քննությունից հետո վերականգնվել է։ Կարող ես լռեցնել կամ արգելափակել այն, եթե չես ցանկանում տեսնել դրա բովանդակությունը։ Կարդա մեր <0>համայնքի կանոնները</0>։"
+msgstr "Հաշիվը, որի վերաբերյալ բողոք ես ներկայացրել, կրկնակի քննությունից հետո վերականգնվել է։ Եթե չես ցանկանում տեսնել դրա բովանդակությունը, կարող ես լռեցնել կամ արգելափակել այն։ Կարդա մեր <0>համայնքի կանոնները</0>։"
 
 msgid "The Atmosphere is an open network of connected apps. Bluesky is one of them, so you’re already part of it!"
 msgstr "Atmosphere-ը փոխկապակցված հավելվածների բաց ցանց է։ Bluesky-ն դրանցից մեկն է, ուստի դու արդեն դրա մասն ես։"
@@ -13049,7 +13049,7 @@ msgid "The Bluesky web application"
 msgstr "Bluesky-ի վեբ հավելվածը"
 
 msgid "The content you reported has been restored after another review. If you’d rather not see it, you can mute or block the account. Read our <0>Community Guidelines</0>."
-msgstr "Քո բողոքարկած բովանդակությունը կրկնակի քննությունից հետո վերականգնվել է։ Եթե չես ցանկանում տեսնել այն, կարող ես լռեցնել կամ արգելափակել հաշիվը։ Կարդա մեր <0>համայնքի կանոնները</0>։"
+msgstr "Բովանդակությունը, որի վերաբերյալ բողոք ես ներկայացրել, կրկնակի քննությունից հետո վերականգնվել է։ Եթե չես ցանկանում տեսնել այն, կարող ես լռեցնել կամ արգելափակել հաշիվը։ Կարդա մեր <0>համայնքի կանոնները</0>։"
 
 msgid "The Discover feed now knows what you like"
 msgstr "«Բացահայտել» լրահոսն այժմ գիտի՝ ինչ ես հավանում"
@@ -13767,7 +13767,7 @@ msgid "M"
 msgstr "M"
 
 msgid "on"
-msgstr "միացված"
+msgstr "հարթակում"
 
 msgid "on<0><1><2/></1></0>"
 msgstr "<0><1><2/></1></0>-ում"
