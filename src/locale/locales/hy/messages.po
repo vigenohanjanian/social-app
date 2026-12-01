@@ -13569,3 +13569,319 @@ msgstr "Մյուս լրահոսերդ կմնան անփոփոխ։ Փոփոխու
 
 msgid "Your profile picture surrounded by concentric circles of other users' profile pictures"
 msgstr "Անձնական նկարդ՝ շրջապատված այլ օգտատերերի անձնական նկարների համակենտրոն շրջաններով"
+
+msgctxt "date and time formatted like this: [time] · [date]"
+msgid "{0} · {1}"
+msgstr "{0} · {1}"
+
+msgid "{0} {1}, {2} {3}"
+msgstr "{0} {1}, {2} {3}"
+
+msgid "{0}, "
+msgstr "{0}, "
+
+msgctxt "group-chat-member-count"
+msgid "{0}/{1}"
+msgstr "{0}/{1}"
+
+msgctxt "gallery-badge-image-position-numbers"
+msgid "{0}/{imageCount}"
+msgstr "{0}/{imageCount}"
+
+msgid "{0}+"
+msgstr "{0}+"
+
+msgctxt "post-number-in-thread"
+msgid "{index}/{count}"
+msgstr "{index}/{count}"
+
+msgid "{memberCount}/{memberLimit}"
+msgstr "{memberCount}/{memberLimit}"
+
+msgid "{name}: {message}"
+msgstr "{name}: {message}"
+
+msgid "{policyLabel} – {duration}"
+msgstr "{policyLabel} – {duration}"
+
+msgid "{rank}."
+msgstr "{rank}."
+
+msgid "{time} · {count}"
+msgstr "{time} · {count}"
+
+msgid "@{displayedHandle}"
+msgstr "@{displayedHandle}"
+
+msgid "+{0}"
+msgstr "+{0}"
+
+msgid "+{computedTotal}"
+msgstr "+{computedTotal}"
+
+msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
+msgstr "Bluesky-ում հասանելի հանրաճանաչ լրահոսերի հավաքածու, ներառյալ նորությունները, Booksky-ն, խաղերի մշակումը, Blacksky-ն և թանաքով գրիչները"
+
+msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
+msgstr "Ցանկացած բովանդակության հորիզոնական շարք։ Յուրաքանչյուր տարր պահպանում է սեփական լայնությունն ու բարձրությունը, իսկ շարքի բարձրությունը հավասար է ամենաբարձր տարրի բարձրությանը։"
+
+msgid "A little more content than the first card."
+msgstr "Մի փոքր ավելի շատ բովանդակություն, քան առաջին քարտում։"
+
+msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
+msgstr "@esb.lol-ի հրապարակման էկրանակադր, որը ցույց է տալիս, որ օգտատերն ուղիղ եթերում է Twitch-ում։ Հրապարակման տեքստը՝ «Ողջույն։ Ես ուղիղ եթերում եմ Twitch-ում և փորձարկում եմ նաև Bluesky-ի նորագույն գործառույթը»։"
+
+msgid "A screenshot of a post with a new button next to the share button that allows you to save the post to your bookmarks. The post is from @jcsalterego.bsky.social and reads \"inventing a saturday that immediately follows monday\"."
+msgstr "Հրապարակման էկրանակադր, որտեղ կիսվելու կոճակի կողքին կա հրապարակումը էջանիշերում պահպանելու նոր կոճակ։ Հեղինակը @jcsalterego.bsky.social-ն է, իսկ տեքստը՝ «հորինում եմ շաբաթ օր, որն անմիջապես հաջորդում է երկուշաբթիին»։"
+
+msgid "A screenshot of a profile page with a bell icon next to the follow button, indicating the new activity notifications feature."
+msgstr "Անձնական էջի էկրանակադր՝ հետևելու կոճակի կողքին զանգակի պատկերակով, որը ցույց է տալիս ակտիվության ծանուցումների նոր գործառույթը։"
+
+msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
+msgstr "Հրապարակման խմբագրիչի էկրանակադր՝ հրապարակելու կոճակի կողքին «Սևագրեր» նոր կոճակով և բազմագույն հրավառությամբ։ Ներքևում գրված է՝ «Լսե՞լ ես նորությունը։ Bluesky-ն այժմ սևագրեր ունի»։"
+
+msgid "Active index {0} (from {1}), {2} user navigation events"
+msgstr "Ակտիվ ինդեքս՝ {0} ({1}-ից), օգտատիրոջ տեղաշարժման {2} իրադարձություն"
+
+msgid "AET"
+msgstr "AET"
+
+msgid "alice@example.com"
+msgstr "alice@example.com"
+
+msgid "ALT"
+msgstr "ALT"
+
+msgid "An empty gallery takes up no space. A single item behaves like any other, without dragging or arrow key navigation to go anywhere."
+msgstr "Դատարկ պատկերասրահը տեղ չի զբաղեցնում։ Մեկ տարրն աշխատում է սովորական եղանակով՝ առանց քաշելու կամ սլաքների ստեղներով տեղաշարժվելու հնարավորության։"
+
+msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
+msgstr "Նկարազարդում, որտեղ օգտատերերի անձնական պատկերները կոնտակտների գրքից տեղափոխվում են Bluesky հավելված"
+
+msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
+msgstr "Bluesky-ի մի քանի հրապարակումների նկարազարդում՝ վերահրապարակման, հավանման և մեկնաբանության պատկերակներով"
+
+msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
+msgstr "Bluesky հավելվածի նկարազարդում՝ դրանից դուրս թռչող թղթե ինքնաթիռով, որը խորհրդանշում է ընկերների հրավիրումը"
+
+msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
+msgstr "iPhone-ի պատկեր, որի Bluesky հավելվածում բացված է հաստատված օգտատիրոջ անձնական էջը՝ անվան կողքին կապույտ հաստատման նշանով։"
+
+msgid "Atmosphere"
+msgstr "Atmosphere"
+
+msgid "B"
+msgstr "B"
+
+msgid "Blacksky"
+msgstr "Blacksky"
+
+msgid "bloomscrolling booksky"
+msgstr "bloomscrolling booksky"
+
+msgid "Bluesky"
+msgstr "Bluesky"
+
+msgid "Buttons and text fields work without starting a drag. Type, select text with the arrow keys, and click. The last item uses the focus render function to make its own button the keyboard target, which Enter and Space should press."
+msgstr "Կոճակներն ու տեքստային դաշտերն աշխատում են առանց քաշելու գործողություն սկսելու։ Մուտքագրիր, ընտրիր տեքստը սլաքների ստեղներով և սեղմիր։ Վերջին տարրն օգտագործում է ակտիվացման արտապատկերման գործառույթը՝ սեփական կոճակը ստեղնաշարի թիրախ դարձնելու համար, որը պետք է արձագանքի Enter և բացատի ստեղներին։"
+
+msgid "Cane Corso"
+msgstr "Կանե կորսո"
+
+msgid "Cards of different widths and heights, an image, and a card wider than the gallery. The strip is as tall as the tallest card, and nothing is cropped or resized."
+msgstr "Տարբեր լայնության ու բարձրության քարտեր, պատկեր և պատկերասրահից ավելի լայն քարտ։ Շարքի բարձրությունը հավասար է ամենաբարձր քարտի բարձրությանը, և ոչինչ չի կտրվում կամ չափափոխվում։"
+
+msgid "Cards stretch to the tallest sibling. Shortening or removing the tall card should let the whole row shrink again."
+msgstr "Քարտերը ձգվում են մինչև շարքի ամենաբարձր քարտի բարձրությունը։ Բարձր քարտը կրճատելիս կամ հեռացնելիս ամբողջ շարքը պետք է կրկին փոքրանա։"
+
+msgid "Cards that bleed to the container edges"
+msgstr "Քարտեր, որոնք հասնում են տարայի եզրերին"
+
+msgid "Change the items from outside. Resizing, reordering, and revealing are not user navigation, so the event count should only go up when you swipe, drag, or use the arrow keys."
+msgstr "Փոխիր տարրերը դրսից։ Չափափոխումը, վերադասավորումը և ցուցադրումը օգտատիրոջ տեղաշարժ չեն, ուստի իրադարձությունների քանակը պետք է աճի միայն սահեցնելիս, քաշելիս կամ սլաքների ստեղներն օգտագործելիս։"
+
+msgid "Constrained and bleeding containers"
+msgstr "Սահմանափակ և եզրերին հասնող տարաներ"
+
+msgid "Counts how many times it was focused and pressed"
+msgstr "Հաշվում է ակտիվացման և սեղմման դեպքերի քանակը"
+
+msgid "D"
+msgstr "D"
+
+msgid "Dalmatian"
+msgstr "Դալմատին"
+
+msgid "Dogo Argentino"
+msgstr "Արգենտինական դոգ"
+
+msgid "e.g. alice"
+msgstr "օրինակ՝ alice"
+
+msgid "e.g. alice.com"
+msgstr "օրինակ՝ alice.com"
+
+msgid "e.g. they/them"
+msgstr "օրինակ՝ they/them"
+
+msgid "Eurosky"
+msgstr "Eurosky"
+
+msgid "Expected uri to resolve to a record"
+msgstr "Ակնկալվում էր, որ URI-ն կհամապատասխանի գրառման"
+
+msgid "GD"
+msgstr "GD"
+
+msgid "Germ DM"
+msgstr "Germ DM"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Golden Retriever"
+msgstr "Գոլդեն ռետրիվեր"
+
+msgid "GP"
+msgstr "GP"
+
+msgid "he/him"
+msgstr "he/him"
+
+msgid "HT"
+msgstr "HT"
+
+msgid "Husky"
+msgstr "Հասկի"
+
+msgid "If you are 18 years of age or older and want to try again, click the button below and use a different verification method if one is available in your region. If you have questions or concerns, <0>our support team can help.</0>"
+msgstr "Եթե 18 կամ ավելի տարեկան ես և ցանկանում ես կրկին փորձել, սեղմիր ստորև ներկայացված կոճակը և օգտագործիր հաստատման այլ եղանակ, եթե այն հասանելի է տարածաշրջանումդ։ Հարցերի կամ մտահոգությունների դեպքում <0>մեր աջակցության թիմը կարող է օգնել։</0>"
+
+msgid "L"
+msgstr "L"
+
+msgid "Labrador"
+msgstr "Լաբրադոր"
+
+msgid "M"
+msgstr "M"
+
+msgid "on"
+msgstr "միացված"
+
+msgid "on<0><1><2/></1></0>"
+msgstr "<0><1><2/></1></0>-ում"
+
+msgid "One or more of your selected files are too large. Maximum size is {VIDEO_MAX_SIZE_MB} MB."
+msgstr "Ընտրած ֆայլերից մեկը կամ մի քանիսը չափազանց մեծ են։ Առավելագույն չափը՝ {VIDEO_MAX_SIZE_MB} ՄԲ։"
+
+msgid "PEN"
+msgstr "PEN"
+
+msgid "Pharaoh Hound"
+msgstr "Փարավոնի շուն"
+
+msgid "Portrait, square, and landscape frames as plain children. The frames, not the gallery, decide the sizes."
+msgstr "Ուղղահայաց, քառակուսի և հորիզոնական շրջանակներ՝ որպես սովորական ենթատարրեր։ Չափերը որոշում են շրջանակները, ոչ թե պատկերասրահը։"
+
+msgid "Production image adapter"
+msgstr "Աշխատանքային միջավայրի պատկերների հարմարիչ"
+
+msgid "PTS"
+msgstr "PTS"
+
+msgid "Rottweiler"
+msgstr "Ռոտվեյլեր"
+
+msgid "S"
+msgstr "S"
+
+msgid "Sharing your age range reveals only the range associated with your Apple Account – for example, that you’re at least 18. <0>Your exact age and birthday are never shared,</0> and this data never leaves this device. Therefore, it only enables access on this device. Alternatively, <1>you can use our trusted partner, KWS</1>, to complete your verification and enable access on all platforms."
+msgstr "Տարիքային միջակայքով կիսվելիս փոխանցվում է միայն Apple-ի հաշվիդ հետ կապված միջակայքը, օրինակ՝ որ առնվազն 18 տարեկան ես։ <0>Ճշգրիտ տարիքդ և ծննդյան ամսաթիվդ երբեք չեն փոխանցվում,</0> և այս տվյալները չեն հեռանում սարքից։ Հետևաբար հասանելիությունը միանում է միայն այս սարքում։ Այլընտրանքային եղանակով <1>կարող ես օգտվել մեր վստահելի գործընկեր KWS-ից</1>՝ ավարտելու հաստատումը և հասանելիություն ստանալու բոլոր հարթակներում։"
+
+msgid "Sharing your age range reveals only the range associated with your Google Account – for example, that you’re at least 18. <0>Your exact age and birthday are never shared,</0> and this data never leaves this device. Therefore, it only enables access on this device. Alternatively, <1>you can use our trusted partner, KWS</1>, to complete your verification and enable access on all platforms."
+msgstr "Տարիքային միջակայքով կիսվելիս փոխանցվում է միայն Google-ի հաշվիդ հետ կապված միջակայքը, օրինակ՝ որ առնվազն 18 տարեկան ես։ <0>Ճշգրիտ տարիքդ և ծննդյան ամսաթիվդ երբեք չեն փոխանցվում,</0> և այս տվյալները չեն հեռանում սարքից։ Հետևաբար հասանելիությունը միանում է միայն այս սարքում։ Այլընտրանքային եղանակով <1>կարող ես օգտվել մեր վստահելի գործընկեր KWS-ից</1>՝ ավարտելու հաստատումը և հասանելիություն ստանալու բոլոր հարթակներում։"
+
+msgid "she/her"
+msgstr "she/her"
+
+msgid "Sizes: 100×80, 220×160, 140×240, 180×120, and a wide card of {wideCardSize}×100, which is the gallery width of {galleryWidth} plus 80."
+msgstr "Չափերը՝ 100×80, 220×160, 140×240, 180×120 և {wideCardSize}×100 լայն քարտ, որի լայնությունը պատկերասրահի {galleryWidth} լայնությանը գումարած 80 է։"
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid "Storybook"
+msgstr "Storybook"
+
+msgid "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgstr "Սեղմիր ներքևում՝ Bluesky-ին GPS-ի միջոցով մոտավոր գտնվելու վայրիդ հասանելիություն տրամադրելու համար։ Այդ տվյալները կօգտագործենք տարածաշրջանումդ հասանելի բովանդակությունն ու գործառույթներն ավելի ճշգրիտ որոշելու համար։"
+
+msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
+msgstr "Սեղմիր՝ հաստատելու, որ հասկանում և ընդունում ես այս թարմացումները, ու շարունակելու օգտվել Bluesky-ից"
+
+msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
+msgstr "Հրապարակումների պատկերների համար օգտագործվող քարուսել։ Սեղմիր պատկերին՝ դիտիչը բացելու համար, փոխիր պատկերները և փակիր այն․ պետք է վերադառնա համապատասխան մանրապատկերին։ Առաջին և վերջին պատկերները կտրված են, իսկ երրորդի չափը որոշվում է բեռնման ժամանակ։"
+
+msgid "The gallery fills whatever width it has. Inside a bleed ancestor, the first and last items line up with the padded content while the rest run to the outer edge."
+msgstr "Պատկերասրահը լրացնում է իրեն հասանելի լայնությունը։ Եզրերին հասնող վերադաս տարրի ներսում առաջին և վերջին տարրերը հավասարեցվում են ներքին լուսանցքով բովանդակությանը, իսկ մնացածը հասնում են արտաքին եզրին։"
+
+msgid "The selected video is larger than {VIDEO_MAX_SIZE_MB} MB. Please try again with a smaller file."
+msgstr "Ընտրված տեսանյութը մեծ է {VIDEO_MAX_SIZE_MB} ՄԲ-ից։ Կրկին փորձիր ավելի փոքր ֆայլով։"
+
+msgid "they/them"
+msgstr "they/them"
+
+msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
+msgstr "Այս կոճակը թույլ է տալիս մյուսներին բացել Germ DM հավելվածը՝ քեզ հաղորդագրություն ուղարկելու համար։ Կոճակի տեսանելիությունը կարող ես կառավարել Germ DM հավելվածից կամ ամբողջությամբ անջատել Bluesky-ի հաշիվդ Germ DM-ից՝ սեղմելով ստորև ներկայացված կոճակը։"
+
+msgid "This card has enough text to wrap over many lines. Its siblings should stretch to match its height without stretching any images or imposing a fixed height. When this text disappears, all of the cards should shrink again."
+msgstr "Այս քարտում բավականաչափ տեքստ կա՝ մի քանի տող զբաղեցնելու համար։ Մյուս քարտերը պետք է համապատասխանեն դրա բարձրությանը՝ առանց պատկերները ձգելու կամ հաստատուն բարձրություն սահմանելու։ Այս տեքստը հեռացնելիս բոլոր քարտերը պետք է կրկին փոքրանան։"
+
+msgid "This is an import, not a sync. Existing destination data is kept, and later removals do not carry between services. Drafts and account mutes limited to reposts or quote posts are not included in this version."
+msgstr "Սա ներմուծում է, ոչ թե համաժամացում։ Ստացող ծառայության առկա տվյալները պահպանվում են, իսկ հետագա հեռացումները չեն փոխանցվում ծառայությունների միջև։ Այս տարբերակում ներառված չեն սևագրերը և հաշիվների լռեցումները, որոնք վերաբերում են միայն վերահրապարակումներին կամ մեջբերմամբ հրապարակումներին։"
+
+msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and posts. It can be turned on or off at any time."
+msgstr "Այս նշումը տեղեկացնում է բոլորին, որ հաշիվն ավտոմատացված է։ Միացված լինելու դեպքում այն հայտնվում է հաշվի անվան կողքին՝ անձնական էջում և հրապարակումներում։ Ցանկացած պահի կարող ես միացնել կամ անջատել այն։"
+
+msgid "To give you an age-appropriate experience, we need to confirm that you are 18 or older. This is a one-time thing, and your data stays private."
+msgstr "Տարիքիդ համապատասխան օգտագործման փորձ ապահովելու համար անհրաժեշտ է հաստատել, որ 18 կամ ավելի տարեկան ես։ Սա միանգամյա գործողություն է, և տվյալներդ մնում են գաղտնի։"
+
+msgid "Trust emerges from relationships, communities, and shared context, so we’re also enabling <0>trusted verifiers</0>: organizations that can directly issue verification."
+msgstr "Վստահությունը ձևավորվում է հարաբերությունների, համայնքների և ընդհանուր համատեքստի շնորհիվ, ուստի հնարավորություն ենք տալիս նաև <0>վստահելի հաստատողներին</0>՝ կազմակերպություններին, որոնք կարող են անմիջապես հաստատում տրամադրել։"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
+msgstr "Չհաջողվեց ստանալ գտնվելու վայրիդ հասանելիությունը։ Համակարգային կարգավորումներում անհրաժեշտ է միացնել Bluesky-ի գտնվելու վայրի ծառայությունները։"
+
+msgid "Unable to contact your service. Please check your internet connection and try again."
+msgstr "Չհաջողվեց կապ հաստատել ծառայությանդ հետ։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
+msgstr "Օգտագործիր հաշվիդ էլ․ փոստի հասցեն կամ քո վերահսկողության տակ գտնվող մեկ այլ իրական հասցե, եթե KWS-ին կամ Bluesky-ին անհրաժեշտ լինի կապ հաստատել քեզ հետ։"
+
+msgid "W"
+msgstr "W"
+
+msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
+msgstr "Տարիքի հաստատման համար համագործակցում ենք <0>KWS</0>-ի հետ։ Ստորև «Սկսել» կոճակը սեղմելիս KWS-ը էլ․ փոստով կուղարկի հաստատումն ավարտելու հրահանգները։ Եթե էլ․ փոստիդ հասցեն արդեն օգտագործվել է KWS կիրառող մեկ այլ խաղում կամ ծառայությունում տարիքդ հաստատելու համար, կրկին հաստատելու կարիք չի լինի։ Ավարտելուց հետո կվերադառնաս Bluesky՝ շարունակելու օգտվել դրանից։"
+
+msgid "We're also updating our <0>Community Guidelines</0>, and we want your input! These new guidelines will take effect on October 15th, 2025."
+msgstr "Թարմացնում ենք նաև մեր <0>համայնքի կանոնները</0> և ցանկանում ենք լսել կարծիքդ։ Նոր կանոններն ուժի մեջ կմտնեն 2025 թվականի հոկտեմբերի 15-ին։"
+
+msgid "We're also updating our Community Guidelines, and we want your input! These new guidelines will take effect on October 15th, 2025."
+msgstr "Թարմացնում ենք նաև համայնքի կանոնները և ցանկանում ենք լսել կարծիքդ։ Նոր կանոններն ուժի մեջ կմտնեն 2025 թվականի հոկտեմբերի 15-ին։"
+
+msgid "We’re updating our <0>Terms of Service</0>, <1>Privacy Policy</1>, and <2>Copyright Policy</2>, effective September 15th, 2025."
+msgstr "Թարմացնում ենք մեր <0>օգտագործման պայմանները</0>, <1>գաղտնիության քաղաքականությունը</1> և <2>հեղինակային իրավունքի քաղաքականությունը</2>։ Դրանք ուժի մեջ կմտնեն 2025 թվականի սեպտեմբերի 15-ին։"
+
+msgid "We’re updating our Terms of Service, Privacy Policy, and Copyright Policy, effective September 15th, 2025."
+msgstr "Թարմացնում ենք մեր օգտագործման պայմանները, գաղտնիության քաղաքականությունը և հեղինակային իրավունքի քաղաքականությունը։ Դրանք ուժի մեջ կմտնեն 2025 թվականի սեպտեմբերի 15-ին։"
+
+msgid "We’re updating our Terms of Service, Privacy Policy, and Copyright Policy, effective September 15th, 2025. We're also updating our Community Guidelines, and we want your input! These new guidelines will take effect on October 15th, 2025. Learn more about these changes and how to share your thoughts with us by reading our blog post."
+msgstr "Թարմացնում ենք մեր օգտագործման պայմանները, գաղտնիության քաղաքականությունը և հեղինակային իրավունքի քաղաքականությունը։ Դրանք ուժի մեջ կմտնեն 2025 թվականի սեպտեմբերի 15-ին։ Թարմացնում ենք նաև համայնքի կանոնները և ցանկանում ենք լսել կարծիքդ։ Նոր կանոններն ուժի մեջ կմտնեն 2025 թվականի հոկտեմբերի 15-ին։ Փոփոխությունների և մեզ կարծիքդ փոխանցելու մասին ավելին իմանալու համար կարդա մեր բլոգի հոդվածը։"
+
+msgid "www.mylivestream.tv"
+msgstr "www.mylivestream.tv"
