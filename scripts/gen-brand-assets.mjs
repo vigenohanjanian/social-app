@@ -90,7 +90,8 @@ function composeLogo({w, h, role, background, foreground, scale}) {
     `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">` +
     background +
     `<svg x="${x}" y="${y}" width="${logoWidth}" height="${logoHeight}" viewBox="${logo.viewBox}">` +
-    paint(inner(logo.xml), foreground) +
+    // A fixed-color Sevagir mark needs a contrasting variant on blue cards.
+    paint(inner(logo.xml), foreground).replace(/fill="#2466DF"/gi, `fill="${foreground}"`) +
     '</svg></svg>'
   )
 }
