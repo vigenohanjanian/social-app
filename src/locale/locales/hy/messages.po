@@ -5887,3 +5887,1368 @@ msgstr "Բաժանորդագրությունդ ակտիվ է"
 
 msgid "Your subscription will not renew"
 msgstr "Բաժանորդագրությունդ չի երկարաձգվի"
+
+msgid "(blocked message hidden)"
+msgstr "（Արգելափակված հաղորդագրությունը թաքցված է）"
+
+msgid "(chat invite link)"
+msgstr "(Զրույցի հրավերի հղում)"
+
+msgid "(contains embedded content)"
+msgstr "(Պարունակում է ներկառուցված բովանդակություն)"
+
+msgid "(deleted message)"
+msgstr "(Ջնջված հաղորդագրություն)"
+
+msgid "(disabled chat invite link)"
+msgstr "(Զրույցի անջատված հրավերի հղում)"
+
+msgid "(invalid chat invite link)"
+msgstr "(Զրույցի անվավեր հրավերի հղում)"
+
+msgid "(message sent before you joined)"
+msgstr "(Հաղորդագրությունն ուղարկվել է քո միանալուց առաջ)"
+
+msgid "(no email)"
+msgstr "(Էլ․ փոստ չկա)"
+
+msgid "(no text)"
+msgstr "(Տեքստ չկա)"
+
+msgid "(quoted post)"
+msgstr "(Մեջբերված հրապարակում)"
+
+msgid "{0, plural, one {# account label} other {# account labels}}"
+msgstr "{0, plural, one {# հաշվի նշում} other {# հաշվի նշում}}"
+
+msgid "{0, plural, one {# comment} other {# comments}}"
+msgstr "{0, plural, one {# մեկնաբանություն} other {# մեկնաբանություն}}"
+
+msgid "{0, plural, one {# day} other {# days}}"
+msgstr "{0, plural, one {# օր} other {# օր}}"
+
+msgid "{0, plural, one {# feed selected} other {# feeds selected}}"
+msgstr "{0, plural, one {# ընտրված լրահոս} other {# ընտրված լրահոս}}"
+
+msgid "{0, plural, one {# follower you know} other {# followers you know}}"
+msgstr "{0, plural, one {# ծանոթ հետևորդ} other {# ծանոթ հետևորդ}}"
+
+msgid "{0, plural, one {# friend found!} other {# friends found!}}"
+msgstr "{0, plural, one {# ընկեր է գտնվել։} other {# ընկեր է գտնվել։}}"
+
+msgid "{0, plural, one {# hour} other {# hours}}"
+msgstr "{0, plural, one {# ժամ} other {# ժամ}}"
+
+msgid "{0, plural, one {# label applied to your post} other {# labels applied to your post}}"
+msgstr "{0, plural, one {# նշում է կիրառվել հրապարակմանդ նկատմամբ} other {# նշում է կիրառվել հրապարակմանդ նկատմամբ}}"
+
+msgid "{0, plural, one {# label applied} other {# labels applied}}"
+msgstr "{0, plural, one {# նշում է կիրառվել} other {# նշում է կիրառվել}}"
+
+msgid "{0, plural, one {# like} other {# likes}}"
+msgstr "{0, plural, one {# հավանում} other {# հավանում}}"
+
+msgid "{0, plural, one {# member} other {# members}}"
+msgstr "{0, plural, one {# անդամ} other {# անդամ}}"
+
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {# րոպե} other {# րոպե}}"
+
+msgid "{0, plural, one {# month} other {# months}}"
+msgstr "{0, plural, one {# ամիս} other {# ամիս}}"
+
+msgid "{0, plural, one {# more article on this} other {# more articles on this}}"
+msgstr "{0, plural, one {# այլ հոդված այս թեմայով} other {# այլ հոդված այս թեմայով}}"
+
+msgid "{0, plural, one {# outlet} other {# outlets}}"
+msgstr "{0, plural, one {# լրատվամիջոց} other {# լրատվամիջոց}}"
+
+msgid "{0, plural, one {# post} other {# posts}}"
+msgstr "{0, plural, one {# հրապարակում} other {# հրապարակում}}"
+
+msgid "{0, plural, one {# quote} other {# quotes}}"
+msgstr "{0, plural, one {# մեջբերում} other {# մեջբերում}}"
+
+msgid "{0, plural, one {# repost} other {# reposts}}"
+msgstr "{0, plural, one {# վերահրապարակում} other {# վերահրապարակում}}"
+
+msgid "{0, plural, one {# second} other {# seconds}}"
+msgstr "{0, plural, one {# վայրկյան} other {# վայրկյան}}"
+
+msgid "{0, plural, one {# story across outlets} other {# stories across outlets}}"
+msgstr "{0, plural, one {# նյութ տարբեր լրատվամիջոցներում} other {# նյութ տարբեր լրատվամիջոցներում}}"
+
+msgid "{0, plural, one {# unread item} other {# unread items}}"
+msgstr "{0, plural, one {# չկարդացված տարր} other {# չկարդացված տարր}}"
+
+msgid "{0, plural, one {follower} other {followers}}"
+msgstr "{0, plural, one {հետևորդ} other {հետևորդ}}"
+
+msgid "{0, plural, one {following} other {following}}"
+msgstr "{0, plural, one {հետևած հաշիվ} other {հետևած հաշիվ}}"
+
+msgid "{0, plural, one {post} other {posts}}"
+msgstr "{0, plural, one {հրապարակում} other {հրապարակում}}"
+
+msgid "{accountCount, plural, one {# account} other {# accounts}}"
+msgstr "{accountCount, plural, one {# հաշիվ} other {# հաշիվ}}"
+
+msgid "{badge, plural, one {# update} other {# updates}}"
+msgstr "{badge, plural, one {# թարմացում} other {# թարմացում}}"
+
+msgid "{count, plural, one {# account} other {# accounts}}"
+msgstr "{count, plural, one {# հաշիվ} other {# հաշիվ}}"
+
+msgid "{count, plural, one {# chat update} other {# chat updates}}"
+msgstr "{count, plural, one {# զրույցի թարմացում} other {# զրույցի թարմացում}}"
+
+msgid "{count, plural, one {# comment on the whole video} other {# comments on the whole video}}"
+msgstr "{count, plural, one {# մեկնաբանություն ամբողջ տեսանյութի վերաբերյալ} other {# մեկնաբանություն ամբողջ տեսանյութի վերաբերյալ}}"
+
+msgid "{count, plural, one {# comment} other {# comments}}"
+msgstr "{count, plural, one {# մեկնաբանություն} other {# մեկնաբանություն}}"
+
+msgid "{count, plural, one {# story} other {# stories}}"
+msgstr "{count, plural, one {# նյութ} other {# նյութ}}"
+
+msgid "{count, plural, one {# unread item} other {# unread items}}"
+msgstr "{count, plural, one {# չկարդացված տարր} other {# չկարդացված տարր}}"
+
+msgid "{count, plural, one {# view} other {# views}}"
+msgstr "{count, plural, one {# դիտում} other {# դիտում}}"
+
+msgid "{estimatedTimeHrs, plural, one {hour} other {hours}}"
+msgstr "{estimatedTimeHrs, plural, one {ժամ} other {ժամ}}"
+
+msgid "{estimatedTimeMins, plural, one {minute} other {minutes}}"
+msgstr "{estimatedTimeMins, plural, one {րոպե} other {րոպե}}"
+
+msgid "{feedCount, plural, one {# feed} other {# feeds}}"
+msgstr "{feedCount, plural, one {# լրահոս} other {# լրահոս}}"
+
+msgid "{foldedComments, plural, one {# earlier comment} other {# earlier comments}}"
+msgstr "{foldedComments, plural, one {# նախորդ մեկնաբանություն} other {# նախորդ մեկնաբանություն}}"
+
+msgid "{foldedMoments, plural, one {# earlier moment} other {# earlier moments}}"
+msgstr "{foldedMoments, plural, one {# նախորդ պահ} other {# նախորդ պահ}}"
+
+msgid "{goingCount, plural, one {# going} other {# going}}"
+msgstr "{goingCount, plural, one {# մասնակից} other {# մասնակից}}"
+
+msgid "{hours, plural, one {# hour} other {# hours}}"
+msgstr "{hours, plural, one {# ժամ} other {# ժամ}}"
+
+msgid "{likeCount, plural, one {# like} other {# likes}}"
+msgstr "{likeCount, plural, one {# հավանում} other {# հավանում}}"
+
+msgid "{likes, plural, one {# like} other {# likes}}"
+msgstr "{likes, plural, one {# հավանում} other {# հավանում}}"
+
+msgid "{lineCount, plural, one {# line} other {# lines}}"
+msgstr "{lineCount, plural, one {# տող} other {# տող}}"
+
+msgid "{linked, plural, one {# comment along the video} other {# comments along the video}}"
+msgstr "{linked, plural, one {# մեկնաբանություն տեսանյութի ընթացքում} other {# մեկնաբանություն տեսանյութի ընթացքում}}"
+
+msgid "{minutes, plural, one {# minute} other {# minutes}}"
+msgstr "{minutes, plural, one {# րոպե} other {# րոպե}}"
+
+msgid "{more, plural, one {# more reply} other {# more replies}}"
+msgstr "{more, plural, one {# լրացուցիչ պատասխան} other {# լրացուցիչ պատասխան}}"
+
+msgid "{name} liked {count} of your {count, plural, one {post} other {posts}}"
+msgstr "{name}-ը հավանել է քո {count} {count, plural, one {հրապարակումը} other {հրապարակումը}}"
+
+msgid "{name} liked {count} of your {count, plural, one {repost} other {reposts}}"
+msgstr "{name}-ը հավանել է քո {count} {count, plural, one {վերահրապարակումը} other {վերահրապարակումը}}"
+
+msgid "{name} reposted {count} of your {count, plural, one {post} other {posts}}"
+msgstr "{name}-ը վերահրապարակել է քո {count} {count, plural, one {հրապարակումը} other {հրապարակումը}}"
+
+msgid "{name} reposted {count} of your {count, plural, one {repost} other {reposts}}"
+msgstr "{name}-ը վերահրապարակել է քո {count} {count, plural, one {վերահրապարակումը} other {վերահրապարակումը}}"
+
+msgid "{notificationCount, plural, one {# unread item} other {# unread items}}"
+msgstr "{notificationCount, plural, one {# չկարդացված տարր} other {# չկարդացված տարր}}"
+
+msgid "{numMatches, plural, one {# contact found} other {# contacts found}}"
+msgstr "{numMatches, plural, one {# կոնտակտ է գտնվել} other {# կոնտակտ է գտնվել}}"
+
+msgid "{photoCount, plural, one {# photo} other {# photos}}"
+msgstr "{photoCount, plural, one {# լուսանկար} other {# լուսանկար}}"
+
+msgid "{stories, plural, one {# current story} other {# current stories}}"
+msgstr "{stories, plural, one {# ընթացիկ նյութ} other {# ընթացիկ նյութ}}"
+
+msgid "{total, plural, one {# comment} other {# comments}}"
+msgstr "{total, plural, one {# մեկնաբանություն} other {# մեկնաբանություն}}"
+
+msgid "{total, plural, one {# photo} other {# photos}}"
+msgstr "{total, plural, one {# լուսանկար} other {# լուսանկար}}"
+
+msgid "{total, plural, one {# reply} other {# replies}}"
+msgstr "{total, plural, one {# պատասխան} other {# պատասխան}}"
+
+msgid "{unanswered, plural, one {# comment without your reply} other {# comments without your reply}}"
+msgstr "{unanswered, plural, one {# անպատասխան մեկնաբանություն} other {# անպատասխան մեկնաբանություն}}"
+
+msgid "{unreadCount, plural, one {# unread update} other {# unread updates}}"
+msgstr "{unreadCount, plural, one {# չկարդացված թարմացում} other {# չկարդացված թարմացում}}"
+
+msgid "{value, plural, one {# spot} other {# spots}}"
+msgstr "{value, plural, one {# տեղ} other {# տեղ}}"
+
+msgid "<0/> liked {count} of your {count, plural, one {post} other {posts}}"
+msgstr "<0/> օգտատերը հավանել է քո {count} {count, plural, one {հրապարակումը} other {հրապարակումը}}"
+
+msgid "<0/> liked {count} of your {count, plural, one {repost} other {reposts}}"
+msgstr "<0/> օգտատերը հավանել է քո {count} {count, plural, one {վերահրապարակումը} other {վերահրապարակումը}}"
+
+msgid "<0/> reposted {count} of your {count, plural, one {post} other {posts}}"
+msgstr "<0/> օգտատերը վերահրապարակել է քո {count} {count, plural, one {հրապարակումը} other {հրապարակումը}}"
+
+msgid "<0/> reposted {count} of your {count, plural, one {repost} other {reposts}}"
+msgstr "<0/> օգտատերը վերահրապարակել է քո {count} {count, plural, one {վերահրապարակումը} other {վերահրապարակումը}}"
+
+msgid "<0>{0}</0> {1, plural, one {follower} other {followers}}"
+msgstr "<0>{0}</0> {1, plural, one {հետևորդ} other {հետևորդ}}"
+
+msgid "<0>{0}</0> {1, plural, one {following} other {following}}"
+msgstr "<0>{0}</0> {1, plural, one {հետևած հաշիվ} other {հետևած հաշիվ}}"
+
+msgid "<0>{0}</0> {1, plural, one {quote} other {quotes}}"
+msgstr "<0>{0}</0> {1, plural, one {մեջբերում} other {մեջբերում}}"
+
+msgid "<0>{0}</0> {1, plural, one {repost} other {reposts}}"
+msgstr "<0>{0}</0> {1, plural, one {վերահրապարակում} other {վերահրապարակում}}"
+
+msgid "<0>{0}</0> {1, plural, one {save} other {saves}}"
+msgstr "<0>{0}</0> {1, plural, one {պահպանում} other {պահպանում}}"
+
+msgid "<0>{0}</0> {count, plural, one {view} other {views}}"
+msgstr "<0>{0}</0> {count, plural, one {դիտում} other {դիտում}}"
+
+msgid "<0>{0}</0> {likeCount, plural, one {like} other {likes}}"
+msgstr "<0>{0}</0> {likeCount, plural, one {հավանում} other {հավանում}}"
+
+msgid "A label was added to your account"
+msgstr "Հաշվիդ նշում է ավելացվել"
+
+msgid "A label was added to your content"
+msgstr "Բովանդակությանդ նշում է ավելացվել"
+
+msgid "A label was added to your post"
+msgstr "Հրապարակմանդ նշում է ավելացվել"
+
+msgid "A label was removed from your account"
+msgstr "Հաշվիդ նշումը հեռացվել է"
+
+msgid "A label was removed from your content"
+msgstr "Բովանդակությանդ նշումը հեռացվել է"
+
+msgid "A label was removed from your post"
+msgstr "Հրապարակմանդ նշումը հեռացվել է"
+
+msgid "A new code has been sent"
+msgstr "Նոր կոդ է ուղարկվել"
+
+msgid "A new form of verification"
+msgstr "Հաստատման նոր եղանակ"
+
+msgid "Accessibility Settings"
+msgstr "Մատչելիության կարգավորումներ"
+
+msgid "Account has been suspended"
+msgstr "Հաշիվը կասեցված է"
+
+msgid "Account is deactivated"
+msgstr "Հաշիվն ապաակտիվացված է"
+
+msgid "Activity"
+msgstr "Ակտիվություն"
+
+msgid "Add a banner to the profile to use it as the cover."
+msgstr "Անձնական էջին ավելացրու շապիկի պատկեր։"
+
+msgid "Add a comment…"
+msgstr "Ավելացնել մեկնաբանություն…"
+
+msgid "Add a feed"
+msgstr "Ավելացնել լրահոս"
+
+msgid "Add a link"
+msgstr "Ավելացնել հղում"
+
+msgid "Add a post"
+msgstr "Ավելացնել հրապարակում"
+
+msgid "Add a section here"
+msgstr "Այստեղ ավելացնել բաժին"
+
+msgid "Add a starter pack"
+msgstr "Ավելացնել մեկնարկային հավաքածու"
+
+msgid "Add account"
+msgstr "Ավելացնել հաշիվ"
+
+msgid "Add an interest"
+msgstr "Ավելացնել հետաքրքրություն"
+
+msgid "Add as first feed"
+msgstr "Ավելացնել որպես առաջին լրահոս"
+
+msgid "Add card"
+msgstr "Ավելացնել քարտ"
+
+msgid "Add emoji reaction"
+msgstr "Ավելացնել էմոջի արձագանք"
+
+msgid "Add group chat members"
+msgstr "Ավելացնել խմբային զրույցի անդամներ"
+
+msgid "Add link"
+msgstr "Ավելացնել հղում"
+
+msgid "Add people to list"
+msgstr "Մարդկանց ավելացնել ցանկին"
+
+msgid "Add people with a link"
+msgstr "Մարդկանց ավելացնել հղումով"
+
+msgid "Add Reaction"
+msgstr "Ավելացնել արձագանք"
+
+msgid "Add section"
+msgstr "Ավելացնել բաժին"
+
+msgid "Add some feeds to your Starter Pack!"
+msgstr "Մեկնարկային հավաքածուիդ ավելացրու լրահոսեր։"
+
+msgid "Add the default feed of only people you follow"
+msgstr "Ավելացնել լռելյայն լրահոսը՝ միայն քո հետևած մարդկանց հրապարակումներով"
+
+msgid "Add to front page"
+msgstr "Ավելացնել գլխավոր էջին"
+
+msgid "Add user to list"
+msgstr "Օգտատիրոջն ավելացնել ցանկին"
+
+msgid "Added to list"
+msgstr "Ավելացվել է ցանկին"
+
+msgid "Added to Starter Pack"
+msgstr "Ավելացվել է մեկնարկային հավաքածուին"
+
+msgid "Adding members to list..."
+msgstr "Անդամներն ավելացվում են ցանկին..."
+
+msgid "Additional details (limit 1000 characters)"
+msgstr "Լրացուցիչ մանրամասներ (առավելագույնը 1000 նիշ)"
+
+msgid "Adjust topics"
+msgstr "Կարգավորել թեմաները"
+
+msgid "Adjust your interests"
+msgstr "Կարգավորել հետաքրքրություններդ"
+
+msgid "Age Assurance"
+msgstr "Տարիքի հաստատում"
+
+msgid "Age assurance inquiry failed to send, please try again."
+msgstr "Չհաջողվեց ուղարկել տարիքի հաստատման հարցումը։ Կրկին փորձիր։"
+
+msgctxt "toast"
+msgid "Age assurance inquiry was submitted"
+msgstr "Տարիքի հաստատման հարցումն ուղարկվել է"
+
+msgid "Age assurance only takes a few minutes"
+msgstr "Տարիքի հաստատումը տևում է ընդամենը մի քանի րոպե"
+
+msgid "Agree to publish your selections as a public record"
+msgstr "Համաձայնել հրապարակել ընտրություններդ որպես հանրային գրառում"
+
+msgid "All accounts have been followed!"
+msgstr "Դու արդեն հետևում ես բոլոր հաշիվներին։"
+
+msgid "All friends followed!"
+msgstr "Դու արդեն հետևում ես բոլոր ընկերներին։"
+
+msgid "All languages"
+msgstr "Բոլոր լեզուները"
+
+msgid "All moments"
+msgstr "Բոլոր պահերը"
+
+msgid "All outlets"
+msgstr "Բոլոր լրատվամիջոցները"
+
+msgid "All the feeds you've saved, right in one place."
+msgstr "Քո բոլոր պահպանված լրահոսերը՝ մեկ տեղում։"
+
+msgid "All topics"
+msgstr "Բոլոր թեմաները"
+
+msgid "Allow anyone to reply"
+msgstr "Թույլատրել բոլորին պատասխանել"
+
+msgid "Allow location access"
+msgstr "Թույլատրել հասանելիությունը գտնվելու վայրին"
+
+msgid "Allow people you follow to reply"
+msgstr "Թույլատրել քո հետևած մարդկանց պատասխանել"
+
+msgid "Allow people you mention to reply"
+msgstr "Թույլատրել քո հիշատակած մարդկանց պատասխանել"
+
+msgid "Allow quote posts"
+msgstr "Թույլատրել մեջբերմամբ հրապարակումները"
+
+msgid "Allow your followers to reply"
+msgstr "Թույլատրել հետևորդներիդ պատասխանել"
+
+msgid "Alt Text"
+msgstr "Այլընտրանքային տեքստ"
+
+msgid "An error has occurred"
+msgstr "Սխալ է տեղի ունեցել"
+
+msgid "An error occurred while fetching the feed."
+msgstr "Լրահոսը բեռնելիս սխալ է տեղի ունեցել։"
+
+msgid "An error occurred while loading your lists :/"
+msgstr "Ցանկերդ բեռնելիս սխալ է տեղի ունեցել։ :/"
+
+msgid "An error occurred while saving the image!"
+msgstr "Պատկերը պահպանելիս սխալ է տեղի ունեցել։"
+
+msgid "An error occurred while saving the QR code!"
+msgstr "QR կոդը պահպանելիս սխալ է տեղի ունեցել։"
+
+msgid "An error occurred while trying to follow all"
+msgstr "Բոլորին հետևելու փորձի ժամանակ սխալ է տեղի ունեցել"
+
+msgid "An issue occurred starting the chat, please try again."
+msgstr "Զրույցը սկսելիս խնդիր է առաջացել։ Կրկին փորձիր։"
+
+msgid "and"
+msgstr "և"
+
+msgid "Animal"
+msgstr "Կենդանի"
+
+msgid "Animals"
+msgstr "Կենդանիներ"
+
+msgid "Announcement"
+msgstr "Հայտարարություն"
+
+msgid "Answer"
+msgstr "Պատասխան"
+
+msgid "Anyone"
+msgstr "Ցանկացած անձ"
+
+msgid "Anyone can join"
+msgstr "Բոլորը կարող են միանալ"
+
+msgid "Anyone can reply"
+msgstr "Բոլորը կարող են պատասխանել"
+
+msgid "Appeal livestream suspension"
+msgstr "Բողոքարկել ուղիղ եթերի կասեցումը"
+
+msgid "Appeal suspension"
+msgstr "Բողոքարկել կասեցումը"
+
+msgid "Appeal Suspension"
+msgstr "Բողոքարկել կասեցումը"
+
+msgid "Apply"
+msgstr "Կիրառել"
+
+msgid "Apply default recommended feeds"
+msgstr "Ավելացնել լռելյայն առաջարկվող լրահոսերը"
+
+msgid "Apps"
+msgstr "Հավելվածներ"
+
+msgid "Are you sure you want to delete this Starter Pack?"
+msgstr "Վստա՞հ ես, որ ցանկանում ես ջնջել այս մեկնարկային հավաքածուն։"
+
+msgid "Are you sure you want to leave this conversation?"
+msgstr "Վստա՞հ ես, որ ցանկանում ես լքել այս զրույցը։"
+
+msgid "Art"
+msgstr "Արվեստ"
+
+msgid "Article"
+msgstr "Հոդված"
+
+msgid "Article options"
+msgstr "Հոդվածի ընտրանքներ"
+
+msgid "Audio"
+msgstr "Ձայն"
+
+msgid "Automated account"
+msgstr "Ավտոմատացված հաշիվ"
+
+msgid "Back to editing"
+msgstr "Վերադառնալ խմբագրմանը"
+
+msgid "Back to the previous step"
+msgstr "Վերադառնալ նախորդ քայլին"
+
+msgid "Before creating a list, you must first verify your email."
+msgstr "Ցանկ ստեղծելուց առաջ պետք է հաստատես էլ․ փոստիդ հասցեն։"
+
+msgid "Begin"
+msgstr "Սկսել"
+
+msgid "Begin age assurance process"
+msgstr "Սկսել տարիքի հաստատումը"
+
+msgid "Beta Feature"
+msgstr "Փորձնական գործառույթ"
+
+msgid "Black"
+msgstr "Սև"
+
+msgid "Block and delete"
+msgstr "Արգելափակել և ջնջել"
+
+msgctxt "button"
+msgid "Block and leave"
+msgstr "Արգելափակել և լքել"
+
+msgid "Block user"
+msgstr "Արգելափակել օգտատիրոջը"
+
+msgctxt "button"
+msgid "Block user"
+msgstr "Արգելափակել օգտատիրոջը"
+
+msgid "Block user and/or delete this conversation"
+msgstr "Արգելափակել օգտատիրոջը և/կամ ջնջել այս զրույցը"
+
+msgid "Block user and/or leave this conversation"
+msgstr "Արգելափակել օգտատիրոջը և/կամ լքել այս զրույցը"
+
+msgid "Blogging"
+msgstr "Բլոգավարություն"
+
+msgid "Blur images"
+msgstr "Լղոզել պատկերները"
+
+msgid "Blur images and filter from feeds"
+msgstr "Լղոզել պատկերները և զտել լրահոսերից"
+
+msgid "Books"
+msgstr "Գրքեր"
+
+msgid "Brown"
+msgstr "Շագանակագույն"
+
+msgid "Brush"
+msgstr "Վրձին"
+
+msgid "Brush size"
+msgstr "Վրձնի չափ"
+
+msgid "Business"
+msgstr "Բիզնես"
+
+msgid "Button to go back to the home timeline"
+msgstr "Գլխավոր լրահոս վերադառնալու կոճակ"
+
+msgid "Cake day! Account creation anniversary."
+msgstr "Հաշվի ստեղծման տարեդարձ։"
+
+msgid "Camera access needed"
+msgstr "Անհրաժեշտ է տեսախցիկի հասանելիություն"
+
+msgid "Cancel editing"
+msgstr "Չեղարկել խմբագրումը"
+
+msgid "Cancel reactivation and sign out"
+msgstr "Չեղարկել վերաակտիվացումը և դուրս գալ"
+
+msgid "Cancelled"
+msgstr "Չեղարկված է"
+
+msgid "Card title"
+msgstr "Քարտի վերնագիր"
+
+msgid "Carousel"
+msgstr "Քարուսել"
+
+msgid "Cat"
+msgstr "Կատու"
+
+msgid "Change app language"
+msgstr "Փոխել հավելվածի լեզուն"
+
+msgid "Change languages"
+msgstr "Փոխել լեզուները"
+
+msgid "Change your content languages"
+msgstr "Փոխել բովանդակության լեզուները"
+
+msgid "Changes hosting provider"
+msgstr "Փոխում է հոսթինգի մատակարարին"
+
+msgid "Changes saved"
+msgstr "Փոփոխությունները պահպանվել են"
+
+msgid "Channel"
+msgstr "Ալիք"
+
+msgid "Chat ended"
+msgstr "Զրույցն ավարտվել է"
+
+msgid "Chat locked"
+msgstr "Զրույցը կողպված է"
+
+msgid "Chat messages - silent"
+msgstr "Զրույցի հաղորդագրություններ՝ առանց ձայնի"
+
+msgid "Chat messages - sound"
+msgstr "Զրույցի հաղորդագրություններ՝ ձայնով"
+
+msgctxt "toast"
+msgid "Chat muted"
+msgstr "Զրույցը լռեցված է"
+
+msgid "Chat request inbox"
+msgstr "Զրույցի հարցումներ"
+
+msgid "Chat title changed"
+msgstr "Զրույցի վերնագիրը փոխվել է"
+
+msgid "Chat unlocked"
+msgstr "Զրույցն ապակողպված է"
+
+msgctxt "toast"
+msgid "Chat unmuted"
+msgstr "Զրույցի լռեցումը չեղարկված է"
+
+msgid "Check for updates"
+msgstr "Ստուգել թարմացումները"
+
+msgid "Check your verification status"
+msgstr "Ստուգել հաստատման կարգավիճակդ"
+
+msgid "Choose a location"
+msgstr "Ընտրել գտնվելու վայրը"
+
+msgid "Choose an interest"
+msgstr "Ընտրել հետաքրքրություն"
+
+msgid "Choose another feed"
+msgstr "Ընտրել այլ լրահոս"
+
+msgid "Choose another starter pack"
+msgstr "Ընտրել այլ մեկնարկային հավաքածու"
+
+msgid "Choose Feeds"
+msgstr "Ընտրել լրահոսեր"
+
+msgid "Choose for me"
+msgstr "Ընտրել իմ փոխարեն"
+
+msgid "Choose languages"
+msgstr "Ընտրել լեզուները"
+
+msgid "Choose People"
+msgstr "Ընտրել մարդկանց"
+
+msgid "Choose who to invite"
+msgstr "Ընտրել՝ ում հրավիրել"
+
+msgid "Choose your interests"
+msgstr "Ընտրիր հետաքրքրություններդ"
+
+msgid "Choose your news interests"
+msgstr "Ընտրիր քեզ հետաքրքրող նորությունների թեմաները"
+
+msgid "Classic"
+msgstr "Դասական"
+
+msgid "Clear drawing"
+msgstr "Մաքրել նկարը"
+
+msgid "Clear GIF search"
+msgstr "Մաքրել GIF որոնումը"
+
+msgid "Clear post selection"
+msgstr "Չեղարկել հրապարակումների ընտրությունը"
+
+msgid "Clear search query"
+msgstr "Մաքրել որոնման հարցումը"
+
+msgid "click here"
+msgstr "սեղմիր այստեղ"
+
+msgid "Click here to delete your account"
+msgstr "Սեղմիր այստեղ՝ հաշիվդ ջնջելու համար"
+
+msgid "Click here to log out"
+msgstr "Սեղմիր այստեղ՝ դուրս գալու համար"
+
+msgid "Click to retry failed message"
+msgstr "Սեղմիր՝ չուղարկված հաղորդագրությունը կրկին ուղարկելու համար"
+
+msgid "Climate"
+msgstr "Կլիմա"
+
+msgid "Close active dialog"
+msgstr "Փակել ակտիվ պատուհանը"
+
+msgid "Close image viewer"
+msgstr "Փակել պատկերի դիտիչը"
+
+msgid "Close scanner"
+msgstr "Փակել սկաները"
+
+msgid "Close this dialog"
+msgstr "Փակել այս պատուհանը"
+
+msgid "Close this moment"
+msgstr "Փակել այս պահը"
+
+msgid "Close tool options"
+msgstr "Փակել գործիքի ընտրանքները"
+
+msgid "Color theme"
+msgstr "Գունային թեմա"
+
+msgid "Comedy"
+msgstr "Կատակերգություն"
+
+msgid "Comics"
+msgstr "Կոմիքսներ"
+
+msgid "Community Guidelines"
+msgstr "Համայնքի կանոններ"
+
+msgid "Compose a new post"
+msgstr "Ստեղծել նոր հրապարակում"
+
+msgid "Confirm that you are 18 or older"
+msgstr "Հաստատիր, որ 18 կամ ավելի տարեկան ես"
+
+msgid "Confirm your age"
+msgstr "Հաստատիր տարիքդ"
+
+msgid "Connection issue"
+msgstr "Կապի խնդիր"
+
+msgid "Contact our moderation team"
+msgstr "Կապ հաստատել բովանդակության վերահսկման թիմի հետ"
+
+msgid "Contact our support team"
+msgstr "Կապ հաստատել աջակցության թիմի հետ"
+
+msgid "Contact us"
+msgstr "Կապ հաստատել մեզ հետ"
+
+msgid "Content and Media"
+msgstr "Բովանդակություն և մեդիա"
+
+msgid "Content Blocked"
+msgstr "Բովանդակությունն արգելափակված է"
+
+msgid "Content service isn’t responding"
+msgstr "Բովանդակության ծառայությունը չի արձագանքում"
+
+msgid "Continue to group name"
+msgstr "Անցնել խմբի անվան ընտրությանը"
+
+msgctxt "toast"
+msgid "Conversation left"
+msgstr "Լքել ես զրույցը"
+
+msgid "Copy code"
+msgstr "Պատճենել կոդը"
+
+msgid "Copy invite link"
+msgstr "Պատճենել հրավերի հղումը"
+
+msgid "Copy link to Starter Pack"
+msgstr "Պատճենել մեկնարկային հավաքածուի հղումը"
+
+msgid "Copy message text"
+msgstr "Պատճենել հաղորդագրության տեքստը"
+
+msgid "Copy QR code"
+msgstr "Պատճենել QR կոդը"
+
+msgid "Copyright Policy"
+msgstr "Հեղինակային իրավունքի քաղաքականություն"
+
+msgid "Could not add the feed. Please try again."
+msgstr "Չհաջողվեց ավելացնել լրահոսը։ Կրկին փորձիր։"
+
+msgid "Could not capture QR code"
+msgstr "Չհաջողվեց ստանալ QR կոդը"
+
+msgid "Could not copy – please try again"
+msgstr "Չհաջողվեց պատճենել։ Կրկին փորձիր։"
+
+msgid "Could not download – please try again"
+msgstr "Չհաջողվեց ներբեռնել։ Կրկին փորձիր։"
+
+msgid "Could not leave chat"
+msgstr "Չհաջողվեց լքել զրույցը"
+
+msgid "Could not leave chat."
+msgstr "Չհաջողվեց լքել զրույցը։"
+
+msgid "Could not load activity. Please try again."
+msgstr "Չհաջողվեց բեռնել ակտիվությունը։ Կրկին փորձիր։"
+
+msgid "Could not load profile"
+msgstr "Չհաջողվեց բեռնել անձնական էջը"
+
+msgid "Could not load recommendations. Please try again."
+msgstr "Չհաջողվեց բեռնել առաջարկները։ Կրկին փորձիր։"
+
+msgid "Could not mute chat"
+msgstr "Չհաջողվեց լռեցնել զրույցը"
+
+msgid "Could not remove member."
+msgstr "Չհաջողվեց հեռացնել անդամին։"
+
+msgid "Could not share – please try again"
+msgstr "Չհաջողվեց կիսվել։ Կրկին փորձիր։"
+
+msgid "Could not update notification settings"
+msgstr "Չհաջողվեց թարմացնել ծանուցումների կարգավորումները"
+
+msgid "Couldn't check your status. Please try again."
+msgstr "Չհաջողվեց ստուգել կարգավիճակդ։ Կրկին փորձիր։"
+
+msgid "Couldn’t follow this starter pack. Try again."
+msgstr "Չհաջողվեց հետևել այս մեկնարկային հավաքածուին։ Կրկին փորձիր։"
+
+msgid "Couldn’t load feeds. Try again."
+msgstr "Չհաջողվեց բեռնել լրահոսերը։ Կրկին փորձիր։"
+
+msgid "Couldn’t load GIFs"
+msgstr "Չհաջողվեց բեռնել GIF-երը"
+
+msgid "Couldn’t load items. Try again."
+msgstr "Չհաջողվեց բեռնել տարրերը։ Կրկին փորձիր։"
+
+msgid "Couldn’t load more posts. Try again"
+msgstr "Չհաջողվեց բեռնել այլ հրապարակումներ։ Կրկին փորձիր։"
+
+msgid "Couldn’t load stories."
+msgstr "Չհաջողվեց բեռնել նյութերը։"
+
+msgid "Couldn’t load the news. Try again later."
+msgstr "Չհաջողվեց բեռնել նորությունները։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "Couldn’t load these feeds."
+msgstr "Չհաջողվեց բեռնել այս լրահոսերը։"
+
+msgid "Couldn’t save your links. Please try again."
+msgstr "Չհաջողվեց պահպանել հղումներդ։ Կրկին փորձիր։"
+
+msgid "Countries"
+msgstr "Երկրներ"
+
+msgid "Country code"
+msgstr "Երկրի կոդ"
+
+msgid "Create"
+msgstr "Ստեղծել"
+
+msgid "Create a list"
+msgstr "Ստեղծել ցանկ"
+
+msgid "Create a list from this Starter Pack"
+msgstr "Այս մեկնարկային հավաքածուից ստեղծել ցանկ"
+
+msgid "Create a QR code for a Starter Pack"
+msgstr "Ստեղծել մեկնարկային հավաքածուի QR կոդ"
+
+msgid "Create a Starter Pack"
+msgstr "Ստեղծել մեկնարկային հավաքածու"
+
+msgid "Create a Starter Pack for me"
+msgstr "Ինձ համար ստեղծել մեկնարկային հավաքածու"
+
+msgid "Create an account without using this Starter Pack"
+msgstr "Ստեղծել հաշիվ՝ առանց այս մեկնարկային հավաքածուն օգտագործելու"
+
+msgid "Create another"
+msgstr "Ստեղծել ևս մեկը"
+
+msgid "Create group chat"
+msgstr "Ստեղծել խմբային զրույց"
+
+msgid "Create list"
+msgstr "Ստեղծել ցանկ"
+
+msgid "Create list from members"
+msgstr "Անդամներից ստեղծել ցանկ"
+
+msgid "Create list from Starter Pack"
+msgstr "Մեկնարկային հավաքածուից ստեղծել ցանկ"
+
+msgid "Create moderation list"
+msgstr "Ստեղծել բովանդակության վերահսկման ցանկ"
+
+msgid "Create post"
+msgstr "Ստեղծել հրապարակում"
+
+msgid "Create Starter Pack"
+msgstr "Ստեղծել մեկնարկային հավաքածու"
+
+msgid "Create user list"
+msgstr "Ստեղծել օգտատերերի ցանկ"
+
+msgid "Creator has been blocked"
+msgstr "Հեղինակն արգելափակված է"
+
+msgid "Culture"
+msgstr "Մշակույթ"
+
+msgid "Custom CDN URL"
+msgstr "Անհատական CDN հասցե"
+
+msgid "Custom colors"
+msgstr "Անհատական գույներ"
+
+msgid "Custom content service"
+msgstr "Անհատական բովանդակության ծառայություն"
+
+msgid "Custom image CDN"
+msgstr "Պատկերների անհատական CDN"
+
+msgid "Custom service URL"
+msgstr "Ծառայության անհատական հասցե"
+
+msgid "Customization options"
+msgstr "Անհատականացման ընտրանքներ"
+
+msgid "Customize news feed"
+msgstr "Անհատականացնել նորությունների լրահոսը"
+
+msgid "Day"
+msgstr "Օր"
+
+msgid "Delete for me"
+msgstr "Ջնջել ինձ համար"
+
+msgid "Delete message"
+msgstr "Ջնջել հաղորդագրությունը"
+
+msgid "Delete message for me"
+msgstr "Ջնջել հաղորդագրությունն ինձ համար"
+
+msgid "Delete Starter Pack"
+msgstr "Ջնջել մեկնարկային հավաքածուն"
+
+msgid "Delete Starter Pack?"
+msgstr "Ջնջե՞լ մեկնարկային հավաքածուն։"
+
+msgid "Delete this interest"
+msgstr "Ջնջել այս հետաքրքրությունը"
+
+msgid "Description (1000 characters max)"
+msgstr "Նկարագրություն (առավելագույնը 1000 նիշ)"
+
+msgid "Description (optional)"
+msgstr "Նկարագրություն (ըստ ցանկության)"
+
+msgid "Developing"
+msgstr "Զարգացման փուլում"
+
+msgid "Device failed to translate :("
+msgstr "Սարքը չկարողացավ թարգմանել։ :("
+
+msgid "Dialog: adjust who can interact with this post"
+msgstr "Այս հրապարակման փոխգործակցության կարգավորման պատուհան"
+
+msgid "Disable quote posts of this post"
+msgstr "Անջատել այս հրապարակման մեջբերումները"
+
+msgid "Disable replies entirely"
+msgstr "Ամբողջությամբ անջատել պատասխանները"
+
+msgid "Discard changes"
+msgstr "Չեղարկել փոփոխությունները"
+
+msgid "Dismiss"
+msgstr "Փակել"
+
+msgid "Dismiss banner"
+msgstr "Փակել վահանակը"
+
+msgid "Dismiss getting started guide"
+msgstr "Փակել մեկնարկային ուղեցույցը"
+
+msgid "Dismiss info banner"
+msgstr "Փակել տեղեկատվական վահանակը"
+
+msgid "Dismiss live event banner"
+msgstr "Փակել ուղիղ միջոցառման վահանակը"
+
+msgid "Dismiss this section"
+msgstr "Թաքցնել այս բաժինը"
+
+msgid "Dog"
+msgstr "Շուն"
+
+msgid "Don’t see a code? <0>Click here to resend.</0>"
+msgstr "Կոդը չե՞ս ստացել։ <0>Սեղմիր կրկին ուղարկելու համար։</0>"
+
+msgid "Don't show again"
+msgstr "Այլևս չցուցադրել"
+
+msgid "Double tap or long press the message to add a reaction"
+msgstr "Կրկնակի սեղմիր կամ երկար պահիր հաղորդագրությունը՝ արձագանք ավելացնելու համար"
+
+msgid "Double tap to close the dialog"
+msgstr "Կրկնակի սեղմիր պատուհանը փակելու համար"
+
+msgid "Double tap to like"
+msgstr "Կրկնակի սեղմիր հավանելու համար"
+
+msgid "Download"
+msgstr "Ներբեռնել"
+
+msgid "Download image"
+msgstr "Ներբեռնել պատկերը"
+
+msgid "Download invite QR code"
+msgstr "Ներբեռնել հրավերի QR կոդը"
+
+msgid "Drawing color"
+msgstr "Նկարչության գույն"
+
+msgid "Drop here"
+msgstr "Տեղափոխել այստեղ"
+
+msgid "Edit avatar"
+msgstr "Խմբագրել անձնական նկարը"
+
+msgid "Edit featured feeds"
+msgstr "Խմբագրել ընտրված լրահոսերը"
+
+msgid "Edit Feeds"
+msgstr "Խմբագրել լրահոսերը"
+
+msgid "Edit front page"
+msgstr "Խմբագրել գլխավոր էջը"
+
+msgid "Edit interest"
+msgstr "Խմբագրել հետաքրքրությունը"
+
+msgid "Edit link"
+msgstr "Խմբագրել հղումը"
+
+msgid "Edit moderation list"
+msgstr "Խմբագրել բովանդակության վերահսկման ցանկը"
+
+msgid "Edit My Feeds"
+msgstr "Խմբագրել իմ լրահոսերը"
+
+msgid "Edit People"
+msgstr "Խմբագրել մարդկանց ցանկը"
+
+msgid "Edit post interaction settings"
+msgstr "Խմբագրել հրապարակման փոխգործակցության կարգավորումները"
+
+msgid "Edit section"
+msgstr "Խմբագրել բաժինը"
+
+msgid "Edit Starter Pack"
+msgstr "Խմբագրել մեկնարկային հավաքածուն"
+
+msgid "Edit user list"
+msgstr "Խմբագրել օգտատերերի ցանկը"
+
+msgid "Edit who can reply"
+msgstr "Փոխել՝ ով կարող է պատասխանել"
+
+msgid "Edit your Starter Pack"
+msgstr "Խմբագրել քո մեկնարկային հավաքածուն"
+
+msgid "Education"
+msgstr "Կրթություն"
+
+msgid "Email Resent"
+msgstr "Նամակը կրկին ուղարկված է"
+
+msgid "Email sent! <0>Click here to resend.</0>"
+msgstr "Նամակն ուղարկված է։ <0>Սեղմիր կրկին ուղարկելու համար։</0>"
+
+msgid "Email Verified"
+msgstr "Էլ․ փոստը հաստատված է"
+
+msgid "Embed HTML code"
+msgstr "Ներկառուցման HTML կոդ"
+
+msgid "Empty gallery"
+msgstr "Դատարկ պատկերասրահ"
+
+msgid "Enable external media"
+msgstr "Միացնել արտաքին մեդիան"
+
+msgid "Enable keyboard shortcuts"
+msgstr "Միացնել ստեղնաշարի արագ հրամանները"
+
+msgid "Enable quote posts of this post"
+msgstr "Թույլատրել այս հրապարակման մեջբերումները"
+
+msgid "Enable this source only"
+msgstr "Միացնել միայն այս աղբյուրը"
+
+msgid "End"
+msgstr "Ավարտ"
+
+msgid "Enter 6-digit code that was sent to your phone number"
+msgstr "Մուտքագրիր հեռախոսահամարիդ ուղարկված 6 նիշանոց կոդը"
+
+msgid "Eraser"
+msgstr "Ռետին"
+
+msgid "Europe"
+msgstr "Եվրոպա"
+
+msgid "Events"
+msgstr "Միջոցառումներ"
+
+msgid "Everybody can reply"
+msgstr "Բոլորը կարող են պատասխանել"
+
+msgid "Everybody can reply to this post."
+msgstr "Բոլորը կարող են պատասխանել այս հրապարակմանը։"
+
+msgid "Everywhere"
+msgstr "Ամենուր"
+
+msgid "Expand alt text"
+msgstr "Բացել այլընտրանքային տեքստը"
+
+msgid "Expand or collapse the full post you are replying to"
+msgstr "Բացել կամ ծալել այն հրապարակումը, որին պատասխանում ես"
+
+msgid "Expands or collapses post text"
+msgstr "Բացում կամ ծալում է հրապարակման տեքստը"
+
+msgid "External Media"
+msgstr "Արտաքին մեդիա"
+
+msgid "Failed to add emoji reaction"
+msgstr "Չհաջողվեց ավելացնել էմոջի արձագանքը"
+
+msgid "Failed to add members"
+msgstr "Չհաջողվեց ավելացնել անդամներին"
+
+msgid "Failed to add to list"
+msgstr "Չհաջողվեց ավելացնել ցանկին"
+
+msgid "Failed to add to Starter Pack"
+msgstr "Չհաջողվեց ավելացնել մեկնարկային հավաքածուին"
+
+msgid "Failed to create Starter Pack"
+msgstr "Չհաջողվեց ստեղծել մեկնարկային հավաքածուն"
+
+msgid "Failed to delete message"
+msgstr "Չհաջողվեց ջնջել հաղորդագրությունը"
+
+msgid "Failed to delete Starter Pack"
+msgstr "Չհաջողվեց ջնջել մեկնարկային հավաքածուն"
+
+msgid "Failed to follow all suggested accounts, please try again"
+msgstr "Չհաջողվեց հետևել բոլոր առաջարկվող հաշիվներին։ Կրկին փորձիր։"
+
+msgid "Failed to follow all your friends, please try again"
+msgstr "Չհաջողվեց հետևել բոլոր ընկերներիդ։ Կրկին փորձիր։"
+
+msgid "Failed to join the group chat. Please try again."
+msgstr "Չհաջողվեց միանալ խմբային զրույցին։ Կրկին փորձիր։"
+
+msgid "Failed to load profiles"
+msgstr "Չհաջողվեց բեռնել անձնական էջերը"
+
+msgid "Failed to mark all chats as read"
+msgstr "Չհաջողվեց բոլոր զրույցները նշել որպես կարդացված"
+
+msgid "Failed to mark all requests as read"
+msgstr "Չհաջողվեց բոլոր հարցումները նշել որպես կարդացված"
+
+msgid "Failed to mark as read. Please try again."
+msgstr "Չհաջողվեց նշել որպես կարդացված։ Կրկին փորձիր։"
+
+msgid "Failed to pin post"
+msgstr "Չհաջողվեց ամրացնել հրապարակումը"
+
+msgid "Failed to remove emoji reaction"
+msgstr "Չհաջողվեց հեռացնել էմոջի արձագանքը"
+
+msgid "Failed to remove from list"
+msgstr "Չհաջողվեց հեռացնել ցանկից"
+
+msgid "Failed to remove from Starter Pack"
+msgstr "Չհաջողվեց հեռացնել մեկնարկային հավաքածուից"
+
+msgid "Failed to remove verification"
+msgstr "Չհաջողվեց հեռացնել հաստատումը"
+
+msgid "Failed to resolve location. Please try again."
+msgstr "Չհաջողվեց որոշել գտնվելու վայրը։ Կրկին փորձիր։"
+
+msgid "Failed to save image"
+msgstr "Չհաջողվեց պահպանել պատկերը"
+
+msgid "Failed to send report"
+msgstr "Չհաջողվեց ուղարկել բողոքը"
+
+msgid "Failed to toggle thread mute, please try again"
+msgstr "Չհաջողվեց փոխել հրապարակումների շարքի լռեցումը։ Կրկին փորձիր։"
+
+msgid "Failed to update content visibility"
+msgstr "Չհաջողվեց թարմացնել բովանդակության տեսանելիությունը"
+
+msgid "Failed to update notification declaration"
+msgstr "Չհաջողվեց թարմացնել ծանուցումների հայտարարագիրը"
+
+msgid "Failed to update Starter Pack opt-out"
+msgstr "Չհաջողվեց թարմացնել մեկնարկային հավաքածուից դուրս գալու կարգավորումը"
+
+msgid "Featured apps"
+msgstr "Առաջարկվող հավելվածներ"
+
+msgid "Featured articles"
+msgstr "Առաջարկվող հոդվածներ"
+
+msgid "Featured feeds"
+msgstr "Առաջարկվող լրահոսեր"
+
+msgid "Featured livestreams"
+msgstr "Առաջարկվող ուղիղ եթերներ"
+
+msgid "Featured outlets"
+msgstr "Առաջարկվող լրատվամիջոցներ"
+
+msgid "Featured photos"
+msgstr "Առաջարկվող լուսանկարներ"
+
+msgid "Featured publications"
+msgstr "Առաջարկվող հրատարակություններ"
+
+msgid "Filter feeds"
+msgstr "Զտել լրահոսերը"
+
+msgid "Filter from feeds"
+msgstr "Զտել լրահոսերից"
+
+msgid "Filter loaded posts"
+msgstr "Զտել բեռնված հրապարակումները"
+
+msgid "Filter starter packs"
+msgstr "Զտել մեկնարկային հավաքածուները"
+
+msgid "Filter who you receive notifications from"
+msgstr "Զտել՝ ումից ստանալ ծանուցումներ"
+
+msgid "Finance"
+msgstr "Ֆինանսներ"
+
+msgid "Find Contacts"
+msgstr "Գտնել կոնտակտներ"
+
+msgid "Find my friends"
+msgstr "Գտնել իմ ընկերներին"
+
+msgid "Find posts, users, and feeds on Bluesky"
+msgstr "Գտնել հրապարակումներ, օգտատերեր և լրահոսեր Bluesky-ում"
+
+msgid "Find your friends"
+msgstr "Գտիր ընկերներիդ"
+
+msgid "Finding friends..."
+msgstr "Ընկերների որոնում..."
+
+msgid "Finish"
+msgstr "Ավարտել"
+
+msgid "Finished verifying? <0>Check again</0>"
+msgstr "Ավարտե՞լ ես հաստատումը։ <0>Կրկին ստուգել</0>"
+
+msgid "Focus search"
+msgstr "Ակտիվացնել որոնումը"
+
+msgid "Follow 10 accounts"
+msgstr "Հետևել 10 հաշվի"
+
+msgid "Follow 10 people to get started"
+msgstr "Սկսելու համար հետևիր 10 մարդու"
+
+msgid "Follow 7 accounts"
+msgstr "Հետևել 7 հաշվի"
+
+msgid "Followed all matches"
+msgstr "Դու հետևում ես բոլոր համընկնող հաշիվներին"
+
+msgid "Followers can join"
+msgstr "Հետևորդները կարող են միանալ"
+
+msgid "Food"
+msgstr "Սնունդ"
+
+msgid "Football"
+msgstr "Ֆուտբոլ"
+
+msgctxt "from-feed"
+msgid "From <0/>"
+msgstr "<0/> աղբյուրից"
+
+msgid "From a feed"
+msgstr "Լրահոսից"
+
+msgid "From a starter pack"
+msgstr "Մեկնարկային հավաքածուից"
+
+msgid "From your interests"
+msgstr "Քո հետաքրքրություններից"
+
+msgid "Games"
+msgstr "Խաղեր"
+
+msgid "General"
+msgstr "Ընդհանուր"
+
+msgid "Generate a Starter Pack"
+msgstr "Ստեղծել մեկնարկային հավաքածու"
+
+msgctxt "moderation-inbox-setting"
+msgid "Get notified about actions taken against you."
+msgstr "Ստացիր ծանուցումներ քո նկատմամբ կատարված գործողությունների մասին։"
+
+msgid "Get notified about new posts"
+msgstr "Ստանալ նոր հրապարակումների ծանուցումներ"
+
+msgctxt "moderation-inbox-setting"
+msgid "Get notified about your report outcomes."
+msgstr "Ստացիր ծանուցումներ բողոքներիդ արդյունքների մասին։"
+
+msgid "Get notified of this account’s activity"
+msgstr "Ստանալ այս հաշվի ակտիվության ծանուցումներ"
+
+msgid "Get notified when someone posts"
+msgstr "Ստանալ ծանուցում, երբ որևէ մեկը հրապարակում է"
+
+msgid "Go home"
+msgstr "Անցնել գլխավոր էջ"
+
+msgid "New {count, plural, one {post} other {posts}} from {name}"
+msgstr "Նոր {count, plural, one {հրապարակում} other {հրապարակումներ}} {name}-ից"
+
+msgid "New {count, plural, one {post} other {posts}} from <0/>"
+msgstr "Նոր {count, plural, one {հրապարակում} other {հրապարակումներ}} <0/> օգտատիրոջից"
