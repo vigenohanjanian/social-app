@@ -11550,3 +11550,2022 @@ msgstr "Ընտրություններդ գաղտնի կերպով պահպանվ�
 
 msgid "Your subscription ends on {paidUntil}."
 msgstr "Բաժանորդագրությունդ ավարտվում է {paidUntil}։"
+
+msgid "{0} is a recognized support link. It gets the green support button."
+msgstr "{0}-ը ճանաչված աջակցության հղում է։ Այն ստանում է աջակցության կանաչ կոճակ։"
+
+msgid "{0} versus {1}, {kickoff}"
+msgstr "{0} ընդդեմ {1}, {kickoff}"
+
+msgid "{0}: add one to spot {spot}"
+msgstr "{0}․ ավելացնել մեկը {spot} տեղում"
+
+msgid "{removedCount, plural, one {# invalid saved feed marked for removal. Save your changes to apply.} other {# invalid saved feeds marked for removal. Save your changes to apply.}}"
+msgstr "{removedCount, plural, one {# անվավեր պահպանված լրահոս նշվել է հեռացման համար։ Պահպանիր փոփոխությունները։} other {# անվավեր պահպանված լրահոս նշվել է հեռացման համար։ Պահպանիր փոփոխությունները։}}"
+
+msgid "{shown} of {length} filled – there are no more posts to fill it, so it collapses for readers."
+msgstr "Լրացված է {shown} տեղ՝ {length}-ից։ Այլ հրապարակումներ չկան, ուստի բաժինը կծալվի ընթերցողների համար։"
+
+msgid "{spots} – drag to resize"
+msgstr "{spots} – քաշիր չափը փոխելու համար"
+
+msgid "{unnamed, plural, one {{first} and # more covered this} other {{first} and # more covered this}}"
+msgstr "{unnamed, plural, one {{first}-ը և ևս # աղբյուր լուսաբանել են սա} other {{first}-ը և ևս # աղբյուր լուսաբանել են սա}}"
+
+msgid "{unnamed, plural, one {{first}, {second} and # more covered this} other {{first}, {second} and # more covered this}}"
+msgstr "{unnamed, plural, one {{first}-ը, {second}-ը և ևս # աղբյուր լուսաբանել են սա} other {{first}-ը, {second}-ը և ևս # աղբյուր լուսաբանել են սա}}"
+
+msgctxt "feeds"
+msgid "<0>{0}, </0><1>{1}, </1>and {2, plural, one {# other} other {# others}} are included in your Starter Pack"
+msgstr "<0>{0}, </0><1>{1}, </1>և ևս {2, plural, one {# օգտատեր} other {# օգտատեր}} ներառված են քո մեկնարկային հավաքածուում"
+
+msgctxt "profiles"
+msgid "<0>{0}, </0><1>{1}, </1>and {2, plural, one {# other} other {# others}} are included in your Starter Pack"
+msgstr "<0>{0}, </0><1>{1}, </1>և ևս {2, plural, one {# օգտատեր} other {# օգտատեր}} ներառված են քո մեկնարկային հավաքածուում"
+
+msgid "<0>{0}</0> and<1> </1><2>{1} </2>are included in your Starter Pack"
+msgstr "<0>{0}</0> և<1> </1><2>{1} </2>ներառված են քո մեկնարկային հավաքածուում"
+
+msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
+msgstr "<0>Մուտք գործիր</0><1> կամ </1><2>ստեղծիր հաշիվ</2><3> </3><4>Bluesky-ում նորություններ, սպորտային, քաղաքական և այլ թեմաներ որոնելու համար։</4>"
+
+msgid "<0>You</0> and<1> </1><2>{0} </2>are included in your Starter Pack"
+msgstr "<0>Դու</0> և<1> </1><2>{0} </2>ներառված եք քո մեկնարկային հավաքածուում"
+
+msgid "1 comment here · shown when you get there"
+msgstr "1 մեկնաբանություն այստեղ · ցուցադրվում է համապատասխան պահին"
+
+msgid "A carousel holds posts only, not feeds or starter packs."
+msgstr "Քարուսելը ներառում է միայն հրապարակումներ, ոչ թե լրահոսեր կամ մեկնարկային հավաքածուներ։"
+
+msgid "A featured-feeds card holds feeds only."
+msgstr "Առանձնացված լրահոսերի քարտը ներառում է միայն լրահոսեր։"
+
+msgid "A feed's card, with its latest posts"
+msgstr "Լրահոսի քարտը՝ վերջին հրապարակումներով"
+
+msgid "A fixed number of spots"
+msgstr "Տեղերի հաստատուն քանակ"
+
+msgid "A little cat hangs out at the bottom of the screen. Tap it to pet it - scratch its head or tickle its belly."
+msgstr "Փոքրիկ կատուն նստում է էկրանի ներքևում։ Սեղմիր նրան՝ շոյելու, գլուխը քորելու կամ փորիկը խուտուտ տալու համար։"
+
+msgid "A little fox trots along the bottom of the screen. Tap it to say hello."
+msgstr "Փոքրիկ աղվեսը վազում է էկրանի ներքևով։ Սեղմիր նրան՝ ողջունելու համար։"
+
+msgid "A loyal dog trots along the bottom of the screen. Tap it to make it bark."
+msgstr "Հավատարիմ շունը վազում է էկրանի ներքևով։ Սեղմիր նրան, որպեսզի հաչի։"
+
+msgid "a message"
+msgstr "հաղորդագրություն"
+
+msgid "A starter pack's people, or its latest posts"
+msgstr "Մեկնարկային հավաքածուի մարդիկ կամ վերջին հրապարակումները"
+
+msgid "Add an interest for each slice of the news you follow, like tech from anywhere, or everything from Belgian outlets."
+msgstr "Ավելացրու հետաքրքրություն նորությունների յուրաքանչյուր ուղղության համար, օրինակ՝ տեխնոլոգիաներ ամբողջ աշխարհից կամ բելգիական լրատվամիջոցների բոլոր նյութերը։"
+
+msgid "Add existing post, feed or starter pack here"
+msgstr "Այստեղ ավելացնել առկա հրապարակում, լրահոս կամ մեկնարկային հավաքածու"
+
+msgid "Add to this moment…"
+msgstr "Ավելացնել այս պահին…"
+
+msgid "Adds a dark edge so the name pops on any background."
+msgstr "Ավելացնում է մուգ եզրագիծ, որպեսզի անունը տեսանելի լինի ցանկացած ֆոնի վրա։"
+
+msgid "All of the Netherlands"
+msgstr "Ամբողջ Նիդերլանդները"
+
+msgid "Announcing verification on Bluesky"
+msgstr "Ներկայացնում ենք Bluesky-ի հաստատման գործառույթը"
+
+msgid "Apply Pull Request"
+msgstr "Կիրառել փոփոխությունների հարցումը"
+
+msgid "Apply update from this channel"
+msgstr "Կիրառել այս ալիքի թարմացումը"
+
+msgid "Assign topic for algo"
+msgstr "Նշանակել թեմա ալգորիթմի համար"
+
+msgid "Automatic on the front page – pick to pin it here"
+msgstr "Ավտոմատ գլխավոր էջում․ ընտրիր՝ այստեղ ամրացնելու համար"
+
+msgid "Back to all moments"
+msgstr "Վերադառնալ բոլոր պահերին"
+
+msgid "Be one of the first…"
+msgstr "Եղիր առաջիններից մեկը…"
+
+msgid "Big (full width)"
+msgstr "Մեծ (ամբողջ լայնությամբ)"
+
+msgid "Blond"
+msgstr "Շիկահեր"
+
+msgid "Bluesky is better with friends!"
+msgstr "Bluesky-ն ավելի լավն է ընկերների հետ։"
+
+msgid "Bluesky is more fun with friends"
+msgstr "Bluesky-ն ավելի հետաքրքիր է ընկերների հետ"
+
+msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
+msgstr "Bluesky-ն ավելի հետաքրքիր է ընկերների հետ։ Ներմուծիր կոնտակտներդ՝ տեսնելու, թե ով է արդեն այստեղ։"
+
+msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
+msgstr "Bluesky-ն ավելի հետաքրքիր է ընկերների հետ։ Ցանկանո՞ւմ ես հրավիրել ընկերներիցդ մի քանիսին։ <0/>"
+
+msgid "Bluesky is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
+msgstr "Bluesky-ն հարյուրավոր հավելվածների և ինտեգրումների բաց էկոհամակարգի մաս է։ Հաշիվդ դրանց բոլորի հասանելիությունն է ապահովում։"
+
+msgid "Bluesky will choose a set of recommended accounts from people in your network."
+msgstr "Bluesky-ն առաջարկվող հաշիվներ կընտրի քո ցանցի մարդկանցից։"
+
+msgid "Breed"
+msgstr "Ցեղատեսակ"
+
+msgid "Browse every outlet"
+msgstr "Դիտել բոլոր լրատվամիջոցները"
+
+msgid "Brush size: {0} pixels"
+msgstr "Վրձնի չափը՝ {0} պիքսել"
+
+msgid "Brush size: {value} pixels"
+msgstr "Վրձնի չափը՝ {value} պիքսել"
+
+msgid "Card {0}"
+msgstr "Քարտ {0}"
+
+msgid "Card {index}"
+msgstr "Քարտ {index}"
+
+msgid "Cards and images of different sizes"
+msgstr "Տարբեր չափերի քարտեր և պատկերներ"
+
+msgid "Cards in a constrained panel"
+msgstr "Քարտեր սահմանափակ լայնությամբ վահանակում"
+
+msgid "Cards that change"
+msgstr "Փոփոխվող քարտեր"
+
+msgid "carousel"
+msgstr "քարուսել"
+
+msgid "Carousel – a row of posts that scrolls sideways"
+msgstr "Քարուսել՝ կողային ոլորմամբ հրապարակումների շարք"
+
+msgid "Cashtag {tag}"
+msgstr "Ֆինանսական պիտակ՝ {tag}"
+
+msgid "cats dogs"
+msgstr "կատուներ շներ"
+
+msgid "Change component"
+msgstr "Փոխել բաղադրիչը"
+
+msgid "Change component: back to the choice of what fills the slot"
+msgstr "Փոխել բաղադրիչը․ վերադառնալ տեղի բովանդակության ընտրությանը"
+
+msgid "Change what is in this spot instead of {0}"
+msgstr "Փոխել այս տեղի բովանդակությունը՝ {0}-ի փոխարեն"
+
+msgid "Changing content"
+msgstr "Փոփոխվող բովանդակություն"
+
+msgid "Check for OTA updates"
+msgstr "Ստուգել OTA թարմացումները"
+
+msgid "Choose {title}"
+msgstr "Ընտրել {title}"
+
+msgid "Choose how to fill this slot."
+msgstr "Ընտրիր՝ ինչով լրացնել այս տեղը։"
+
+msgid "Choose the news you follow, and the latest posts from its outlets show here."
+msgstr "Ընտրիր քեզ հետաքրքրող նորությունները, և այստեղ կցուցադրվեն համապատասխան լրատվամիջոցների վերջին հրապարակումները։"
+
+msgid "Click to open tag menu for {0}"
+msgstr "Սեղմիր՝ {0} պիտակի ընտրացանկը բացելու համար"
+
+msgid "Color {swatch}"
+msgstr "Գույն՝ {swatch}"
+
+msgid "Comment at {time}"
+msgstr "Մեկնաբանություն {time} պահին"
+
+msgid "Comment by {name} at {time}"
+msgstr "{name}-ի մեկնաբանությունը {time} պահին"
+
+msgid "Context menu backdrop, click to close the menu."
+msgstr "Ընտրացանկի ֆոն․ սեղմիր ընտրացանկը փակելու համար։"
+
+msgid "Couldn’t load the outlets of your interests."
+msgstr "Չհաջողվեց բեռնել հետաքրքրություններիդ համապատասխան լրատվամիջոցները։"
+
+msgid "Couldn’t load the published front page."
+msgstr "Չհաջողվեց բեռնել հրապարակված գլխավոր էջը։"
+
+msgid "Couldn’t load this slot."
+msgstr "Չհաջողվեց բեռնել այս տեղը։"
+
+msgid "Couldn't load this snippet."
+msgstr "Չհաջողվեց բեռնել այս հատվածը։"
+
+msgid "Couldn’t place the item there. Choose another place."
+msgstr "Չհաջողվեց տարրն այնտեղ տեղադրել։ Ընտրիր այլ տեղ։"
+
+msgid "Couldn't update your RSVP"
+msgstr "Չհաջողվեց թարմացնել մասնակցության պատասխանդ"
+
+msgid "cows pigs"
+msgstr "կովեր խոզեր"
+
+msgid "Customizes your Bluesky experience"
+msgstr "Անհատականացնում է Bluesky-ի օգտագործման փորձդ"
+
+msgid "Default · {subtitle}"
+msgstr "Լռելյայն · {subtitle}"
+
+msgid "Delete {title}"
+msgstr "Ջնջել {title}"
+
+msgid "Delete chat declaration record"
+msgstr "Ջնջել զրույցի հայտարարագրի գրառումը"
+
+msgid "Deleted by Plivo after verification"
+msgstr "Հաստատումից հետո ջնջվում է Plivo-ի կողմից"
+
+msgid "Dev"
+msgstr "Մշակում"
+
+msgid "Discover posts picked for you based on your interests. Add Mu’s personalized feed as your first pinned feed?"
+msgstr "Բացահայտիր հետաքրքրություններիդ հիման վրա ընտրված հրապարակումներ։ Ավելացնե՞լ Mu-ի անհատականացված լրահոսը որպես առաջին ամրացված լրահոս։"
+
+msgid "Dismisses the QR scanner"
+msgstr "Փակում է QR սկաները"
+
+msgid "DNS Panel"
+msgstr "DNS կառավարման վահանակ"
+
+msgid "Don’t fill"
+msgstr "Չլրացնել"
+
+msgid "Drag stories to arrange the front page, then publish."
+msgstr "Քաշիր նյութերը՝ գլխավոր էջը դասավորելու համար, այնուհետև հրապարակիր։"
+
+msgid "Drag to choose a color, or use arrow keys and Space."
+msgstr "Քաշիր գույնն ընտրելու համար կամ օգտագործիր սլաքների ու բացատի ստեղները։"
+
+msgid "Drag to choose a hue, or use arrow keys and Space."
+msgstr "Քաշիր գուներանգն ընտրելու համար կամ օգտագործիր սլաքների ու բացատի ստեղները։"
+
+msgid "Drag to draw. Pinch with two fingers to zoom and move. Tap with two fingers to undo, or three to redo. Use plus, minus, and zero for keyboard zoom."
+msgstr "Քաշիր նկարելու համար։ Երկու մատով փոխիր խոշորացումը և դիրքը։ Երկու մատով սեղմիր հետարկելու, երեքով՝ կրկնելու համար։ Ստեղնաշարով խոշորացման համար օգտագործիր գումարման, հանման և զրոյի ստեղները։"
+
+msgid "Drag to reorder {title}"
+msgstr "Քաշիր՝ {title}-ի հերթականությունը փոխելու համար"
+
+msgid "Drag to reorder. You can also use the arrow keys, Home, or End while this handle is focused. Press Escape to cancel a drag."
+msgstr "Քաշիր՝ հերթականությունը փոխելու համար։ Կարող ես նաև օգտագործել սլաքների, Home կամ End ստեղները, երբ բռնիչն ակտիվ է։ Չեղարկելու համար սեղմիր Escape։"
+
+msgid "Drop stories here, add one with +, or choose what fills it."
+msgstr "Նյութերը տեղափոխիր այստեղ, ավելացրու + նշանով կամ ընտրիր՝ ինչով լրացնել։"
+
+msgid "e.g. Alice Lastname"
+msgstr "օրինակ՝ Անի Ազգանուն"
+
+msgid "E.g. artistic nudes."
+msgstr "Օրինակ՝ գեղարվեստական մերկություն։"
+
+msgid "e.g. Great Posters"
+msgstr "օրինակ՝ հետաքրքիր հեղինակներ"
+
+msgid "e.g. The posters who never miss."
+msgstr "օրինակ՝ միշտ հետաքրքիր հրապարակող հեղինակներ։"
+
+msgid "Each one is a tab"
+msgstr "Յուրաքանչյուրը ներդիր է"
+
+msgid "Edit {0}"
+msgstr "Խմբագրել {0}"
+
+msgid "Edit {title}"
+msgstr "Խմբագրել {title}"
+
+msgid "Edit section {name}"
+msgstr "Խմբագրել {name} բաժինը"
+
+msgid "Elsewhere"
+msgstr "Այլուր"
+
+msgid "Empty and single"
+msgstr "Դատարկ և մեկ տարրով"
+
+msgid "Enable {0} only"
+msgstr "Միացնել միայն {0}"
+
+msgid "End card"
+msgstr "Վերջնական քարտ"
+
+msgid "ENDED"
+msgstr "ԱՎԱՐՏՎԱԾ"
+
+msgid "Equal-height cards"
+msgstr "Հավասար բարձրությամբ քարտեր"
+
+msgid "Every outlet is in. Untick some, and the stories of the ones left come first."
+msgstr "Բոլոր լրատվամիջոցները ներառված են։ Հեռացրու որոշների նշումները, որպեսզի մնացածների նյութերն առաջնահերթ ցուցադրվեն։"
+
+msgid "Every outlet is in. Untick the ones you do not want."
+msgstr "Բոլոր լրատվամիջոցները ներառված են։ Հեռացրու նրանց նշումները, որոնց նյութերը չես ցանկանում տեսնել։"
+
+msgid "Expires in {0} at {1}"
+msgstr "Ժամկետն ավարտվում է {0} հետո՝ {1}"
+
+msgid "Explore the newsrooms of our featured publishers"
+msgstr "Բացահայտիր առանձնացված լրատվամիջոցների խմբագրությունները"
+
+msgid "Feed by {authorName}"
+msgstr "Լրահոսի հեղինակ՝ {authorName}"
+
+msgid "Fewer spots"
+msgstr "Ավելի քիչ տեղ"
+
+msgid "Fill with posts from {0}"
+msgstr "Լրացնել {0}-ի հրապարակումներով"
+
+msgid "Fill with: {label}"
+msgstr "Լրացնել հետևյալով՝ {label}"
+
+msgid "Fill: {label}"
+msgstr "Լրացնել՝ {label}"
+
+msgid "Filter by author (currently: {currentLabel})"
+msgstr "Զտել ըստ հեղինակի (այժմ՝ {currentLabel})"
+
+msgid "Filter moderation reports (currently: {currentLabel})"
+msgstr "Զտել վերահսկման բողոքները (այժմ՝ {currentLabel})"
+
+msgid "Filter search by language (currently: {currentLanguageLabel})"
+msgstr "Զտել որոնումն ըստ լեզվի (այժմ՝ {currentLanguageLabel})"
+
+msgid "Filter search by media (currently: {currentLabel})"
+msgstr "Զտել որոնումն ըստ մեդիայի (այժմ՝ {currentLabel})"
+
+msgid "Finally! Keep track of posts that matter to you. Save them to revisit anytime."
+msgstr "Վերջապե՜ս։ Պահպանիր քեզ կարևոր հրապարակումները, որպեսզի ցանկացած պահի վերադառնաս դրանց։"
+
+msgid "Fixed number of spots"
+msgstr "Տեղերի հաստատուն քանակ"
+
+msgid "Focus {name}"
+msgstr "Ակտիվացնել {name}"
+
+msgid "Focus target"
+msgstr "Ակտիվացման թիրախ"
+
+msgid "Focused {focusCount} times"
+msgstr "Ակտիվացվել է {focusCount} անգամ"
+
+msgid "Follow {handle}"
+msgstr "Հետևել {handle}-ին"
+
+msgid "Following {handle}"
+msgstr "Հետևում ես {handle}-ին"
+
+msgid "Forming a moment · {0} comments around {1} · one more makes it"
+msgstr "Պահը ձևավորվում է · {0} մեկնաբանություն {1} պահի շուրջ · անհրաժեշտ է ևս մեկը"
+
+msgid "From {publisherName} and its reporters"
+msgstr "{publisherName}-ից և նրա լրագրողներից"
+
+msgid "From {sanitizedAuthor}"
+msgstr "{sanitizedAuthor}-ից"
+
+msgid "From @{sanitizedAuthor}"
+msgstr "@{sanitizedAuthor}-ից"
+
+msgid "Gallery by {authorName}"
+msgstr "Պատկերասրահի հեղինակ՝ {authorName}"
+
+msgid "Gallery text field"
+msgstr "Պատկերասրահի տեքստային դաշտ"
+
+msgid "Gallery with one item"
+msgstr "Մեկ տարրով պատկերասրահ"
+
+msgid "Give your display name a gradient. It shows across the app while your subscription is active."
+msgstr "Ցուցադրվող անվանդ ավելացրու գունային անցում։ Այն տեսանելի կլինի ամբողջ հավելվածում, քանի դեռ բաժանորդագրությունդ ակտիվ է։"
+
+msgid "Go to {0}'s profile"
+msgstr "Անցնել {0}-ի անձնական էջ"
+
+msgid "Grey stories fill sections automatically with the newest posts. Pin or drag one to keep it in place."
+msgstr "Մոխրագույն նյութերն ավտոմատ լրացնում են բաժինները նորագույն հրապարակումներով։ Ամրացրու կամ քաշիր որևէ մեկը՝ տեղում պահելու համար։"
+
+msgid "Hashtag {tag}"
+msgstr "Հեշթեգ՝ {tag}"
+
+msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
+msgstr "Չարաշահումը կանխելու համար Bluesky-ն պահպանում է 7 օր, ապա ջնջում"
+
+msgid "Hide the outlets of {title}"
+msgstr "Թաքցնել {title}-ի լրատվամիջոցները"
+
+msgid "Hide the rest of the coverage of this story"
+msgstr "Թաքցնել այս նյութի մնացած լուսաբանումը"
+
+msgid "Hmmmm, it seems we're having trouble loading this data. See below for more details. If this issue persists, please contact us."
+msgstr "Կարծես խնդիր ունենք այս տվյալները բեռնելիս։ Մանրամասները տես ստորև։ Եթե խնդիրը շարունակվի, կապ հաստատիր մեզ հետ։"
+
+msgid "Hold up! We’re gradually giving access to video, and you’re still waiting in line. Check back soon!"
+msgstr "Տեսանյութերի հասանելիությունը տրամադրում ենք աստիճանաբար, և դու դեռ հերթում ես։ Ստուգիր ավելի ուշ։"
+
+msgid "I'm on Bluesky as {0} - come find me! https://bsky.app/download"
+msgstr "Ես Bluesky-ում եմ որպես {0}։ Գտի՛ր ինձ։ https://bsky.app/download"
+
+msgid "If alt text is long, toggles alt text expanded state"
+msgstr "Եթե այլընտրանքային տեքստը երկար է, բացում կամ ծալում է այն"
+
+msgid "Image {0}"
+msgstr "Պատկեր {0}"
+
+msgid "Image {0} of {1}"
+msgstr "Պատկեր {0}՝ {1}-ից"
+
+msgid "Image frames in different shapes"
+msgstr "Տարբեր ձևերի պատկերների շրջանակներ"
+
+msgid "Image gallery, {0} images"
+msgstr "Պատկերասրահ՝ {0} պատկեր"
+
+msgid "Imported on {0}"
+msgstr "Ներմուծվել է {0}"
+
+msgid "Increment counter"
+msgstr "Ավելացնել հաշվիչի արժեքը"
+
+msgid "Infinite (last section only)"
+msgstr "Անսահման (միայն վերջին բաժինը)"
+
+msgid "Infinite: every post its source has"
+msgstr "Անսահման՝ աղբյուրի բոլոր հրապարակումները"
+
+msgid "Inserts this item at the selected position"
+msgstr "Տեղադրում է այս տարրն ընտրված դիրքում"
+
+msgid "Insights for your video"
+msgstr "Տեսանյութիդ վիճակագրությունը"
+
+msgid "Interactive children"
+msgstr "Փոխգործուն ենթատարրեր"
+
+msgid "Interactive items"
+msgstr "Փոխգործուն տարրեր"
+
+msgid "Intro card"
+msgstr "Ներածական քարտ"
+
+msgid "Invite {name} to join Bluesky"
+msgstr "Հրավիրել {name}-ին միանալու Bluesky-ին"
+
+msgid "Invites, but personal"
+msgstr "Անհատական հրավերներ"
+
+msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
+msgstr "Կարծես որոշ կոնտակտներդ դեռ չեն փորձել գտնել քեզ այստեղ։ Կարող ես անձամբ հրավիրել նրանց՝ անհատականացնելով մեր տրամադրած հաղորդագրության սևագիրը։"
+
+msgid "It's just <0>{0} </0>right now! Add more people to your Starter Pack by searching above."
+msgstr "Առայժմ միայն <0>{0} </0>է այստեղ։ Վերևում որոնելով՝ ավելի շատ մարդկանց ավելացրու մեկնարկային հավաքածուիդ։"
+
+msgid "It's just you right now! Add more people to your starter pack by searching above."
+msgstr "Առայժմ միայն դու ես այստեղ։ Վերևում որոնելով՝ ավելի շատ մարդկանց ավելացրու մեկնարկային հավաքածուիդ։"
+
+msgid "Job ID: {0}"
+msgstr "Առաջադրանքի նույնացուցիչ՝ {0}"
+
+msgid "Join Bluesky"
+msgstr "Միանալ Bluesky-ին"
+
+msgid "Jump to {time} in the video"
+msgstr "Անցնել տեսանյութի {time} պահին"
+
+msgid "Jumps to this moment in the video"
+msgstr "Անցնում է տեսանյութի այս պահին"
+
+msgid "KWS website"
+msgstr "KWS-ի կայքը"
+
+msgid "Label reply for algo"
+msgstr "Նշագրել պատասխանը ալգորիթմի համար"
+
+msgid "Landscape frame"
+msgstr "Հորիզոնական շրջանակ"
+
+msgid "Last initiated {timeAgo} ago"
+msgstr "Վերջին անգամ սկսվել է {timeAgo} առաջ"
+
+msgid "Last initiated just now"
+msgstr "Վերջին անգամ սկսվել է հենց նոր"
+
+msgid "Latest posts"
+msgstr "Վերջին հրապարակումներ"
+
+msgid "Learn more about these changes and how to share your thoughts with us by <0>reading our blog post.</0>"
+msgstr "Իմացիր ավելին այս փոփոխությունների և մեզ կարծիքդ փոխանցելու մասին՝ <0>կարդալով մեր բլոգի հոդվածը։</0>"
+
+msgid "Learn more about these changes and how to share your thoughts with us by reading our blog post."
+msgstr "Իմացիր ավելին այս փոփոխությունների և մեզ կարծիքդ փոխանցելու մասին՝ կարդալով մեր բլոգի հոդվածը։"
+
+msgid "Leave out every outlet"
+msgstr "Բացառել բոլոր լրատվամիջոցները"
+
+msgid "Leave out the stories the others covered alone."
+msgstr "Բացառել այն նյութերը, որոնք միայն մյուսներն են լուսաբանել։"
+
+msgid "Leaving Bluesky"
+msgstr "Հեռանում ես Bluesky-ից"
+
+msgid "left to go."
+msgstr "մնացել է։"
+
+msgid "Like, {likesLabel}"
+msgstr "Հավանել, {likesLabel}"
+
+msgid "Link copied – paste it in {label}"
+msgstr "Հղումը պատճենված է․ տեղադրիր այն {label}-ում"
+
+msgid "Link the reply to {time} again"
+msgstr "Պատասխանը կրկին կապել {time} պահի հետ"
+
+msgid "Link to {time}"
+msgstr "Հղում {time} պահին"
+
+msgid "Linked to {time} in the video"
+msgstr "Կապված է տեսանյութի {time} պահի հետ"
+
+msgid "Links show as buttons under your bio. Links to support sites like Ko-fi or Patreon show as a green button. <0>View all support sites</0>"
+msgstr "Հղումները կոճակների տեսքով ցուցադրվում են նկարագրությանդ ներքևում։ Ko-fi-ի կամ Patreon-ի նման աջակցության կայքերի հղումները ցուցադրվում են կանաչ կոճակով։ <0>Դիտել աջակցության բոլոր կայքերը</0>"
+
+msgid "Links to these sites show as a green support button."
+msgstr "Այս կայքերի հղումները ցուցադրվում են աջակցության կանաչ կոճակով։"
+
+msgid "List “{0}”"
+msgstr "«{0}» ցանկ"
+
+msgid "List by {authorName}"
+msgstr "Ցանկի հեղինակ՝ {authorName}"
+
+msgid "Live event happening now: {0}"
+msgstr "Ընթացիկ ուղիղ միջոցառում՝ {0}"
+
+msgid "Live link: “{0}”"
+msgstr "Ուղիղ եթերի հղում՝ «{0}»"
+
+msgid "Livestream by {authorName}"
+msgstr "Ուղիղ եթերի հեղինակ՝ {authorName}"
+
+msgid "Loads the posts missing between here and the posts below"
+msgstr "Բեռնում է այստեղի և ներքևի հրապարակումների միջև բացակայող հրապարակումները"
+
+msgid "Log"
+msgstr "Մատյան"
+
+msgid "Long press to open tag menu for {0}"
+msgstr "Երկար սեղմիր՝ {0} պիտակի ընտրացանկը բացելու համար"
+
+msgid "Looks like you haven't saved any feeds! Use our recommendations or browse more below."
+msgstr "Կարծես որևէ լրահոս չես պահպանել։ Օգտագործիր մեր առաջարկները կամ ստորև դիտիր այլ լրահոսեր։"
+
+msgid "Looks like you unpinned all your feeds. But don't worry, you can add some below 😄"
+msgstr "Կարծես ապամրացրել ես բոլոր լրահոսերդ։ Ստորև կարող ես նորից ավելացնել մի քանիսը։ 😄"
+
+msgid "Make {title} your default interest"
+msgstr "Դարձնել {title}-ը լռելյայն հետաքրքրությունդ"
+
+msgid "Make narrow"
+msgstr "Նեղացնել"
+
+msgid "Make one for me"
+msgstr "Ստեղծիր մեկը ինձ համար"
+
+msgid "Make the first card taller or shorter"
+msgstr "Փոխել առաջին քարտի բարձրությունը"
+
+msgid "Make the first card wider or narrower"
+msgstr "Փոխել առաջին քարտի լայնությունը"
+
+msgid "Make the panel narrow"
+msgstr "Նեղացնել վահանակը"
+
+msgid "Make the panel wide"
+msgstr "Լայնացնել վահանակը"
+
+msgid "Make this a reply to the whole video"
+msgstr "Սա դարձնել ամբողջ տեսանյութին ուղղված պատասխան"
+
+msgid "Make wide"
+msgstr "Լայնացնել"
+
+msgid "Media that may be disturbing or inappropriate for some audiences."
+msgstr "Մեդիա, որը կարող է անհանգստացնող կամ անհամապատասխան լինել որոշ լսարանների համար։"
+
+msgid "Medium (⅔ width)"
+msgstr "Միջին (լայնության ⅔-ը)"
+
+msgid "Medium card"
+msgstr "Միջին քարտ"
+
+msgid "Message {0}"
+msgstr "Հաղորդագրություն ուղարկել {0}-ին"
+
+msgid "Message from @{0}: {1}"
+msgstr "Հաղորդագրություն @{0}-ից՝ {1}"
+
+msgid "Mixed content and sizes"
+msgstr "Տարբեր բովանդակություն և չափեր"
+
+msgid "Mod inbox settings"
+msgstr "Վերահսկման ծանուցումների կարգավորումներ"
+
+msgid "Moderation list by {0}"
+msgstr "Վերահսկման ցանկի հեղինակ՝ {0}"
+
+msgid "Moderation states"
+msgstr "Վերահսկման կարգավիճակներ"
+
+msgid "Moment at {start}"
+msgstr "Պահ՝ {start}"
+
+msgid "Moment at {time}"
+msgstr "Պահ՝ {time}"
+
+msgid "Moment at {time}, {countLabel}"
+msgstr "Պահ՝ {time}, {countLabel}"
+
+msgid "Moment at {time}: {0}, {meta}"
+msgstr "Պահ՝ {time}․ {0}, {meta}"
+
+msgid "Moment in a video by @{0}"
+msgstr "@{0}-ի տեսանյութի պահ"
+
+msgid "More from {name}"
+msgstr "Ավելին {name}-ից"
+
+msgid "More in {name}"
+msgstr "Ավելին {name}-ում"
+
+msgid "More spots"
+msgstr "Ավելի շատ տեղ"
+
+msgid "Move {name} down"
+msgstr "Տեղափոխել {name}-ը ներքև"
+
+msgid "Move {name} up"
+msgstr "Տեղափոխել {name}-ը վերև"
+
+msgid "Moved {title}."
+msgstr "{title}-ը տեղափոխվել է։"
+
+msgid "Mu app icon with no ratio on record"
+msgstr "Mu-ի հավելվածի պատկերակ՝ առանց գրանցված հարաբերակցության"
+
+msgid "Mu splash artwork"
+msgstr "Mu-ի մեկնարկային էկրանի պատկեր"
+
+msgid "mu Terms of Service"
+msgstr "mu-ի օգտագործման պայմանները"
+
+msgid "Must serve images at the same paths as cdn.bsky.app."
+msgstr "Պետք է պատկերները տրամադրի նույն ուղիներով, ինչ cdn.bsky.app-ը։"
+
+msgid "Mute {0}"
+msgstr "Լռեցնել {0}"
+
+msgid "Muted by \"{0}\""
+msgstr "Լռեցված է «{0}» ցանկի միջոցով"
+
+msgid "Navigate to {0}"
+msgstr "Անցնել {0}"
+
+msgid "New user info dialog"
+msgstr "Նոր օգտատիրոջ տեղեկությունների պատուհան"
+
+msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
+msgstr "Առանց գովազդի, ներխուժող հետևման կամ ներգրավվածության թակարդների։ Bluesky-ն հարգում է ժամանակդ և ուշադրությունդ։"
+
+msgid "No comments are linked to a second of the video yet. Comments written while watching it are."
+msgstr "Դեռ մեկնաբանություններ չկան՝ կապված տեսանյութի որևէ վայրկյանի հետ։ Դիտման ընթացքում գրված մեկնաբանությունները կապվում են համապատասխան պահի հետ։"
+
+msgid "No comments at {0} yet. Be the first."
+msgstr "{0} պահին դեռ մեկնաբանություններ չկան։ Եղիր առաջինը։"
+
+msgid "No contacts with the name “{query}” found"
+msgstr "«{query}» անունով կոնտակտներ չեն գտնվել"
+
+msgid "No DNS Panel"
+msgstr "DNS կառավարման վահանակ չկա"
+
+msgid "No feeds to choose from yet. Pin feeds in the app, or create one, and they appear here."
+msgstr "Դեռ ընտրելու լրահոսեր չկան։ Ամրացրու լրահոսեր հավելվածում կամ ստեղծիր մեկը, և դրանք կհայտնվեն այստեղ։"
+
+msgid "No GIFs found for \"{query}\"."
+msgstr "«{query}» որոնմամբ GIF-եր չեն գտնվել։"
+
+msgid "No moments yet. A moment forms where several people comment close to the same second."
+msgstr "Դեռ պահեր չկան։ Պահ է ձևավորվում, երբ մի քանի մարդ մեկնաբանում է տեսանյութի գրեթե նույն վայրկյանին։"
+
+msgid "No more doomscrolling junk-filled algorithms. Find feeds that work for you, not against you."
+msgstr "Այլևս անվերջ մի՛ ոլորիր անպետք բովանդակությամբ ալգորիթմային լրահոսերը։ Գտիր քեզ օգտակար, ոչ թե վնասող լրահոսեր։"
+
+msgid "No results found for \"{query}\""
+msgstr "«{query}» որոնման արդյունքներ չկան"
+
+msgid "No results found for “<0>{query}</0>” with advanced search filters applied."
+msgstr "«<0>{query}</0>» որոնմամբ ընդլայնված զտիչներով արդյունքներ չկան։"
+
+msgid "Non-standard OTA channel"
+msgstr "Ոչ ստանդարտ OTA ալիք"
+
+msgid "None of its outlets post on the network yet."
+msgstr "Դրա լրատվամիջոցներից ոչ մեկը դեռ չի հրապարակում ցանցում։"
+
+msgid "None of the outlets in your interests post on the network yet."
+msgstr "Հետաքրքրություններիդ համապատասխան լրատվամիջոցներից ոչ մեկը դեռ չի հրապարակում ցանցում։"
+
+msgid "None of your news sources match the topics you picked."
+msgstr "Լրատվական աղբյուրներիցդ ոչ մեկը չի համապատասխանում ընտրած թեմաներիդ։"
+
+msgid "Not ready to hit post? Keep your best ideas in Drafts until the timing is just right."
+msgstr "Դեռ պատրա՞ստ չես հրապարակել։ Լավագույն գաղափարներդ պահպանիր սևագրերում մինչև հարմար պահը։"
+
+msgid "Number of spots, from {0} to {MAX_SECTION_LENGTH}"
+msgstr "Տեղերի քանակ՝ {0}-ից մինչև {MAX_SECTION_LENGTH}"
+
+msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgstr "Bluesky-ում սա նշանակում է, որ հրապարակումներդ «Բացահայտել» լրահոսում կհայտնվեն միայն հետևորդներիդ համար։ Մյուս հավելվածները կարող են օգտագործել այս նախընտրությունն իրենց ալգորիթմային առաջարկներում։"
+
+msgid "On this screen, you can discover apps, explore what people are making, and keep up with people you follow."
+msgstr "Այս էջում կարող ես բացահայտել հավելվածներ, ուսումնասիրել մարդկանց ստեղծած բովանդակությունը և հետևել քո հետևած մարդկանց նորություններին։"
+
+msgid "Onboarding reset"
+msgstr "Սկզբնական կարգավորման վերակայում"
+
+msgid "One card shows the feeds you choose here, in this order, with a pin button for readers."
+msgstr "Մեկ քարտը ցուցադրում է այստեղ ընտրված լրահոսերը նույն հերթականությամբ՝ ընթերցողների համար ամրացման կոճակով։"
+
+msgid "One of your posts, or a post from a feed or a starter pack"
+msgstr "Քո հրապարակումներից մեկը կամ հրապարակում լրահոսից կամ մեկնարկային հավաքածուից"
+
+msgid "One or more posts are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
+msgstr "Մեկ կամ մի քանի հրապարակում չափազանց երկար է սևագրում պահպանելու համար։ {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {Առավելագույնը # նիշ։} other {Առավելագույնը # նիշ։}}"
+
+msgid "Only {0} can reply."
+msgstr "Միայն {0}-ը կարող է պատասխանել։"
+
+msgid "Only {0} of {1} {2, plural, one {image} other {images}} added; limit is {MAX_GALLERY_IMAGES}"
+msgstr "Ավելացվել է միայն {0}՝ {1} {2, plural, one {նկարից} other {նկարից}}։ Սահմանաչափը՝ {MAX_GALLERY_IMAGES}"
+
+msgid "Only card"
+msgstr "Միայն քարտ"
+
+msgid "Only comments {hostName} wrote or answered"
+msgstr "Միայն այն մեկնաբանությունները, որոնք {hostName}-ը գրել է կամ որոնց պատասխանել է"
+
+msgid "Only comments you wrote or answered"
+msgstr "Միայն քո գրած կամ պատասխանած մեկնաբանությունները"
+
+msgid "Only show news in these"
+msgstr "Ցուցադրել նորություններ միայն ընտրվածներից"
+
+msgid "Only show these outlets"
+msgstr "Ցուցադրել միայն այս լրատվամիջոցները"
+
+msgid "Only stories in {languageNames} show, as set for the rest of the app."
+msgstr "Ցուցադրվում են միայն {languageNames} լեզուներով նյութերը՝ ըստ հավելվածի ընդհանուր կարգավորումների։"
+
+msgid "Only the video's author can see its insights."
+msgstr "Միայն տեսանյութի հեղինակը կարող է տեսնել դրա վիճակագրությունը։"
+
+msgid "Open {0}"
+msgstr "Բացել {0}"
+
+msgid "Open {filename} on {0}"
+msgstr "Բացել {filename}-ը {0}-ում"
+
+msgid "Open {name}"
+msgstr "Բացել {name}"
+
+msgid "Open {name}’s front page"
+msgstr "Բացել {name}-ի գլխավոր էջը"
+
+msgid "Open {site}"
+msgstr "Բացել {site}"
+
+msgid "Open event on {0}"
+msgstr "Բացել միջոցառումը {0}-ում"
+
+msgid "Open livestream: {0}"
+msgstr "Բացել ուղիղ եթերը՝ {0}"
+
+msgid "Open livestream: {title}"
+msgstr "Բացել ուղիղ եթերը՝ {title}"
+
+msgid "Open livestream: {title}, live"
+msgstr "Բացել ընթացիկ ուղիղ եթերը՝ {title}"
+
+msgid "Open moderation debug page"
+msgstr "Բացել վերահսկման վրիպազերծման էջը"
+
+msgid "Open on {0}"
+msgstr "Բացել {0}-ում"
+
+msgid "Open spots show above with what can go in them, since this section doesn’t fill itself."
+msgstr "Դատարկ տեղերը վերևում ցուցադրվում են հնարավոր բովանդակությամբ, քանի որ բաժինն ինքնուրույն չի լրացվում։"
+
+msgid "Open storybook page"
+msgstr "Բացել Storybook-ի էջը"
+
+msgid "Open the {name} frontpage"
+msgstr "Բացել {name}-ի գլխավոր էջը"
+
+msgid "Open the {name} newsroom"
+msgstr "Բացել {name}-ի լրատվական խմբագրությունը"
+
+msgid "Open the comments on the whole video"
+msgstr "Բացել ամբողջ տեսանյութի վերաբերյալ մեկնաբանությունները"
+
+msgid "Opens {0} outside Bluesky"
+msgstr "Բացում է {0}-ը Bluesky-ից դուրս"
+
+msgid "Opens {displayName} feed"
+msgstr "Բացում է {displayName} լրահոսը"
+
+msgid "Opens a dialog with more information about the Atmosphere"
+msgstr "Բացում է Atmosphere-ի մասին լրացուցիչ տեղեկություններով պատուհանը"
+
+msgid "Opens a list of color themes for the QR card"
+msgstr "Բացում է QR քարտի գունային թեմաների ցանկը"
+
+msgid "Opens additional details for a debug entry"
+msgstr "Բացում է վրիպազերծման գրառման լրացուցիչ մանրամասները"
+
+msgid "Opens device gallery to select up to {MAX_GALLERY_IMAGES, plural, other {# images}}, or a single video or GIF."
+msgstr "Բացում է սարքի պատկերասրահը՝ ընտրելու առավելագույնը {MAX_GALLERY_IMAGES, plural, other {# նկար}}, կամ մեկ տեսանյութ կամ GIF։"
+
+msgid "Opens how many comments your video has, where, and which wait for your answer"
+msgstr "Ցուցադրում է տեսանյութիդ մեկնաբանությունների քանակը, տեղերը և պատասխանիդ սպասող մեկնաբանությունները"
+
+msgid "Opens link {0}"
+msgstr "Բացում է {0} հղումը"
+
+msgid "Opens the moment and plays the video from there"
+msgstr "Բացում է պահը և այնտեղից նվագարկում տեսանյութը"
+
+msgid "Opens the video with all its moments"
+msgstr "Բացում է տեսանյութը՝ բոլոր պահերով"
+
+msgid "Or end the section here: the stories below move into a new section."
+msgstr "Կամ ավարտիր բաժինն այստեղ․ ներքևի նյութերը կտեղափոխվեն նոր բաժին։"
+
+msgid "OTA channel"
+msgstr "OTA ալիք"
+
+msgid "OTA status: ..."
+msgstr "OTA կարգավիճակ՝ ..."
+
+msgid "OTA status: Available!"
+msgstr "OTA կարգավիճակ՝ հասանելի է։"
+
+msgid "OTA status: Error fetching update"
+msgstr "OTA կարգավիճակ՝ թարմացումը բեռնելիս սխալ է տեղի ունեցել"
+
+msgid "OTA status: None available"
+msgstr "OTA կարգավիճակ՝ թարմացում չկա"
+
+msgid "Other coverage"
+msgstr "Այլ լուսաբանում"
+
+msgid "Outlets"
+msgstr "Լրատվամիջոցներ"
+
+msgctxt "News outlets tab"
+msgid "Outlets"
+msgstr "Լրատվամիջոցներ"
+
+msgid "Padded container"
+msgstr "Ներքին լուսանցքով տարա"
+
+msgid "Paint a color to add it here."
+msgstr "Ներկիր որևէ գույն՝ այստեղ ավելացնելու համար։"
+
+msgid "Pause transfer"
+msgstr "Դադարեցնել փոխանցումը"
+
+msgid "Paused while transferring {activeName}"
+msgstr "Դադարեցված է {activeName}-ի փոխանցման ընթացքում"
+
+msgid "People followed by @{0}"
+msgstr "Մարդիկ, որոնց հետևում է @{0}-ը"
+
+msgid "People following @{0}"
+msgstr "Մարդիկ, որոնք հետևում են @{0}-ին"
+
+msgid "Person toggle"
+msgstr "Անձի ընտրության փոխարկիչ"
+
+msgid "Pet your companion"
+msgstr "Շոյիր ուղեկցիդ"
+
+msgid "Photo {position} of {total}"
+msgstr "Լուսանկար {position}՝ {total}-ից"
+
+msgid "Photos: {title}"
+msgstr "Լուսանկարներ՝ {title}"
+
+msgid "Pick a color from the canvas"
+msgstr "Ընտրիր գույն նկարչական դաշտից"
+
+msgid "Pick nothing for every topic."
+msgstr "Ոչինչ մի ընտրիր՝ բոլոր թեմաները ներառելու համար։"
+
+msgid "Pick nothing for news from everywhere."
+msgstr "Ոչինչ մի ընտրիր՝ ամենուրեքից նորություններ ստանալու համար։"
+
+msgid "Pick nothing for the whole country."
+msgstr "Ոչինչ մի ընտրիր՝ ամբողջ երկիրը ներառելու համար։"
+
+msgid "Pin {title} here"
+msgstr "Այստեղ ամրացնել {title}"
+
+msgid "Pins this automatic story at the selected position"
+msgstr "Ամրացնում է ավտոմատ ընտրված նյութը նշված դիրքում"
+
+msgid "Pixel drawing canvas"
+msgstr "Պիքսելային նկարչական դաշտ"
+
+msgid "Places in {name}"
+msgstr "Վայրեր {name}-ում"
+
+msgid "Play {0}"
+msgstr "Նվագարկել {0}"
+
+msgid "Play from {start}"
+msgstr "Նվագարկել {start} պահից"
+
+msgid "Play the video from {time}"
+msgstr "Նվագարկել տեսանյութը {time} պահից"
+
+msgid "Plays a happy reaction"
+msgstr "Նվագարկում է ուրախ արձագանք"
+
+msgid "Plays or pauses the GIF"
+msgstr "Նվագարկում կամ դադարեցնում է GIF-ը"
+
+msgid "Plays or pauses the video"
+msgstr "Նվագարկում կամ դադարեցնում է տեսանյութը"
+
+msgid "Plays the GIF"
+msgstr "Նվագարկում է GIF-ը"
+
+msgid "Plays the video"
+msgstr "Նվագարկում է տեսանյութը"
+
+msgid "Plays the video from the point you tap"
+msgstr "Նվագարկում է տեսանյութը սեղմած պահից"
+
+msgid "Plays the video from there"
+msgstr "Նվագարկում է տեսանյութն այդ պահից"
+
+msgid "Please add any content warning labels that are applicable for the media you are posting."
+msgstr "Ավելացրու հրապարակվող մեդիային համապատասխան բովանդակության զգուշացումները։"
+
+msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
+msgstr "Սեղմիր հենց նոր ուղարկված նամակի հղումը՝ նոր էլ․ փոստիդ հասցեն հաստատելու համար։ Սա կարևոր քայլ է Bluesky-ի բոլոր գործառույթներից օգտվելը շարունակելու համար։"
+
+msgid "Please go back, or activate this element to return to the start of the active content."
+msgstr "Վերադարձիր կամ ակտիվացրու այս տարրը՝ ակտիվ բովանդակության սկզբին անցնելու համար։"
+
+msgid "Please provide any additional details you feel moderators may need in order to properly assess your Age Assurance status."
+msgstr "Տրամադրիր լրացուցիչ մանրամասներ, որոնք անհրաժեշտ կարող են լինել վերահսկող մասնագետներին՝ տարիքիդ հաստատման կարգավիճակը ճիշտ գնահատելու համար։"
+
+msgid "Portrait frame"
+msgstr "Ուղղահայաց շրջանակ"
+
+msgid "Post by {authorName}"
+msgstr "Հրապարակման հեղինակ՝ {authorName}"
+
+msgid "Post by @{0}"
+msgstr "Հրապարակում @{0}-ից"
+
+msgid "Post by @{0} on Bluesky"
+msgstr "@{0}-ի հրապարակումը Bluesky-ում"
+
+msgid "Post it to Bluesky or share anywhere."
+msgstr "Հրապարակիր Bluesky-ում կամ կիսվիր ցանկացած վայրում։"
+
+msgid "Post to Bluesky"
+msgstr "Հրապարակել Bluesky-ում"
+
+msgid "Posts by the people in {chosen}"
+msgstr "{chosen}-ում ներառված մարդկանց հրապարակումները"
+
+msgid "Posts from {chosen}"
+msgstr "Հրապարակումներ {chosen}-ից"
+
+msgid "Powered by {0}"
+msgstr "Աշխատում է {0}-ի միջոցով"
+
+msgid "Preset colors"
+msgstr "Նախադրված գույներ"
+
+msgid "Presets"
+msgstr "Նախադրված տարբերակներ"
+
+msgid "Press to view followers of this account that you also follow"
+msgstr "Սեղմիր՝ այս հաշվի այն հետևորդներին դիտելու համար, որոնց դու ևս հետևում ես"
+
+msgid "Pressed {pressCount} times"
+msgstr "Սեղմվել է {pressCount} անգամ"
+
+msgid "Preview – this is how readers see the page."
+msgstr "Նախադիտում․ ընթերցողներն էջն այսպես են տեսնում։"
+
+msgid "Preview – this is how readers will see the page once you publish."
+msgstr "Նախադիտում․ հրապարակումից հետո ընթերցողներն էջն այսպես կտեսնեն։"
+
+msgid "Preview the front page as readers will see it"
+msgstr "Նախադիտել գլխավոր էջն ընթերցողների տեսանկյունից"
+
+msgid "Previous appeal approved"
+msgstr "Նախորդ բողոքարկումը բավարարվել է"
+
+msgid "Previous appeal denied"
+msgstr "Նախորդ բողոքարկումը մերժվել է"
+
+msgid "Previous appeal resolved"
+msgstr "Նախորդ բողոքարկումը քննվել է"
+
+msgid "profile"
+msgstr "անձնական էջ"
+
+msgid "Provinces of the Netherlands"
+msgstr "Նիդերլանդների նահանգներ"
+
+msgid "Psst! You can edit who can interact with this post."
+msgstr "Կարող ես փոխել՝ ով կարող է փոխգործակցել այս հրապարակման հետ։"
+
+msgid "Public, sharable lists of users to mute or block in bulk."
+msgstr "Հանրային, համօգտագործելի օգտատերերի ցանկեր՝ միանգամից լռեցնելու կամ արգելափակելու համար։"
+
+msgid "publication"
+msgstr "հրատարակություն"
+
+msgid "Publication by {authorName}"
+msgstr "Հրատարակության հեղինակ՝ {authorName}"
+
+msgid "React with {emoji}"
+msgstr "Արձագանքել {emoji}-ով"
+
+msgctxt "english-only-resource"
+msgid "Read about how to use advanced search filters"
+msgstr "Կարդալ ընդլայնված որոնման զտիչների օգտագործման մասին"
+
+msgid "Real conversations."
+msgstr "Իրական զրույցներ։"
+
+msgid "Real people."
+msgstr "Իրական մարդիկ։"
+
+msgid "Recommended by <0>{name}</0>"
+msgstr "Առաջարկել է <0>{name}</0>-ը"
+
+msgid "Recommended by <0>{name}</0> +{others}"
+msgstr "Առաջարկել են <0>{name}</0>-ը և ևս {others} օգտատեր"
+
+msgid "Reddish"
+msgstr "Կարմրավուն"
+
+msgid "Remove {0} from the front page"
+msgstr "Հեռացնել {0}-ը գլխավոր էջից"
+
+msgid "Remove {displayName} from group chat"
+msgstr "Հեռացնել {displayName}-ին խմբային զրույցից"
+
+msgid "Remove {displayName} from Starter Pack"
+msgstr "Հեռացնել {displayName}-ին մեկնարկային հավաքածուից"
+
+msgid "Remove {name}"
+msgstr "Հեռացնել {name}"
+
+msgid "Remove first"
+msgstr "Հեռացնել առաջինը"
+
+msgid "Remove first card"
+msgstr "Հեռացնել առաջին քարտը"
+
+msgid "Remove last"
+msgstr "Հեռացնել վերջինը"
+
+msgid "Remove last card"
+msgstr "Հեռացնել վերջին քարտը"
+
+msgid "Reorder {0}"
+msgstr "Փոխել {0}-ի հերթականությունը"
+
+msgid "replied to <0>{subject}</0>: {previewNode}"
+msgstr "պատասխանել է <0>{subject}</0>-ին՝ {previewNode}"
+
+msgid "Replied-to message from {senderName}, tap to scroll to it"
+msgstr "{senderName}-ի պատասխան ստացած հաղորդագրությունը․ սեղմիր դրան անցնելու համար"
+
+msgid "Reply to {handle}"
+msgstr "Պատասխանել {handle}-ին"
+
+msgid "Reply to {parentName}"
+msgstr "Պատասխանել {parentName}-ին"
+
+msgid "Report {label}"
+msgstr "Բողոք ներկայացնել {label}-ի վերաբերյալ"
+
+msgid "Resend code in <0>00:{0}</0>"
+msgstr "Կրկին ուղարկել կոդը <0>00:{0}</0> հետո"
+
+msgid "Reset activity subscription nudge"
+msgstr "Վերակայել ակտիվության բաժանորդագրության հուշումը"
+
+msgid "Reset onboarding state"
+msgstr "Վերակայել սկզբնական կարգավորման վիճակը"
+
+msgid "Restore the {defaultChannel} deployment"
+msgstr "Վերականգնել {defaultChannel} տեղակայումը"
+
+msgid "Retries the last action, which errored out"
+msgstr "Կրկին փորձում է վերջին ձախողված գործողությունը"
+
+msgid "Return to the canvas without drawing"
+msgstr "Վերադառնալ նկարչական դաշտ՝ առանց նկարելու"
+
+msgid "Reveal last"
+msgstr "Ցուցադրել վերջինը"
+
+msgid "Reveal the last card"
+msgstr "Ցուցադրել վերջին քարտը"
+
+msgid "Reverse"
+msgstr "Շրջել"
+
+msgid "Scheduled end: {0}"
+msgstr "Նախատեսված ավարտը՝ {0}"
+
+msgid "Search for \"{interestsDisplayName}\""
+msgstr "Որոնել «{interestsDisplayName}»"
+
+msgid "Search for \"{interestsDisplayName}\" (active)"
+msgstr "Որոնել «{interestsDisplayName}» (ակտիվ)"
+
+msgid "Section length: drag down for more spots, up for fewer"
+msgstr "Բաժնի երկարությունը․ քաշիր ներքև՝ ավելացնելու, վերև՝ կրճատելու համար"
+
+msgid "See {0} posts"
+msgstr "Դիտել {0} հրապարակումները"
+
+msgid "See {0} posts by user"
+msgstr "Դիտել օգտատիրոջ {0} հրապարակումները"
+
+msgid "See {tag} posts"
+msgstr "Դիտել {tag} պիտակով հրապարակումները"
+
+msgid "See {tag} posts by user"
+msgstr "Դիտել օգտատիրոջ {tag} պիտակով հրապարակումները"
+
+msgid "See #{tag} posts"
+msgstr "Դիտել #{tag} պիտակով հրապարակումները"
+
+msgid "See #{tag} posts by user"
+msgstr "Դիտել օգտատիրոջ #{tag} պիտակով հրապարակումները"
+
+msgid "See the coverage of and reactions to this story"
+msgstr "Դիտել այս նյութի լուսաբանումն ու արձագանքները"
+
+msgid "See this story in the Atmosphere"
+msgstr "Դիտել այս նյութը Atmosphere-ում"
+
+msgid "Seek slider. Use the arrow keys to seek forwards and backwards, and space to play/pause"
+msgstr "Նվագարկման սահիչ։ Օգտագործիր սլաքների ստեղները՝ առաջ ու հետ անցնելու, բացատի ստեղնը՝ նվագարկելու կամ դադարեցնելու համար"
+
+msgid "Select \"{interestsDisplayName}\" category"
+msgstr "Ընտրել «{interestsDisplayName}» կատեգորիան"
+
+msgid "Select chat \"{name}\""
+msgstr "Ընտրել «{name}» զրույցը"
+
+msgid "Select filter type (currently: {0})"
+msgstr "Ընտրել զտիչի տեսակը (այժմ՝ {0})"
+
+msgid "Select GIF \"{0}\""
+msgstr "Ընտրել «{0}» GIF-ը"
+
+msgid "Select the {emojiName} emoji as your avatar"
+msgstr "Ընտրիր {emojiName} էմոջին որպես անձնական պատկեր"
+
+msgid "Selected post: {summary}"
+msgstr "Ընտրված հրապարակում՝ {summary}"
+
+msgid "Selects this animal"
+msgstr "Ընտրում է այս կենդանուն"
+
+msgid "Selects this breed"
+msgstr "Ընտրում է այս ցեղատեսակը"
+
+msgid "Selects this coat color"
+msgstr "Ընտրում է մորթու այս գույնը"
+
+msgid "Send post to {name}"
+msgstr "Ուղարկել հրապարակումը {name}-ին"
+
+msgid "Send report to {title}"
+msgstr "Ուղարկել բողոքը {title}-ին"
+
+msgid "Sent at {0}"
+msgstr "Ուղարկվել է {0}"
+
+msgid "Sent to our phone number verification provider Plivo"
+msgstr "Ուղարկվում է հեռախոսահամարների հաստատման մեր մատակարար Plivo-ին"
+
+msgid "Set {createdAt}"
+msgstr "Սահմանվել է {createdAt}"
+
+msgid "Set {date}"
+msgstr "Սահմանվել է {date}"
+
+msgid "Set app icon to {0}"
+msgstr "Սահմանել հավելվածի {0} պատկերակը"
+
+msgid "Several feeds together in one card"
+msgstr "Մի քանի լրահոս միասին՝ մեկ քարտում"
+
+msgid "Share “{0}” in a post"
+msgstr "Կիսվել «{0}»-ով հրապարակման մեջ"
+
+msgid "Share this Starter Pack and help people join your community on Bluesky."
+msgstr "Կիսվիր այս մեկնարկային հավաքածուով և օգնիր մարդկանց միանալ քո համայնքին Bluesky-ում։"
+
+msgid "Share to {label}"
+msgstr "Կիսվել {label}-ում"
+
+msgid "Shared Preferences Tester"
+msgstr "Ընդհանուր նախընտրությունների ստուգիչ"
+
+msgid "Show {0} more record types"
+msgstr "Ցուցադրել ևս {0} գրառման տեսակ"
+
+msgid "Show all {0} reporters"
+msgstr "Ցուցադրել բոլոր {0} լրագրողներին"
+
+msgid "Show fewer reporters"
+msgstr "Ցուցադրել ավելի քիչ լրագրողներ"
+
+msgid "Show item {0} of {count}"
+msgstr "Ցուցադրել տարր {0}՝ {count}-ից"
+
+msgid "Show only {0}"
+msgstr "Ցուցադրել միայն {0}"
+
+msgid "Show only {name}"
+msgstr "Ցուցադրել միայն {name}"
+
+msgid "Show or hide the intro card"
+msgstr "Ցուցադրել կամ թաքցնել ներածական քարտը"
+
+msgid "Show service address for {name}"
+msgstr "Ցուցադրել {name}-ի ծառայության հասցեն"
+
+msgid "Show the outlets of {title}"
+msgstr "Ցուցադրել {title}-ի լրատվամիջոցները"
+
+msgid "Show the rest of the coverage of this story"
+msgstr "Ցուցադրել այս նյութի մնացած լուսաբանումը"
+
+msgid "Show this comment now"
+msgstr "Ցուցադրել այս մեկնաբանությունը հիմա"
+
+msgid "Show this moment's comments now"
+msgstr "Ցուցադրել այս պահի մեկնաբանությունները հիմա"
+
+msgid "Showing the first {0} of {1} comments."
+msgstr "Ցուցադրվում են առաջին {0} մեկնաբանությունները՝ {1}-ից։"
+
+msgid "Shows {0} apps"
+msgstr "Ցուցադրում է {0} հավելված"
+
+msgid "Shows its posts to pick from"
+msgstr "Ցուցադրում է ընտրության համար նախատեսված հրապարակումները"
+
+msgid "Shows only this interest’s posts in the feed"
+msgstr "Լրահոսում ցուցադրում է միայն այս հետաքրքրության հրապարակումները"
+
+msgid "Shows posts from all your interests again"
+msgstr "Կրկին ցուցադրում է բոլոր հետաքրքրություններիդ հրապարակումները"
+
+msgid "Sign in as {0}"
+msgstr "Մուտք գործել որպես {0}"
+
+msgid "slide"
+msgstr "սլայդ"
+
+msgid "Slot size: {0}"
+msgstr "Տեղի չափը՝ {0}"
+
+msgid "Small"
+msgstr "Փոքր"
+
+msgid "Small card"
+msgstr "Փոքր քարտ"
+
+msgid "Snippet"
+msgstr "Հատված"
+
+msgid "Snoozes the reminder"
+msgstr "Հետաձգում է հիշեցումը"
+
+msgid "So many thoughts, you should post one"
+msgstr "Այնքա՜ն մտքեր կան։ Հրապարակիր դրանցից մեկը։"
+
+msgid "Someone reacted {0}"
+msgstr "Ինչ-որ մեկն արձագանքել է {0}"
+
+msgid "Someone reacted {0} to {target}"
+msgstr "Ինչ-որ մեկը {target}-ին արձագանքել է {0}"
+
+msgid "Split into a new section here"
+msgstr "Այստեղ բաժանել նոր բաժնի"
+
+msgid "Split into new section"
+msgstr "Բաժանել նոր բաժնի"
+
+msgid "Spot {spot} – empty"
+msgstr "Տեղ {spot} – դատարկ"
+
+msgid "Spots:"
+msgstr "Տեղեր՝"
+
+msgid "Spots: {label}"
+msgstr "Տեղեր՝ {label}"
+
+msgid "Spots: {label}. Fixed, or infinite for the last section"
+msgstr "Տեղեր՝ {label}։ Հաստատուն քանակով կամ անսահման՝ վերջին բաժնի համար"
+
+msgid "Square frame"
+msgstr "Քառակուսի շրջանակ"
+
+msgid "Start chat with {displayName}"
+msgstr "Սկսել զրույց {displayName}-ի հետ"
+
+msgid "Starter Pack “{0}”"
+msgstr "«{0}» մեկնարկային հավաքածու"
+
+msgid "Starter Pack “{name}”"
+msgstr "«{name}» մեկնարկային հավաքածու"
+
+msgid "Starter Pack “{starterPackName}”"
+msgstr "«{starterPackName}» մեկնարկային հավաքածու"
+
+msgid "Starter Pack by {0}"
+msgstr "Մեկնարկային հավաքածուի հեղինակ՝ {0}"
+
+msgid "Starter Pack by @{0}"
+msgstr "Մեկնարկային հավաքածուի հեղինակ՝ @{0}"
+
+msgid "Starter pack display: {0}"
+msgstr "Մեկնարկային հավաքածուի ցուցադրում՝ {0}"
+
+msgid "Status by {name}"
+msgstr "Կարգավիճակ՝ ըստ {name}-ի"
+
+msgid "Stored as part of a secure code for matching with others"
+msgstr "Պահպանվում է անվտանգ կոդի մաս կազմելով՝ մյուսների հետ համադրման համար"
+
+msgid "Stories – posts, feeds and starter packs in the grid"
+msgstr "Նյութեր՝ հրապարակումներ, լրահոսեր և մեկնարկային հավաքածուներ ցանցում"
+
+msgid "Stories in every language show, as set for the rest of the app."
+msgstr "Ցուցադրվում են բոլոր լեզուներով նյութերը՝ ըստ հավելվածի ընդհանուր կարգավորումների։"
+
+msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
+msgstr "Ուղիղ եթերում ե՞ս Twitch-ում։ Սահմանիր ուղիղ եթերի կարգավիճակդ Bluesky-ում՝ անձնական նկարիդ նշան ավելացնելու համար։ Սեղմելով այն՝ մարդիկ անմիջապես կանցնեն եթերիդ։"
+
+msgid "Stretching cards"
+msgstr "Ընդլայնվող քարտեր"
+
+msgctxt "english-only-resource"
+msgid "Submit your report through the Report non-consensual intimate imagery (NCII) form"
+msgstr "Բողոքդ ուղարկիր առանց համաձայնության տարածված ինտիմ պատկերների (NCII) մասին հաղորդման ձևով"
+
+msgid "Subscribe on {0}"
+msgstr "Բաժանորդագրվել {0}-ում"
+
+msgid "Subscribe to {publicationTitle} on {0}"
+msgstr "Բաժանորդագրվել {publicationTitle}-ին {0}-ում"
+
+msgid "Subscribe to Eurosky+"
+msgstr "Բաժանորդագրվել Eurosky+-ին"
+
+msgid "Sunlight"
+msgstr "Արևի լույս"
+
+msgid "Support for this feature in your country has not been enabled yet! Please check back later."
+msgstr "Այս գործառույթը դեռ հասանելի չէ քո երկրում։ Ստուգիր ավելի ուշ։"
+
+msgid "Support on {0}"
+msgstr "Աջակցել {0}-ում"
+
+msgctxt "Creator support button, e.g. Support on Ko-fi"
+msgid "Support on {0}"
+msgstr "Աջակցել {0}-ում"
+
+msgid "Switch channel"
+msgstr "Փոխել ալիքը"
+
+msgid "Switch newsroom"
+msgstr "Փոխել լրատվական խմբագրությունը"
+
+msgid "Switch OTA channel"
+msgstr "Փոխել OTA ալիքը"
+
+msgid "Switch to {name} until it’s back? The app will restart."
+msgstr "Ժամանակավորապես անցնե՞լ {name}-ին մինչև ծառայության վերականգնումը։ Հավելվածը կվերագործարկվի։"
+
+msgid "Take the conversation private."
+msgstr "Շարունակիր զրույցը մասնավոր կերպով։"
+
+msgid "Tall"
+msgstr "Բարձր"
+
+msgid "Tall / short"
+msgstr "Բարձր / ցածր"
+
+msgid "Tall card"
+msgstr "Բարձր քարտ"
+
+msgid "Tap to remove your {0} reaction"
+msgstr "Սեղմիր՝ {0} արձագանքդ հեռացնելու համար"
+
+msgid "Tap to show {0} reactions"
+msgstr "Սեղմիր՝ {0} արձագանքները ցուցադրելու համար"
+
+msgid "Tapped {count} times"
+msgstr "Սեղմվել է {count} անգամ"
+
+msgid "Task complete - 10 follows!"
+msgstr "Առաջադրանքն ավարտված է՝ հետևում ես 10 հաշվի։"
+
+msgid "Task complete - 10 likes!"
+msgstr "Առաջադրանքն ավարտված է՝ 10 հավանում։"
+
+msgid "Teach our algorithm what you like"
+msgstr "Սովորեցրու մեր ալգորիթմին՝ ինչ ես հավանում"
+
+msgid "Team"
+msgstr "Թիմ"
+
+msgid "Text: “{text}”"
+msgstr "Տեքստ՝ «{text}»"
+
+msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
+msgstr "Շնորհակալություն Bluesky-ի անվտանգությանը նպաստելու համար։ Այս հրապարակումը խախտել է մեր <0>համայնքի կանոնները</0>։"
+
+msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgstr "Շնորհակալություն Bluesky-ի անվտանգությանը նպաստելու համար։ Քննել ենք բողոքդ և գործողություն կատարել։ Կարդա մեր <0>համայնքի կանոնները</0>։"
+
+msgid "The account you reported has been restored after another review. You can mute or block it if you’d rather not see its content. Read our <0>Community Guidelines</0>."
+msgstr "Քո բողոքարկած հաշիվը կրկնակի քննությունից հետո վերականգնվել է։ Կարող ես լռեցնել կամ արգելափակել այն, եթե չես ցանկանում տեսնել դրա բովանդակությունը։ Կարդա մեր <0>համայնքի կանոնները</0>։"
+
+msgid "The Atmosphere is an open network of connected apps. Bluesky is one of them, so you’re already part of it!"
+msgstr "Atmosphere-ը փոխկապակցված հավելվածների բաց ցանց է։ Bluesky-ն դրանցից մեկն է, ուստի դու արդեն դրա մասն ես։"
+
+msgid "The Bluesky web application"
+msgstr "Bluesky-ի վեբ հավելվածը"
+
+msgid "The content you reported has been restored after another review. If you’d rather not see it, you can mute or block the account. Read our <0>Community Guidelines</0>."
+msgstr "Քո բողոքարկած բովանդակությունը կրկնակի քննությունից հետո վերականգնվել է։ Եթե չես ցանկանում տեսնել այն, կարող ես լռեցնել կամ արգելափակել հաշիվը։ Կարդա մեր <0>համայնքի կանոնները</0>։"
+
+msgid "The Discover feed now knows what you like"
+msgstr "«Բացահայտել» լրահոսն այժմ գիտի՝ ինչ ես հավանում"
+
+msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
+msgstr "Հավելվածում օգտագործման փորձն ավելի լավ է։ Ներբեռնիր Bluesky-ն և շարունակիր այնտեղից, որտեղ կանգ ես առել։"
+
+msgid "The feed's card, with its two latest posts, goes in the spot."
+msgstr "Տեղում դրվում է լրահոսի քարտը՝ վերջին երկու հրապարակումներով։"
+
+msgid "The following services are enabled for your account: {allowedServices}"
+msgstr "Հաշվիդ համար միացված են հետևյալ ծառայությունները՝ {allowedServices}"
+
+msgid "The laws in your region require you to verify you're an adult to access certain features. Tap to learn more."
+msgstr "Քո տարածաշրջանի օրենքները պահանջում են հաստատել չափահաս լինելդ՝ որոշ գործառույթներից օգտվելու համար։ Սեղմիր ավելին իմանալու համար։"
+
+msgid "The News tab opens on your default interest. Star another to make it the default."
+msgstr "Նորությունների ներդիրը բացվում է լռելյայն հետաքրքրությամբ։ Աստղանշիր մեկ ուրիշը՝ այն լռելյայն դարձնելու համար։"
+
+msgid "The outlets could not be loaded."
+msgstr "Չհաջողվեց բեռնել լրատվամիջոցները։"
+
+msgid "The outlets with the most stories right now"
+msgstr "Այս պահին ամենաշատ նյութեր ունեցող լրատվամիջոցները"
+
+msgid "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
+msgstr "Հրապարակման հեղինակը նշել է, որ այն գրված է {suggestedLanguageName} լեզվով։ Ցանկանո՞ւմ ես պատասխանել <0>{suggestedLanguageName}</0> լեզվով։"
+
+msgid "The registered service endpoint doesn’t match this URL."
+msgstr "Ծառայության գրանցված վերջնակետը չի համապատասխանում այս հասցեին։"
+
+msgid "The server appears to be experiencing issues. Please try again in a few moments."
+msgstr "Կարծես սերվերում խնդիրներ են առաջացել։ Կրկին փորձիր քիչ անց։"
+
+msgid "The Starter Pack that you are trying to view is invalid. You may delete this Starter Pack instead."
+msgstr "Մեկնարկային հավաքածուն, որը փորձում ես դիտել, անվավեր է։ Փոխարենը կարող ես ջնջել այն։"
+
+msgid "The starter pack's people, or its latest posts, go in the spot."
+msgstr "Տեղում ներառվում են մեկնարկային հավաքածուի մարդիկ կամ վերջին հրապարակումները։"
+
+msgid "The subject of the context menu"
+msgstr "Համատեքստային ընտրացանկի առարկան"
+
+msgid "The support form has been moved. If you need help, please <0/> or visit {HELP_DESK_URL} to get in touch with us."
+msgstr "Աջակցության ձևը տեղափոխվել է։ Եթե օգնության կարիք ունես, խնդրում ենք <0/> կամ այցելիր {HELP_DESK_URL}՝ մեզ հետ կապ հաստատելու համար։"
+
+msgid "The Terms of Service have been moved to"
+msgstr "Օգտագործման պայմանները տեղափոխվել են"
+
+msgid "The two lines above should touch."
+msgstr "Վերևի երկու գծերը պետք է հպվեն։"
+
+msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
+msgstr "Bluesky-ում նոր օգտատերերի մեծ հոսք կա։ Հաշիվդ կակտիվացնենք հնարավորինս շուտ։"
+
+msgid "These accounts match your topics. Tap to remove any you do not want."
+msgstr "Այս հաշիվները համապատասխանում են թեմաներիդ։ Սեղմիր՝ հեռացնելու նրանց, որոնց չես ցանկանում հետևել։"
+
+msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
+msgstr "Այս հավելվածները հիմնված են AT Protocol ընդհանուր տեխնոլոգիայի վրա, որը թույլ է տալիս նրանց աշխատել միասին։ Ինքությունդ, կապերդ և բովանդակությունդ մեկ հարթակում փակելու փոխարեն Atmosphere-ը հնարավորություն է տալիս ընտրելու՝ որտեղ և ինչպես կապ հաստատել։"
+
+msgid "This {screenDescription} has been flagged:"
+msgstr "Այս {screenDescription}-ը նշվել է՝"
+
+msgid "This app is receiving updates from <0>{0}</0>."
+msgstr "Այս հավելվածը թարմացումներ է ստանում <0>{0}</0>-ից։"
+
+msgid "This app is running a deployment of <0>{currentChannel}</0>. Restore the {defaultChannel} deployment to get back to a standard build."
+msgstr "Այս հավելվածն օգտագործում է <0>{currentChannel}</0> տեղակայումը։ Վերականգնիր {defaultChannel} տեղակայումը՝ ստանդարտ տարբերակին վերադառնալու համար։"
+
+msgid "This appeal will be sent to <0>{sourceName}</0>."
+msgstr "Այս բողոքարկումը կուղարկվի <0>{sourceName}</0>-ին։"
+
+msgid "This CDN didn’t return a test image."
+msgstr "Այս CDN-ը փորձնական պատկեր չի վերադարձրել։"
+
+msgid "This controls app shortcuts only. Standard keyboard behavior in forms, menus, and dialogs remains available."
+msgstr "Սա կառավարում է միայն հավելվածի արագ հրամանները։ Ձևերում, ընտրացանկերում և պատուհաններում ստեղնաշարի ստանդարտ վարքագիծը մնում է հասանելի։"
+
+msgid "This deletes your saved topics and sources from your account. You can set up the feed again anytime."
+msgstr "Սա հաշվիցդ ջնջում է պահպանված թեմաներն ու աղբյուրները։ Ցանկացած պահի կարող ես կրկին կարգավորել լրահոսը։"
+
+msgid "This feature is in beta. You can read more about repository exports in <0>this blogpost</0>."
+msgstr "Այս գործառույթը փորձնական փուլում է։ Տվյալների պահոցի արտահանման մասին ավելին կարող ես կարդալ <0>այս հոդվածում</0>։"
+
+msgid "This front page changed in another editor. Reload the published version before editing again."
+msgstr "Այս գլխավոր էջը փոփոխվել է այլ խմբագրիչում։ Կրկին բեռնիր հրապարակված տարբերակը նախքան խմբագրելը։"
+
+msgid "This group is locked by a moderation action on the owner"
+msgstr "Խումբը կողպված է սեփականատիրոջ նկատմամբ վերահսկման գործողության պատճառով"
+
+msgid "This labeler hasn't declared what labels it publishes, and may not be active."
+msgstr "Այս նշագրող ծառայությունը չի հայտնել, թե ինչ նշումներ է հրապարակում, և կարող է ակտիվ չլինել։"
+
+msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
+msgstr "<0>{0}</0>-ի ստեղծած այս ցանկի անունը կամ նկարագրությունը կարող է խախտել Bluesky-ի համայնքի կանոնները։"
+
+msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
+msgstr "Քո ստեղծած այս ցանկի անունը կամ նկարագրությունը կարող է խախտել Bluesky-ի համայնքի կանոնները։"
+
+msgid "This moderation service is unavailable. See below for more details. If this issue persists, contact us."
+msgstr "Վերահսկման այս ծառայությունն անհասանելի է։ Մանրամասները տես ստորև։ Եթե խնդիրը շարունակվի, կապ հաստատիր մեզ հետ։"
+
+msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
+msgstr "Նշվում է, որ այս հրապարակումը ստեղծվել է <0>{0}</0>-ին, սակայն Bluesky-ն այն առաջին անգամ տեսել է <1>{1}</1>-ին։"
+
+msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
+msgstr "Այս հրապարակման պատասխանների սահմանափակման տեսակն անհայտ է։ Հնարավոր է՝ հավելվածդ հնացած է։"
+
+msgid "This reply will be sorted into a hidden section at the bottom of your thread and will mute notifications for subsequent replies - both for yourself and others."
+msgstr "Այս պատասխանը կհայտնվի հրապարակումներիդ շարքի ներքևի թաքնված բաժնում, և հետագա պատասխանների ծանուցումները կլռեցվեն ինչպես քեզ, այնպես էլ մյուսների համար։"
+
+msgid "This service is not supported while the Live feature is in beta. Allowed services: {formatted}."
+msgstr "Այս ծառայությունը չի աջակցվում ուղիղ եթերի գործառույթի փորձնական փուլում։ Թույլատրված ծառայություններ՝ {formatted}։"
+
+msgid "This service isn’t configured as a compatible content service."
+msgstr "Այս ծառայությունը կարգավորված չէ որպես համատեղելի բովանդակության ծառայություն։"
+
+msgid "This should create a domain record at:"
+msgstr "Սա պետք է ստեղծի տիրույթի գրառում հետևյալ հասցեում՝"
+
+msgid "This story in the Atmosphere"
+msgstr "Այս նյութը Atmosphere-ում"
+
+msgid "This URL doesn’t publish valid matching identity information."
+msgstr "Այս հասցեում նույնականացման վավեր համապատասխան տեղեկություններ չեն հրապարակվում։"
+
+msgid "This video can’t be played on your device. Your browser or system may be missing the required video codecs (H.264/AAC)."
+msgstr "Այս տեսանյութը հնարավոր չէ նվագարկել սարքումդ։ Դիտարկիչում կամ համակարգում կարող են բացակայել անհրաժեշտ տեսանյութային կոդեկները (H.264/AAC)։"
+
+msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
+msgstr "Դիտումների այս հաշվիչը գնահատում է, թե քանի անգամ է հրապարակումդ դիտվել Bluesky-ի հավելվածներում։ Միայն դու կարող ես տեսնել այս թիվը։"
+
+msgid "Toggle intro"
+msgstr "Միացնել կամ անջատել ներածությունը"
+
+msgid "Toggle tall content"
+msgstr "Փոխարկել բարձր բովանդակությունը"
+
+msgid "Toggle tallest card"
+msgstr "Փոխարկել ամենաբարձր քարտը"
+
+msgid "Toggle whether this source appears in your news feed"
+msgstr "Փոխարկել այս աղբյուրի ցուցադրումը նորություններիդ լրահոսում"
+
+msgid "Trending on Bluesky"
+msgstr "Տարածված Bluesky-ում"
+
+msgid "Trending topics are based on what people are talking about on the network. Topic titles and descriptions are generated with AI."
+msgstr "Տարածված թեմաները հիմնված են ցանցում մարդկանց քննարկումների վրա։ Թեմաների վերնագրերն ու նկարագրությունները ստեղծվում են արհեստական բանականությամբ։"
+
+msgid "Try arranging the front page. Changes won’t be saved."
+msgstr "Փորձիր դասավորել գլխավոր էջը։ Փոփոխությունները չեն պահպանվի։"
+
+msgid "Try Mu’s For You feed"
+msgstr "Փորձիր Mu-ի «Քեզ համար» լրահոսը"
+
+msgid "Twilight"
+msgstr "Մթնշաղ"
+
+msgid "Type a number and leave the box to resize the section"
+msgstr "Մուտքագրիր թիվ և դուրս եկ դաշտից՝ բաժնի չափը փոխելու համար"
+
+msgid "Unapply Pull Request"
+msgstr "Հետարկել փոփոխությունների հարցման կիրառումը"
+
+msgid "Unapply Pull Request {currentChannel}"
+msgstr "Հետարկել {currentChannel} փոփոխությունների հարցման կիրառումը"
+
+msgid "Unlike, {likesLabel}"
+msgstr "Հեռացնել հավանումը, {likesLabel}"
+
+msgid "Unmute {0}"
+msgstr "Չեղարկել {0}-ի լռեցումը"
+
+msgid "Unsnooze email reminder"
+msgstr "Վերականգնել էլ․ փոստի հիշեցումը"
+
+msgid "Untitled carousel"
+msgstr "Անվերնագիր քարուսել"
+
+msgid "Untitled section"
+msgstr "Անվերնագիր բաժին"
+
+msgid "Update {0} in Lists"
+msgstr "Թարմացնել {0}-ը ցանկերում"
+
+msgid "Update to {domain}"
+msgstr "Թարմացնել՝ {domain}"
+
+msgid "Use another compatible content service"
+msgstr "Օգտագործել այլ համատեղելի բովանդակության ծառայություն"
+
+msgid "Use another compatible image CDN"
+msgstr "Օգտագործել պատկերների այլ համատեղելի CDN"
+
+msgid "Use single keys to navigate and interact with posts on the web."
+msgstr "Օգտագործիր առանձին ստեղներ՝ վեբում հրապարակումներով տեղաշարժվելու և փոխգործակցելու համար։"
+
+msgid "Use the player controls to pause or seek"
+msgstr "Օգտագործիր նվագարկիչի կոճակները՝ դադարեցնելու կամ այլ պահի անցնելու համար"
+
+msgid "User Blocked by \"{0}\""
+msgstr "Օգտատերն արգելափակված է «{0}» ցանկի միջոցով"
+
+msgid "User list by {0}"
+msgstr "Օգտատերերի ցանկի հեղինակ՝ {0}"
+
+msgid "User List by {0}"
+msgstr "Օգտատերերի ցանկի հեղինակ՝ {0}"
+
+msgid "users followed by <0>@{0}</0>"
+msgstr "օգտատերեր, որոնց հետևում է <0>@{0}</0>-ը"
+
+msgid "users following <0>@{0}</0>"
+msgstr "օգտատերեր, որոնք հետևում են <0>@{0}</0>-ին"
+
+msgid "Utils"
+msgstr "Օժանդակ գործիքներ"
+
+msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
+msgstr "Bluesky-ի հաստատումներն այլ կերպ են աշխատում, քան մյուս հարթակներում։ <0>Իմանալ ավելին։</0>"
+
+msgid "via starter pack <0/> <1>{name}</1>"
+msgstr "<0/> <1>{name}</1> մեկնարկային հավաքածուի միջոցով"
+
+msgid "Video by {authorName}"
+msgstr "Տեսանյութի հեղինակ՝ {authorName}"
+
+msgid "Video by @{0}"
+msgstr "Տեսանյութ @{0}-ից"
+
+msgid "Video from {0}: {text}"
+msgstr "Տեսանյութ {0}-ից՝ {text}"
+
+msgid "Video from {0}. Tap to play or pause the video"
+msgstr "Տեսանյութ {0}-ից։ Սեղմիր նվագարկելու կամ դադարեցնելու համար"
+
+msgid "View {0}'s profile"
+msgstr "Դիտել {0}-ի անձնական էջը"
+
+msgid "View {masthead}’s profile"
+msgstr "Դիտել {masthead}-ի անձնական էջը"
+
+msgid "View {name}’s profile"
+msgstr "Դիտել {name}-ի անձնական էջը"
+
+msgid "View {publicationTitle}"
+msgstr "Դիտել {publicationTitle}"
+
+msgid "View {title} profile"
+msgstr "Դիտել {title}-ի անձնական էջը"
+
+msgid "View debug entry"
+msgstr "Դիտել վրիպազերծման գրառումը"
+
+msgid "View details for {0}"
+msgstr "Դիտել {0}-ի մանրամասները"
+
+msgid "View photos in {0}"
+msgstr "Դիտել {0}-ի լուսանկարները"
+
+msgid "View photos in {title}"
+msgstr "Դիտել {title}-ի լուսանկարները"
+
+msgid "View report details: {subject}"
+msgstr "Դիտել բողոքի մանրամասները՝ {subject}"
+
+msgid "View the labeling service provided by @{0}"
+msgstr "Դիտել @{0}-ի տրամադրած նշագրող ծառայությունը"
+
+msgid "Views video in immersive mode"
+msgstr "Ցուցադրում է տեսանյութն ամբողջական դիտման ռեժիմում"
+
+msgid "Violates Community Guideline: {policyLabel}"
+msgstr "Խախտում է համայնքի կանոնը՝ {policyLabel}"
+
+msgid "Visit {0} on {1}"
+msgstr "Այցելել {0}-ը {1}-ում"
+
+msgid "Visit site on {0}"
+msgstr "Այցելել կայքը {0}-ում"
+
+msgid "Visit the {0} website"
+msgstr "Այցելել {0}-ի կայքը"
+
+msgid "Visit the {name} frontpage"
+msgstr "Այցելել {name}-ի գլխավոր էջը"
+
+msgid "Visit the {name} newsroom"
+msgstr "Այցելել {name}-ի լրատվական խմբագրությունը"
+
+msgid "Visit the {title} website"
+msgstr "Այցելել {title}-ի կայքը"
+
+msgid "We apply the highest privacy standards, and never share or sell your contact information."
+msgstr "Մենք կիրառում ենք գաղտնիության բարձրագույն չափանիշները և երբեք չենք փոխանցում կամ վաճառում կոնտակտային տեղեկություններդ։"
+
+msgid "We could not connect to the service that provides this custom feed. It may be temporarily experiencing issues, or permanently unavailable."
+msgstr "Չհաջողվեց միանալ այս հատուկ լրահոսը տրամադրող ծառայությանը։ Այն կարող է ժամանակավոր խնդիրներ ունենալ կամ վերջնականապես անհասանելի լինել։"
+
+msgid "We delete hashes after matches are made"
+msgstr "Համընկնումները գտնելուց հետո ջնջում ենք հեշերը"
+
+msgid "We don't store your friends' phone numbers or send any messages"
+msgstr "Մենք չենք պահպանում ընկերներիդ հեռախոսահամարները և հաղորդագրություններ չենք ուղարկում"
+
+msgid "We estimate {estimatedTime} until your account is ready."
+msgstr "Ըստ մեր գնահատման՝ հաշիվդ պատրաստ կլինի {estimatedTime} հետո։"
+
+msgid "We never keep plain phone numbers"
+msgstr "Մենք երբեք չենք պահպանում չկոդավորված հեռախոսահամարներ"
+
+msgid "We only suggest follows if both people consent"
+msgstr "Առաջարկում ենք հետևել միայն երկու անձանց համաձայնության դեպքում"
+
+msgid "We ran out of posts from your follows. Here's the latest from <0/>."
+msgstr "Քո հետևած հաշիվների հրապարակումներն ավարտվել են։ Ահա վերջին հրապարակումները <0/>-ից։"
+
+msgid "We reviewed your report and found that this doesn’t break our rules. Read our <0>Community Guidelines</0>."
+msgstr "Քննել ենք բողոքդ և պարզել, որ սա չի խախտում մեր կանոնները։ Կարդա մեր <0>համայնքի կանոնները</0>։"
+
+msgid "We reviewed your report and found that this doesn’t break our rules. You can mute or block the account if you’d rather not see the post. Read our <0>Community Guidelines</0>."
+msgstr "Քննել ենք բողոքդ և պարզել, որ սա չի խախտում մեր կանոնները։ Եթե չես ցանկանում տեսնել հրապարակումը, կարող ես լռեցնել կամ արգելափակել հաշիվը։ Կարդա մեր <0>համայնքի կանոնները</0>։"
+
+msgid "We were unable to load the age assurance configuration for your region, probably due to a network error. Some content and features may be unavailable temporarily. Please try again later."
+msgstr "Չհաջողվեց բեռնել տարածաշրջանիդ տարիքի հաստատման կարգավորումները, հավանաբար ցանցային սխալի պատճառով։ Որոշ բովանդակություն և գործառույթներ կարող են ժամանակավորապես անհասանելի լինել։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "We were unable to receive the verification due to a connection issue. It may arrive later. If it does, your account will update automatically."
+msgstr "Կապի խնդրի պատճառով չհաջողվեց ստանալ հաստատումը։ Այն կարող է ստացվել ավելի ուշ։ Այդ դեպքում հաշիվդ ավտոմատ կթարմացվի։"
+
+msgid "We're confirming your age assurance status with our servers. This should only take a few seconds."
+msgstr "Մեր սերվերների միջոցով ստուգում ենք տարիքիդ հաստատման կարգավիճակը։ Սա պետք է տևի ընդամենը մի քանի վայրկյան։"
+
+msgid "We're having issues initializing the age assurance process for your account. Please <0>contact support</0> for assistance."
+msgstr "Խնդիր է առաջացել հաշվիդ տարիքի հաստատման գործընթացը սկսելիս։ Օգնության համար <0>կապ հաստատիր աջակցության ծառայության հետ</0>։"
+
+msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
+msgstr "Bluesky-ում ներկայացնում ենք հաստատման նոր մակարդակ՝ հեշտ նկատելի հաստատման նշան։"
+
+msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
+msgstr "Ցավոք, ըստ սարքիդ փոխանցած տվյալների՝ տարիքդ բավարար չէ Bluesky-ից օգտվելու համար։"
+
+msgid "We're sorry, but based on your device's location, you are currently located in a region that requires age assurance."
+msgstr "Ցավոք, ըստ սարքիդ գտնվելու վայրի՝ ներկայումս գտնվում ես տարիքի հաստատում պահանջող տարածաշրջանում։"
+
+msgid "We're sorry, but we were unable to resolve this list. If this persists, please contact the list creator, @{handleOrDid}."
+msgstr "Ցավոք, չհաջողվեց գտնել այս ցանկը։ Եթե խնդիրը շարունակվի, կապ հաստատիր ցանկի հեղինակ @{handleOrDid}-ի հետ։"
+
+msgid "We’ve taken action on your account for violating our Community Guidelines, and strikes have been added to your record. More violations will lead to stronger enforcement, including suspension."
+msgstr "Համայնքի կանոնները խախտելու համար գործողություն ենք կատարել հաշվիդ նկատմամբ և գրանցել խախտումները։ Հետագա խախտումները կհանգեցնեն ավելի խիստ միջոցների, ներառյալ կասեցումը։"
+
+msgid "We’ve taken action on your account for violating our Community Guidelines. Your record now carries enough strikes that another violation could lead to permanent suspension."
+msgstr "Համայնքի կանոնները խախտելու համար գործողություն ենք կատարել հաշվիդ նկատմամբ։ Գրանցված խախտումների քանակն արդեն այնպիսին է, որ ևս մեկ խախտումը կարող է հանգեցնել վերջնական կասեցման։"
+
+msgid "We’ve updated our <0>Privacy Policy</0> and <1>Terms</1>; they take effect {effectiveDate}."
+msgstr "Թարմացրել ենք մեր <0>գաղտնիության քաղաքականությունը</0> և <1>պայմանները</1>։ Դրանք ուժի մեջ են մտնում {effectiveDate}։"
+
+msgid "What kinds of stories"
+msgstr "Ինչպիսի՞ նյութեր"
+
+msgid "What this section covers"
+msgstr "Ինչ է ներառում այս բաժինը"
+
+msgid "what’s up"
+msgstr "ի՞նչ կա"
+
+msgid "When you tap on a check, you’ll see which organizations have granted verification."
+msgstr "Հաստատման նշանը սեղմելիս կտեսնես, թե որ կազմակերպություններն են տրամադրել հաստատումը։"
+
+msgid "Where from?"
+msgstr "Որտեղի՞ց։"
+
+msgid "Where in {name}?"
+msgstr "Որտե՞ղ՝ {name}-ում։"
+
+msgid "Where in the world"
+msgstr "Աշխարհի ո՞ր մասում"
+
+msgid "Where people commented along the video"
+msgstr "Տեսանյութի որ պահերին են մարդիկ մեկնաբանել"
+
+msgid "Where viewers commented"
+msgstr "Որտեղ են դիտողները մեկնաբանել"
+
+msgid "Wide"
+msgstr "Լայն"
+
+msgid "Wide / narrow"
+msgstr "Լայն / նեղ"
+
+msgid "Wide card"
+msgstr "Լայն քարտ"
+
+msgid "With {hostName}"
+msgstr "{hostName}-ի հետ"
+
+msgid "With no outlets ticked, this interest shows nothing."
+msgstr "Եթե ոչ մի լրատվամիջոց նշված չէ, այս հետաքրքրության համար ոչինչ չի ցուցադրվի։"
+
+msgid "Wrong DID returned from server. Received: {0}"
+msgstr "Սերվերը սխալ DID է վերադարձրել։ Ստացվել է՝ {0}"
+
+msgid "Yes GIFs"
+msgstr "Համաձայնության GIF-եր"
+
+msgid "You are accessing {0} from a region that legally requires us to verify your age before you can use the app."
+msgstr "Դու {0}-ից օգտվում ես այնպիսի տարածաշրջանում, որի օրենքները պահանջում են հաստատել տարիքդ՝ հավելվածից օգտվելուց առաջ։"
+
+msgid "You are blocking {0}"
+msgstr "Դու արգելափակել ես {0}-ին"
+
+msgid "You are currently blocked from using the Go Live feature. To appeal this moderation decision, please submit the form below."
+msgstr "Ներկայումս ուղիղ եթերի գործառույթից օգտվելդ արգելափակված է։ Այս վերահսկման որոշումը բողոքարկելու համար ուղարկիր ստորև ներկայացված ձևը։"
+
+msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
+msgstr "Ներկայումս չես կարող օգտվել Bluesky-ի տարիքի հաստատման գործընթացից։ Եթե կարծում ես, որ սա սխալ է, <0>կապ հաստատիր մեր վերահսկող թիմի հետ</0>։"
+
+msgid "You can choose whether chat notifications have sound in the chat settings within the app"
+msgstr "Հավելվածի զրույցների կարգավորումներում կարող ես ընտրել՝ ծանուցումները ձայն ունենա՞ն, թե՞ ոչ"
+
+msgid "You can now choose to be notified when specific people post. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
+msgstr "Այժմ կարող ես ընտրել որոշ մարդկանց հրապարակումների մասին ծանուցումներ ստանալը։ Եթե ցանկանում ես որևէ մեկից ժամանակին նորություններ ստանալ, բացիր նրա անձնական էջը և հետևելու կոճակի կողքին գտիր զանգակի նոր պատկերակը։"
+
+msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
+msgstr "Այժմ կարող ես ընկերներիդ հրավիրել հղումով կամ QR կոդով։ Կիսվիր հղումով ցանկացած վայրում կամ թույլ տուր նրանց սկանավորել կոդը՝ Bluesky-ում քեզ միանալու համար։"
+
+msgid "You can pin up to 100 items, with up to 60 slots in a section."
+msgstr "Կարող ես ամրացնել մինչև 100 տարր՝ յուրաքանչյուր բաժնում առավելագույնը 60 տեղով։"
+
+msgid "You can remove this existing link, but adding or editing links isn’t available for this account."
+msgstr "Կարող ես հեռացնել առկա այս հղումը, սակայն այս հաշվի համար հղումների ավելացումն ու խմբագրումը հասանելի չեն։"
+
+msgid "You can use your Bluesky account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
+msgstr "Կարող ես օգտագործել Bluesky-ի հաշիվդ՝ բլոգավարության, լուսանկարների, ուղիղ եթերների և այլ նպատակների Atmosphere հավելվածներ բացահայտելու համար։ Ամեն անգամ նոր բան փորձելիս նոր հաշիվ ստեղծելու կարիք չկա։"
+
+msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
+msgstr "Ավարտել ես տարիքի հաստատման գործընթացը, սակայն արդյունքներից չենք կարող վստահ լինել, որ 18 կամ ավելի տարեկան ես։ Քո տարածաշրջանի օրենքների համաձայն՝ Bluesky-ի որոշ գործառույթներ պետք է սահմանափակված մնան մինչև չափահաս լինելդ հաստատելը։"
+
+msgid "You have marked this account as automated. You can remove it at any time from your account settings."
+msgstr "Այս հաշիվը նշել ես որպես ավտոմատացված։ Ցանկացած պահի կարող ես հեռացնել նշումը հաշվի կարգավորումներից։"
+
+msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for emails to reach your inbox. Please consider waiting a few minutes before trying again."
+msgstr "Այս գործընթացն արդեն սկսել ես {0} առաջ։ Նամակները կարող են հասնել մինչև 5 րոպեում։ Կրկին փորձելուց առաջ ցանկալի է սպասել մի քանի րոպե։"
+
+msgid "You joined Bluesky {timeAgoString} ago"
+msgstr "Դու միացել ես Bluesky-ին {timeAgoString} առաջ"
+
+msgid "You joined Bluesky just now"
+msgstr "Դու հենց նոր ես միացել Bluesky-ին"
+
+msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
+msgstr "Դու միացել ես Bluesky-ին մեկնարկային հավաքածուի միջոցով {timeAgoString} առաջ"
+
+msgid "You joined Bluesky using a Starter Pack just now"
+msgstr "Դու հենց նոր ես միացել Bluesky-ին մեկնարկային հավաքածուի միջոցով"
+
+msgid "You probably want to restart the app now."
+msgstr "Հավանաբար այժմ անհրաժեշտ է վերագործարկել հավելվածը։"
+
+msgid "You reacted {0}"
+msgstr "Դու արձագանքել ես {0}"
+
+msgid "You reacted {0} to {target}"
+msgstr "Դու {target}-ին արձագանքել ես {0}"
+
+msgid "You replied to {originalName}"
+msgstr "Դու պատասխանել ես {originalName}-ին"
+
+msgid "You will no longer receive notifications for {0}"
+msgstr "Այլևս {0}-ի մասին ծանուցումներ չես ստանա"
+
+msgid "You: {message}"
+msgstr "Դու՝ {message}"
+
+msgid "You’ll be sent to your server to approve the permission, then brought back here to try again."
+msgstr "Կտեղափոխվես սերվերիդ էջ՝ թույլտվությունը հաստատելու համար, այնուհետև կվերադառնաս այստեղ՝ կրկին փորձելու։"
+
+msgid "You'll follow the suggested users and feeds once you finish creating your account!"
+msgstr "Հաշիվդ ստեղծելուց հետո կհետևես առաջարկվող օգտատերերին և լրահոսերին։"
+
+msgid "You'll follow these people and {0} others"
+msgstr "Կհետևես այս մարդկանց և ևս {0} օգտատիրոջ"
+
+msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
+msgstr "Այս գործառույթից օգտվելու համար անհրաժեշտ է համակարգային կարգավորումներում Bluesky-ին համապատասխան թույլտվություն տրամադրել։"
+
+msgid "You'll start receiving notifications for {0}!"
+msgstr "Կսկսես ծանուցումներ ստանալ {0}-ի մասին։"
+
+msgid "You're all set! However, certain features may still be restricted until you're able to verify you're an adult."
+msgstr "Ամեն ինչ պատրաստ է։ Սակայն որոշ գործառույթներ կարող են սահմանափակված մնալ մինչև չափահաս լինելդ հաստատելը։"
+
+msgid "You’ve reached the maximum of {MAX_FILTERS, plural, one {# filter} other {# filters}}. Add more values to an existing filter instead of creating new ones."
+msgstr "Հասել ես {MAX_FILTERS, plural, one {# զտիչի} other {# զտիչի}} սահմանաչափին։ Նորերը ստեղծելու փոխարեն լրացուցիչ արժեքներ ավելացրու առկա զտիչին։"
+
+msgid "Your account repository, containing all public data records, can be downloaded as a \"CAR\" file. This file does not include media embeds, such as images, or your private data, which must be fetched separately."
+msgstr "Հաշվիդ պահոցը, որը պարունակում է հանրային տվյալների բոլոր գրառումները, կարող ես ներբեռնել CAR ֆայլի տեսքով։ Ֆայլը չի ներառում ներկառուցված մեդիան, օրինակ՝ պատկերները, կամ մասնավոր տվյալներդ, որոնք պետք է ստանալ առանձին։"
+
+msgid "Your account was found to be in violation of the <0>mu Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
+msgstr "Պարզվել է, որ հաշիվդ խախտել է <0>mu-ի օգտագործման պայմանները</0>։ Քեզ նամակ է ուղարկվել՝ կոնկրետ խախտման և, կիրառելի լինելու դեպքում, կասեցման ժամկետի մասին։ Կարող ես բողոքարկել որոշումը, եթե կարծում ես, որ այն սխալ է։"
+
+msgid "Your contact {name}"
+msgstr "Քո կոնտակտը՝ {name}"
+
+msgid "Your decorations will remain active until the end of your paid period."
+msgstr "Զարդարանքներդ ակտիվ կմնան մինչև վճարված ժամանակահատվածի ավարտը։"
+
+msgid "Your existing link is kept, but it’s blocked by the link safety service. Edit or remove it to update your links."
+msgstr "Առկա հղումդ պահպանված է, սակայն արգելափակվել է հղումների անվտանգության ծառայության կողմից։ Խմբագրիր կամ հեռացրու այն՝ հղումներդ թարմացնելու համար։"
+
+msgid "Your existing link is kept. Update it to a supported secure link, or remove another link if your list is full."
+msgstr "Առկա հղումդ պահպանված է։ Փոխիր այն աջակցվող անվտանգ հղումով կամ հեռացրու մեկ այլ հղում, եթե ցանկդ լիքն է։"
+
+msgid "Your other feeds will stay as they are. This change syncs with your account, and you can unpin or reorder the feed anytime."
+msgstr "Մյուս լրահոսերդ կմնան անփոփոխ։ Փոփոխությունը համաժամացվում է հաշվիդ հետ, և ցանկացած պահի կարող ես ապամրացնել լրահոսը կամ փոխել դրա հերթականությունը։"
+
+msgid "Your profile picture surrounded by concentric circles of other users' profile pictures"
+msgstr "Անձնական նկարդ՝ շրջապատված այլ օգտատերերի անձնական նկարների համակենտրոն շրջաններով"
