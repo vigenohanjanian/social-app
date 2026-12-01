@@ -34,6 +34,7 @@ import {messages as messagesGa} from '#/locale/locales/ga/messages'
 import {messages as messagesGd} from '#/locale/locales/gd/messages'
 import {messages as messagesGl} from '#/locale/locales/gl/messages'
 import {messages as messagesHi} from '#/locale/locales/hi/messages'
+import {messages as messagesHy} from '#/locale/locales/hy/messages'
 import {messages as messagesHu} from '#/locale/locales/hu/messages'
 import {messages as messagesIa} from '#/locale/locales/ia/messages'
 import {messages as messagesId} from '#/locale/locales/id/messages'
@@ -67,6 +68,16 @@ installRebrand(i18n)
  */
 export async function dynamicActivate(locale: AppLanguage) {
   switch (locale) {
+    case AppLanguage.hy: {
+      const [dateLocale] = await Promise.all([
+        import('date-fns/locale/hy').then(m => m.hy),
+        import('@formatjs/intl-pluralrules/locale-data/hy.js'),
+        import('@formatjs/intl-numberformat/locale-data/hy.js'),
+        import('@formatjs/intl-displaynames/locale-data/hy.js'),
+      ])
+      i18n.loadAndActivate({locale, messages: {...messagesEn, ...messagesHy}})
+      return dateLocale
+    }
     case AppLanguage.an: {
       i18n.loadAndActivate({locale, messages: messagesAn})
       const [dateLocale] = await Promise.all([

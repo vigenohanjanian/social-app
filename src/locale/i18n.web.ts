@@ -19,6 +19,16 @@ export async function dynamicActivate(locale: AppLanguage) {
   let dateLocale: Locale = defaultLocale
 
   switch (locale) {
+    case AppLanguage.hy: {
+      const [english, armenian, hyDateLocale] = await Promise.all([
+        import(`./locales/en/messages`).then(m => m.messages),
+        import(`./locales/hy/messages`).then(m => m.messages),
+        import('date-fns/locale/hy').then(m => m.hy),
+      ])
+      messages = {...english, ...armenian}
+      dateLocale = hyDateLocale
+      break
+    }
     case AppLanguage.an: {
       ;[messages, dateLocale] = await Promise.all([
         import(`./locales/an/messages`).then(m => m.messages),

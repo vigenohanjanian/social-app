@@ -189,6 +189,9 @@ export function sanitizeAppLanguageSetting(appLanguage: string): AppLanguage {
 
   for (const lang of langs) {
     switch (fixLegacyLanguageCode(lang)) {
+      case 'hy':
+      case 'hy-AM':
+        return AppLanguage.hy
       case 'en':
         return AppLanguage.en
       case 'an':

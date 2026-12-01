@@ -2,8 +2,10 @@ import {defineConfig} from '@lingui/cli'
 
 export default defineConfig({
   sourceLocale: 'en',
+  fallbackLocales: {hy: 'en'},
   locales: [
     'en',
+    'hy',
     'an',
     'ast',
     'ca',

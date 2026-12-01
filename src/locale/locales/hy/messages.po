@@ -1,0 +1,513 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "About"
+msgstr "Մեր մասին"
+
+msgid "Account"
+msgstr "Հաշիվ"
+
+msgid "Add"
+msgstr "Ավելացնել"
+
+msgid "Add image"
+msgstr "Ավելացնել նկար"
+
+msgid "All"
+msgstr "Բոլորը"
+
+msgctxt "moderation-report-filter"
+msgid "All"
+msgstr "Բոլորը"
+
+msgctxt "notifications tab"
+msgid "All"
+msgstr "Բոլորը"
+
+msgid "Already have an account?"
+msgstr "Արդեն ունե՞ս հաշիվ։"
+
+msgid "App language"
+msgstr "Հավելվածի լեզու"
+
+msgid "Appearance"
+msgstr "Արտաքին տեսք"
+
+msgid "Back"
+msgstr "Հետ"
+
+msgid "Bio"
+msgstr "Իմ մասին"
+
+msgid "Block"
+msgstr "Արգելափակել"
+
+msgid "Block account"
+msgstr "Արգելափակել հաշիվը"
+
+msgid "Blocked accounts"
+msgstr "Արգելափակված հաշիվներ"
+
+msgid "Bookmarks"
+msgstr "Պահպանված"
+
+msgid "Cancel"
+msgstr "Չեղարկել"
+
+msgid "Cancel search"
+msgstr "Չեղարկել որոնումը"
+
+msgid "Change password"
+msgstr "Փոխել գաղտնաբառը"
+
+msgid "Chat"
+msgstr "Զրույց"
+
+msgid "Chat settings"
+msgstr "Զրույցների կարգավորումներ"
+
+msgid "Chats"
+msgstr "Զրույցներ"
+
+msgid "Close"
+msgstr "Փակել"
+
+msgid "Close dialog"
+msgstr "Փակել պատուհանը"
+
+msgid "Close image"
+msgstr "Փակել նկարը"
+
+msgid "Close menu"
+msgstr "Փակել ընտրացանկը"
+
+msgid "Close welcome modal"
+msgstr "Փակել ողջույնի պատուհանը"
+
+msgid "Confirm"
+msgstr "Հաստատել"
+
+msgid "Content languages"
+msgstr "Բովանդակության լեզուներ"
+
+msgid "Continue"
+msgstr "Շարունակել"
+
+msgid "Copy"
+msgstr "Պատճենել"
+
+msgid "Copy link"
+msgstr "Պատճենել հղումը"
+
+msgid "Copy Link"
+msgstr "Պատճենել հղումը"
+
+msgid "Copy link to post"
+msgstr "Պատճենել հրապարակման հղումը"
+
+msgid "Copy link to profile"
+msgstr "Պատճենել անձնական էջի հղումը"
+
+msgid "Create account"
+msgstr "Գրանցվել"
+
+msgid "Create an account"
+msgstr "Ստեղծել հաշիվ"
+
+msgid "Dark"
+msgstr "Մուգ"
+
+msgctxt "Name of app icon variant"
+msgid "Dark"
+msgstr "Մուգ"
+
+msgid "Delete"
+msgstr "Ջնջել"
+
+msgid "Delete account"
+msgstr "Ջնջել հաշիվը"
+
+msgid "Delete post"
+msgstr "Ջնջել հրապարակումը"
+
+msgid "Description"
+msgstr "Նկարագրություն"
+
+msgid "Discover"
+msgstr "Բացահայտել"
+
+msgctxt "feed-name"
+msgid "Discover"
+msgstr "Բացահայտել"
+
+msgid "Discover feeds"
+msgstr "Բացահայտել լրահոսեր"
+
+msgid "Discover New Feeds"
+msgstr "Բացահայտել նոր լրահոսեր"
+
+msgid "Donate"
+msgstr "Նվիրաբերել"
+
+msgid "Done"
+msgstr "Պատրաստ է"
+
+msgid "Edit"
+msgstr "Խմբագրել"
+
+msgctxt "action"
+msgid "Edit"
+msgstr "Խմբագրել"
+
+msgid "Edit profile"
+msgstr "Խմբագրել անձնական էջը"
+
+msgid "Edit Profile"
+msgstr "Խմբագրել անձնական էջը"
+
+msgid "Email"
+msgstr "Էլ․ փոստ"
+
+msgid "Email address"
+msgstr "Էլ․ փոստի հասցե"
+
+msgid "Error"
+msgstr "Սխալ"
+
+msgid "Explore"
+msgstr "Բացահայտել"
+
+msgid "Explore the app"
+msgstr "Բացահայտել հավելվածը"
+
+msgid "Feedback"
+msgstr "Կարծիք հայտնել"
+
+msgid "Feeds"
+msgstr "Լրահոսեր"
+
+msgid "Feeds ✨"
+msgstr "Լրահոսեր ✨"
+
+msgid "Follow"
+msgstr "Հետևել"
+
+msgid "Follow back"
+msgstr "Հետևել փոխադարձաբար"
+
+msgid "Following"
+msgstr "Հետևում եմ"
+
+msgctxt "feed-name"
+msgid "Following"
+msgstr "Հետևում եմ"
+
+msgid "Following feed preferences"
+msgstr "Հետևվողների լրահոսի կարգավորումներ"
+
+msgctxt "notifications tab"
+msgid "Follows"
+msgstr "Հետևում է"
+
+msgctxt "noun"
+msgid "Follows"
+msgstr "Հետևում է"
+
+msgid "Forgot password?"
+msgstr "Մոռացե՞լ ես գաղտնաբառը։"
+
+msgid "Handle"
+msgstr "Օգտանուն"
+
+msgid "Help"
+msgstr "Օգնություն"
+
+msgid "Hide"
+msgstr "Թաքցնել"
+
+msgid "Home"
+msgstr "Գլխավոր"
+
+msgid "Join"
+msgstr "Միանալ"
+
+msgid "Join the conversation"
+msgstr "Միացի՛ր զրույցին"
+
+msgid "Language"
+msgstr "Լեզու"
+
+msgid "Language Settings"
+msgstr "Լեզվի կարգավորումներ"
+
+msgid "Languages"
+msgstr "Լեզուներ"
+
+msgid "Latest"
+msgstr "Վերջին"
+
+msgctxt "News feed tab"
+msgid "Latest"
+msgstr "Վերջին"
+
+msgid "Light"
+msgstr "Բաց"
+
+msgctxt "Name of app icon variant"
+msgid "Light"
+msgstr "Բաց"
+
+msgid "Like"
+msgstr "Հավանել"
+
+msgid "Likes"
+msgstr "Հավանումներ"
+
+msgid "Lists"
+msgstr "Ցանկեր"
+
+msgid "Loading..."
+msgstr "Բեռնվում է..."
+
+msgid "Loading…"
+msgstr "Բեռնվում է…"
+
+msgid "Log out"
+msgstr "Դուրս գալ"
+
+msgid "Mark all as read"
+msgstr "Նշել բոլորը որպես կարդացված"
+
+msgid "Menu"
+msgstr "Ընտրացանկ"
+
+msgid "Messages"
+msgstr "Հաղորդագրություններ"
+
+msgid "Moderation"
+msgstr "Բովանդակության վերահսկում"
+
+msgid "More"
+msgstr "Ավելին"
+
+msgid "Mute"
+msgstr "Լռեցնել"
+
+msgctxt "video"
+msgid "Mute"
+msgstr "Լռեցնել"
+
+msgid "Mute account"
+msgstr "Լռեցնել հաշիվը"
+
+msgid "Muted accounts"
+msgstr "Լռեցված հաշիվներ"
+
+msgid "New post"
+msgstr "Նոր հրապարակում"
+
+msgctxt "action"
+msgid "New post"
+msgstr "Նոր հրապարակում"
+
+msgid "New posts"
+msgstr "Նոր հրապարակումներ"
+
+msgid "Next"
+msgstr "Հաջորդը"
+
+msgid "Next image"
+msgstr "Հաջորդ նկարը"
+
+msgctxt "Answer to a yes/no question"
+msgid "No"
+msgstr "Ոչ"
+
+msgid "No results"
+msgstr "Արդյունքներ չկան"
+
+msgid "Notification settings"
+msgstr "Ծանուցումների կարգավորումներ"
+
+msgid "Notifications"
+msgstr "Ծանուցումներ"
+
+msgid "Open settings"
+msgstr "Բացել կարգավորումները"
+
+msgid "Password"
+msgstr "Գաղտնաբառ"
+
+msgid "People"
+msgstr "Մարդիկ"
+
+msgid "Photo"
+msgstr "Լուսանկար"
+
+msgid "Post"
+msgstr "Հրապարակել"
+
+msgctxt "action"
+msgid "Post"
+msgstr "Հրապարակել"
+
+msgctxt "description"
+msgid "Post"
+msgstr "Հրապարակել"
+
+msgid "Posts"
+msgstr "Հրապարակումներ"
+
+msgctxt "noun"
+msgid "Posts"
+msgstr "Հրապարակումներ"
+
+msgid "Previous image"
+msgstr "Նախորդ նկարը"
+
+msgid "Privacy"
+msgstr "Գաղտնիություն"
+
+msgid "Privacy and security"
+msgstr "Գաղտնիություն և անվտանգություն"
+
+msgid "Privacy Policy"
+msgstr "Գաղտնիության քաղաքականություն"
+
+msgid "Profile"
+msgstr "Անձնական էջ"
+
+msgid "Refresh"
+msgstr "Թարմացնել"
+
+msgid "Remove"
+msgstr "Հեռացնել"
+
+msgid "Replies"
+msgstr "Պատասխաններ"
+
+msgctxt "notifications tab"
+msgid "Replies"
+msgstr "Պատասխաններ"
+
+msgid "Reply"
+msgstr "Պատասխանել"
+
+msgctxt "action"
+msgid "Reply"
+msgstr "Պատասխանել"
+
+msgid "Report"
+msgstr "Բողոքարկել"
+
+msgid "Report post"
+msgstr "Բողոքարկել հրապարակումը"
+
+msgctxt "action"
+msgid "Repost"
+msgstr "Վերահրապարակել"
+
+msgid "Reposts"
+msgstr "Վերահրապարակումներ"
+
+msgctxt "noun"
+msgid "Reposts"
+msgstr "Վերահրապարակումներ"
+
+msgid "Reset password"
+msgstr "Վերականգնել գաղտնաբառը"
+
+msgid "Retry"
+msgstr "Կրկին փորձել"
+
+msgid "Save"
+msgstr "Պահպանել"
+
+msgid "Save changes"
+msgstr "Պահպանել փոփոխությունները"
+
+msgid "Search"
+msgstr "Որոնում"
+
+msgid "Search posts"
+msgstr "Որոնել հրապարակումներ"
+
+msgid "Send message"
+msgstr "Ուղարկել հաղորդագրություն"
+
+msgid "Settings"
+msgstr "Կարգավորումներ"
+
+msgid "Share"
+msgstr "Կիսվել"
+
+msgid "Show"
+msgstr "Ցուցադրել"
+
+msgid "Show less"
+msgstr "Ցուցադրել քիչ"
+
+msgid "Show more"
+msgstr "Ցուցադրել ավելին"
+
+msgid "Sign in"
+msgstr "Մուտք գործել"
+
+msgid "Sign out"
+msgstr "Դուրս գալ"
+
+msgid "Sign up"
+msgstr "Գրանցվել"
+
+msgid "Something went wrong"
+msgstr "Ինչ-որ բան սխալ է տեղի ունեցել"
+
+msgid "Starter Packs"
+msgstr "Մեկնարկային հավաքածուներ"
+
+msgid "System"
+msgstr "Համակարգային"
+
+msgid "Terms"
+msgstr "Պայմաններ"
+
+msgid "Terms of Service"
+msgstr "Օգտագործման պայմաններ"
+
+msgid "Top"
+msgstr "Լավագույն"
+
+msgid "Translate"
+msgstr "Թարգմանել"
+
+msgid "Try again"
+msgstr "Փորձել կրկին"
+
+msgctxt "action"
+msgid "Try again"
+msgstr "Փորձել կրկին"
+
+msgctxt "moderation-report-filter"
+msgid "Unread"
+msgstr "Չկարդացված"
+
+msgid "Video"
+msgstr "Տեսանյութ"
+
+msgid "Website"
+msgstr "Կայք"
+
+msgid "What's up?"
+msgstr "Ի՞նչ կա նոր։"
+
+msgctxt "Answer to a yes/no question"
+msgid "Yes"
+msgstr "Այո"
+
+msgid "A social network that belongs to the people."
+msgstr "Սոցիալական ցանց, որը պատկանում է մարդկանց։"
