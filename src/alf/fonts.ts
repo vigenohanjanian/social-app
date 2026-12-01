@@ -88,15 +88,21 @@ export function applyFonts(
       delete style.fontWeight
       delete style.fontStyle
     } else {
-      // Web partner previews can ship a different theme font without changing
-      // the native font configuration or Mu's default.
+      // Amsky's web typeface supports Armenian natively. Preserve native
+      // typography and explicit partner overrides until the native rebrand.
       const themeFont = IS_WEB
-        ? process.env.EXPO_PUBLIC_THEME_FONT_FAMILY || 'InterVariable'
+        ? process.env.EXPO_PUBLIC_THEME_FONT_FAMILY || 'Noto Sans Armenian'
         : 'InterVariable'
       style.fontFamily = themeFont
 
       if (style.fontStyle === 'italic' && themeFont === 'InterVariable') {
         style.fontFamily += 'Italic'
+      }
+      if (IS_WEB && themeFont === 'Noto Sans Armenian') {
+        style.fontFamily +=
+          style.fontStyle === 'italic'
+            ? ', InterVariableItalic'
+            : ', InterVariable'
       }
     }
 
