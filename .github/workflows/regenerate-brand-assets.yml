@@ -1,0 +1,63 @@
+name: Generate brand assets
+
+on:
+  push:
+    branches:
+      - amsky/development
+    paths:
+      - 'assets/brand/*.svg'
+      - 'src/config/brand.json'
+      - 'scripts/gen-logo.mjs'
+      - 'scripts/sync-brand-web.mjs'
+      - 'scripts/gen-brand-assets.mjs'
+      - 'scripts/gen-brand-favicons.mjs'
+      - 'scripts/gen-raster.mjs'
+      - '.github/workflows/regenerate-brand-assets.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-brand-assets-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: package.json
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Generate brand assets
+        run: |
+          pnpm brand:gen-logo
+          pnpm brand:sync-web
+          pnpm brand:gen-raster --compose
+          cp assets/app-icons/ios_icon_default_next.png assets/app-icons/android_icon_default_next.png
+          pnpm brand:gen-assets
+          pnpm brand:gen-favicons
+          pnpm brand:check
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Brand assets are already up to date."
+          else
+            git commit -m "Generate updated Sevagir brand assets"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
