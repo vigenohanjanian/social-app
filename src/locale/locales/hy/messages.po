@@ -10373,3 +10373,1180 @@ msgstr "Աշխատաշրջանիդ թույլտվությունները ընդլ
 
 msgid "Your verifications"
 msgstr "Քո հաստատումները"
+
+msgid "Your account may already be suspended or at risk of suspension. See your notices for details."
+msgstr "Հաշիվդ կարող է արդեն կասեցված լինել կամ կասեցման վտանգի տակ լինել։ Մանրամասները տես ծանուցումներում։"
+
+msgid "“{0}”"
+msgstr "«{0}»"
+
+msgid "“{0}” feed by @{1} on Bluesky"
+msgstr "«{0}» լրահոսը Bluesky-ում՝ հեղինակ @{1}"
+
+msgid "“{0}” list by @{1} on Bluesky"
+msgstr "«{0}» ցանկը Bluesky-ում՝ հեղինակ @{1}"
+
+msgid "\"{interestsDisplayName}\" category (active)"
+msgstr "«{interestsDisplayName}» կատեգորիա (ակտիվ)"
+
+msgid "“{note}”"
+msgstr "«{note}»"
+
+msgid "“{post}”"
+msgstr "«{post}»"
+
+msgid "“{text}”"
+msgstr "«{text}»"
+
+msgid "{0, plural, one {{1} subscriber} other {{2} subscribers}}"
+msgstr "{0, plural, one {{1} բաժանորդ} other {{2} բաժանորդ}}"
+
+msgid "{0, plural, one {# person} other {# people}} reacted – {1}"
+msgstr "Արձագանքել է {0, plural, one {# մարդ} other {# մարդ}}՝ {1}"
+
+msgid "{0, plural, one {#m} other {#m}}"
+msgstr "{0, plural, one {# ր} other {# ր}}"
+
+msgid "{0, plural, one {#mo} other {#mo}}"
+msgstr "{0, plural, one {# ամս} other {# ամս}}"
+
+msgid "{0, plural, one {+ # more type} other {+ # more types}}"
+msgstr "{0, plural, one {+ # այլ տեսակ} other {+ # այլ տեսակ}}"
+
+msgid "{0, plural, one {1 more post} other {# more posts}}"
+msgstr "{0, plural, one {Եվս 1 հրապարակում} other {Եվս # հրապարակում}}"
+
+msgid "{0, plural, one {Add # more to continue} other {Add # more to continue}}"
+msgstr "{0, plural, one {Շարունակելու համար ավելացրու ևս #} other {Շարունակելու համար ավելացրու ևս #}}"
+
+msgid "{0, plural, one {Load # new post} other {Load # new posts}}"
+msgstr "{0, plural, one {Բեռնել # նոր հրապարակում} other {Բեռնել # նոր հրապարակում}}"
+
+msgid "{0, plural, one {Rule violated:} other {Rules violated:}}"
+msgstr "{0, plural, one {Խախտված կանոն՝} other {Խախտված կանոններ՝}}"
+
+msgid "{0, plural, one {Shared by # connection} other {Shared by # connections}}"
+msgstr "{0, plural, one {Կիսվել է # ծանոթ} other {Կիսվել է # ծանոթ}}"
+
+msgid "{0, plural, one {Shared by # person} other {Shared by # people}}"
+msgstr "{0, plural, one {Կիսվել է # մարդ} other {Կիսվել է # մարդ}}"
+
+msgid "{0, plural, one {Shared by #+ people} other {Shared by #+ people}}"
+msgstr "{0, plural, one {Կիսվել է #+ մարդ} other {Կիսվել է #+ մարդ}}"
+
+msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
+msgstr "{0, plural, other {# մարդ}} միացել է Bluesky-ին այս մեկնարկային հավաքածուի միջոցով։"
+
+msgid "{0, plural, other {+# more}}"
+msgstr "{0, plural, other {ևս #}}"
+
+msgid "{0, plural, other {You must be # years of age or older to create an account in your region.}}"
+msgstr "{0, plural, other {Քո տարածաշրջանում հաշիվ ստեղծելու համար պետք է լինես առնվազն # տարեկան։}}"
+
+msgid "{0} (Account)"
+msgstr "{0} (հաշիվ)"
+
+msgid "{0} (default)"
+msgstr "{0} (լռելյայն)"
+
+msgid "{0} <0>in <1>tags</1></0>"
+msgstr "{0} <0><1>պիտակներում</1></0>"
+
+msgid "{0} <0>in <1>text & tags</1></0>"
+msgstr "{0} <0><1>տեքստում և պիտակներում</1></0>"
+
+msgid "{0} details"
+msgstr "{0}․ մանրամասներ"
+
+msgid "{0} is blocking you"
+msgstr "{0}-ն արգելափակել է քեզ"
+
+msgid "{0} is live"
+msgstr "{0}-ն ուղիղ եթերում է"
+
+msgid "{0} is not available"
+msgstr "{0}-ն անհասանելի է"
+
+msgid "{0} is not supported by your device."
+msgstr "Սարքդ չի աջակցում {0}-ին։"
+
+msgid "{0} joined"
+msgstr "{0}-ն միացել է"
+
+msgid "{0} joined the group"
+msgstr "{0}-ն միացել է խմբին"
+
+msgid "{0} joined this week"
+msgstr "{0}-ն միացել է այս շաբաթ"
+
+msgid "{0} labels on this account"
+msgstr "Այս հաշվի վրա՝ {0} նշում"
+
+msgid "{0} labels on this account and post"
+msgstr "Այս հաշվի և հրապարակման վրա՝ {0} նշում"
+
+msgid "{0} labels on this post"
+msgstr "Այս հրապարակման վրա՝ {0} նշում"
+
+msgid "{0} left"
+msgstr "{0}-ն հեռացել է"
+
+msgid "{0} left the group"
+msgstr "{0}-ն լքել է խումբը"
+
+msgid "{0} more"
+msgstr "Եվս {0}"
+
+msgid "{0} News"
+msgstr "{0}․ նորություններ"
+
+msgid "{0} Newsrooms"
+msgstr "{0}․ լրատվական խմբագրություններ"
+
+msgid "{0} of {1}"
+msgstr "{0}՝ {1}-ից"
+
+msgid "{0} out of {MAX_TITLE_LENGTH} characters"
+msgstr "{0} նիշ՝ {MAX_TITLE_LENGTH}-ից"
+
+msgid "{0} out of 50"
+msgstr "{0}՝ 50-ից"
+
+msgid "{0} reacted {1}"
+msgstr "{0}-ն արձագանքել է {1}"
+
+msgid "{0} unread items"
+msgstr "{0} չկարդացված տարր"
+
+msgid "{0} was added"
+msgstr "{0}-ն ավելացվել է"
+
+msgid "{0} was added to the group"
+msgstr "{0}-ն ավելացվել է խմբին"
+
+msgid "{0} was removed"
+msgstr "{0}-ն հեռացվել է"
+
+msgid "{0} was removed from the group"
+msgstr "{0}-ն հեռացվել է խմբից"
+
+msgid "{0}, a feed by {1}, liked by {2}"
+msgstr "{0}․ լրահոսի հեղինակ՝ {1}, հավանել են՝ {2}"
+
+msgid "{0}, a list by {1}"
+msgstr "{0}․ ցանկի հեղինակ՝ {1}"
+
+msgid "{0}'s avatar"
+msgstr "{0}-ի անձնական նկարը"
+
+msgid "{0}/{1} {2, plural, one {member} other {members}}"
+msgstr "{0}/{1} {2, plural, one {անդամ} other {անդամ}}"
+
+msgid "{0}+ updates"
+msgstr "{0}+ թարմացում"
+
+msgid "{0}d"
+msgstr "{0} օր"
+
+msgid "{0}h"
+msgstr "{0} ժ"
+
+msgid "{0}m"
+msgstr "{0} ր"
+
+msgid "{0}s"
+msgstr "{0} վ"
+
+msgid "{accountCount, plural, one {# account} other {# accounts}}, {feedCount, plural, one {# feed} other {# feeds}}"
+msgstr "{accountCount, plural, one {# հաշիվ} other {# հաշիվ}}, {feedCount, plural, one {# լրահոս} other {# լրահոս}}"
+
+msgid "{actor} and <0>{others, plural, one {# other} other {# others}}</0> recommended an article"
+msgstr "{actor}-ը և ևս <0>{others, plural, one {# օգտատեր} other {# օգտատեր}}</0> առաջարկել են հոդված"
+
+msgid "{actor} and <0>{others, plural, one {# other} other {# others}}</0> subscribed to a publication"
+msgstr "{actor}-ը և ևս <0>{others, plural, one {# օգտատեր} other {# օգտատեր}}</0> բաժանորդագրվել են հրատարակության"
+
+msgid "{actor} is live"
+msgstr "{actor}-ը ուղիղ եթերում է"
+
+msgid "{actor} posted <0>{count, plural, one {# gallery} other {# galleries}}</0>"
+msgstr "{actor}-ը հրապարակել է <0>{count, plural, one {# պատկերասրահ} other {# պատկերասրահ}}</0>"
+
+msgid "{actor} posted a gallery"
+msgstr "{actor}-ը հրապարակել է պատկերասրահ"
+
+msgid "{actor} published <0>{count, plural, one {# article} other {# articles}}</0>"
+msgstr "{actor}-ը հրապարակել է <0>{count, plural, one {# հոդված} other {# հոդված}}</0>"
+
+msgid "{actor} published an article"
+msgstr "{actor}-ը հրապարակել է հոդված"
+
+msgid "{actor} recommended <0>{count, plural, one {# article} other {# articles}}</0>"
+msgstr "{actor}-ը առաջարկել է <0>{count, plural, one {# հոդված} other {# հոդված}}</0>"
+
+msgid "{actor} recommended an article"
+msgstr "{actor}-ը առաջարկել է հոդված"
+
+msgid "{actor} subscribed to <0>{count, plural, one {# publication} other {# publications}}</0>"
+msgstr "{actor}-ը բաժանորդագրվել է <0>{count, plural, one {# հրատարակության} other {# հրատարակության}}</0>"
+
+msgid "{actor} subscribed to a publication"
+msgstr "{actor}-ը բաժանորդագրվել է հրատարակության"
+
+msgid "{actor} was live"
+msgstr "{actor}-ը ուղիղ եթերում էր"
+
+msgid "{actor} was live <0>{count, plural, one {# time} other {# times}}</0>"
+msgstr "{actor}-ը ուղիղ եթերում է եղել <0>{count, plural, one {# անգամ} other {# անգամ}}</0>"
+
+msgid "{commentCount, plural, one {Open conversation (# comment)} other {Open conversation (# comments)}}"
+msgstr "{commentCount, plural, one {Բացել զրույցը (# մեկնաբանություն)} other {Բացել զրույցը (# մեկնաբանություն)}}"
+
+msgid "{comments} · {people, plural, one {# person} other {# people}}"
+msgstr "{comments} · {people, plural, one {# մարդ} other {# մարդ}}"
+
+msgid "{comments} · shown when you get there"
+msgstr "{comments} · ցուցադրվում է համապատասխան պահին"
+
+msgid "{count, plural, one {Plus # comment on the whole video} other {Plus # comments on the whole video}}"
+msgstr "{count, plural, one {Եվս # մեկնաբանություն ամբողջ տեսանյութի վերաբերյալ} other {Եվս # մեկնաբանություն ամբողջ տեսանյութի վերաբերյալ}}"
+
+msgid "{count, plural, one {Show # more link} other {Show # more links}}"
+msgstr "{count, plural, one {Ցուցադրել ևս # հղում} other {Ցուցադրել ևս # հղում}}"
+
+msgid "{count, plural, one {Show # new post} other {Show # new posts}}"
+msgstr "{count, plural, one {Ցուցադրել # նոր հրապարակում} other {Ցուցադրել # նոր հրապարակում}}"
+
+msgid "{count} – up to {MAX_FEATURED_FEEDS}"
+msgstr "{count}՝ առավելագույնը {MAX_FEATURED_FEEDS}"
+
+msgid "{date} at {time}"
+msgstr "{date}, ժամը՝ {time}"
+
+msgid "{destinationName} unavailable"
+msgstr "{destinationName}-ն անհասանելի է"
+
+msgid "{detailsLength} of {MAX_REPORT_REASON_GRAPHEME_LENGTH} characters used"
+msgstr "Օգտագործված է {detailsLength} նիշ՝ {MAX_REPORT_REASON_GRAPHEME_LENGTH}-ից"
+
+msgid "{displayName}'s Starter Pack"
+msgstr "{displayName}-ի մեկնարկային հավաքածուն"
+
+msgid "{displayName}’s Starter Pack"
+msgstr "{displayName}-ի մեկնարկային հավաքածուն"
+
+msgid "{filterCount, plural, one {+# filter} other {+# filters}}"
+msgstr "{filterCount, plural, one {+# զտիչ} other {+# զտիչ}}"
+
+msgid "{first} and {second} covered this too"
+msgstr "{first}-ը և {second}-ը նույնպես լուսաբանել են սա"
+
+msgid "{first} covered this too"
+msgstr "{first}-ը նույնպես լուսաբանել է սա"
+
+msgid "{formatted} ago"
+msgstr "{formatted} առաջ"
+
+msgid "{formattedPostCount} {postCount, plural, one {post} other {posts}}"
+msgstr "{formattedPostCount} {postCount, plural, one {հրապարակում} other {հրապարակում}}"
+
+msgid "{handle} can’t be added"
+msgstr "Հնարավոր չէ ավելացնել {handle}-ին"
+
+msgid "{handle} can't be messaged"
+msgstr "Հնարավոր չէ հաղորդագրություն ուղարկել {handle}-ին"
+
+msgid "{handle} can’t be messaged"
+msgstr "Հնարավոր չէ հաղորդագրություն ուղարկել {handle}-ին"
+
+msgid "{hiddenCount, plural, one {See # more} other {See # more}}"
+msgstr "{hiddenCount, plural, one {Դիտել ևս #} other {Դիտել ևս #}}"
+
+msgid "{hiddenCount} more labels"
+msgstr "Եվս {hiddenCount} նշում"
+
+msgid "{hiddenReplyCount, plural, one {View # reply} other {View # replies}}"
+msgstr "{hiddenReplyCount, plural, one {Դիտել # պատասխան} other {Դիտել # պատասխան}}"
+
+msgid "{hours, plural, one {# hour {minutesString}} other {# hours {minutesString}}}"
+msgstr "{hours, plural, one {# ժամ {minutesString}} other {# ժամ {minutesString}}}"
+
+msgid "{item}, unread"
+msgstr "{item}, չկարդացված"
+
+msgid "{joinedAllTimeCount, plural, other {# users have}} joined!"
+msgstr "{joinedAllTimeCount, plural, other {# օգտատեր}} միացել է։"
+
+msgid "{label}, item {position} of {count}"
+msgstr "{label}, տարր {position}՝ {count}-ից"
+
+msgid "{label}. {description}"
+msgstr "{label}։ {description}"
+
+msgid "{length, plural, one {Fixed: # spot} other {Fixed: # spots}}"
+msgstr "{length, plural, one {Ֆիքսված՝ # տեղ} other {Ֆիքսված՝ # տեղ}}"
+
+msgid "{likeCount, plural, one {{likes} like} other {{likes} likes}}"
+msgstr "{likeCount, plural, one {{likes} հավանում} other {{likes} հավանում}}"
+
+msgid "{likeCount, plural, one {View # like} other {View # likes}}"
+msgstr "{likeCount, plural, one {Դիտել # հավանում} other {Դիտել # հավանում}}"
+
+msgid "{MAX_ALT_TEXT, plural, other {Alt text must be less than # characters.}}"
+msgstr "{MAX_ALT_TEXT, plural, other {Այլընտրանքային տեքստը պետք է պարունակի # նիշից պակաս։}}"
+
+msgid "{MAX_HIDDEN_REPLIES, plural, other {You can hide a maximum of # replies.}}"
+msgstr "{MAX_HIDDEN_REPLIES, plural, other {Կարող ես թաքցնել առավելագույնը # պատասխան։}}"
+
+msgid "{MEDIA_TIME_NUDGE_SECONDS} seconds earlier"
+msgstr "{MEDIA_TIME_NUDGE_SECONDS} վայրկյան ավելի վաղ"
+
+msgid "{MEDIA_TIME_NUDGE_SECONDS} seconds later"
+msgstr "{MEDIA_TIME_NUDGE_SECONDS} վայրկյան ավելի ուշ"
+
+msgid "{name} (default)"
+msgstr "{name} (լռելյայն)"
+
+msgid "{name} Frontpage"
+msgstr "{name}․ գլխավոր էջ"
+
+msgid "{name} Newsroom"
+msgstr "{name}․ լրատվական խմբագրություն"
+
+msgid "{name} reacted {0} to {target}"
+msgstr "{name}-ը {target}-ին արձագանքել է {0}"
+
+msgid "{name}'s favorite feeds and people - join me!"
+msgstr "{name}-ի սիրելի լրահոսերն ու մարդիկ․ միացի՛ր։"
+
+msgid "{name}’s Starter Pack"
+msgstr "{name}-ի մեկնարկային հավաքածուն"
+
+msgid "{photoCount, plural, one {{photos} photo} other {{photos} photos}}"
+msgstr "{photoCount, plural, one {{photos} լուսանկար} other {{photos} լուսանկար}}"
+
+msgid "{policyLabel} – {duration}, now expired"
+msgstr "{policyLabel} – {duration}, ժամկետն ավարտված է"
+
+msgid "{price} every {0} months. Cancel anytime."
+msgstr "{price} յուրաքանչյուր {0} ամիսը մեկ։ Չեղարկիր ցանկացած պահի։"
+
+msgid "{price} per month. Cancel anytime."
+msgstr "Ամսական {price}։ Չեղարկիր ցանկացած պահի։"
+
+msgid "{profileName} joined Bluesky {timeAgoString} ago"
+msgstr "{profileName}-ը միացել է Bluesky-ին {timeAgoString} առաջ"
+
+msgid "{profileName} joined Bluesky just now"
+msgstr "{profileName}-ը հենց նոր է միացել Bluesky-ին"
+
+msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
+msgstr "{profileName}-ը միացել է Bluesky-ին մեկնարկային հավաքածուի միջոցով {timeAgoString} առաջ"
+
+msgid "{profileName} joined Bluesky using a Starter Pack just now"
+msgstr "{profileName}-ը հենց նոր է միացել Bluesky-ին մեկնարկային հավաքածուի միջոցով"
+
+msgid "{replierDisplayName} replied"
+msgstr "{replierDisplayName}-ը պատասխանել է"
+
+msgid "{replierDisplayName} replied to {originalName}"
+msgstr "{replierDisplayName}-ը պատասխանել է {originalName}-ին"
+
+msgid "{replierDisplayName} replied to you"
+msgstr "{replierDisplayName}-ը պատասխանել է քեզ"
+
+msgid "{repostCount, plural, one {View # repost} other {View # reposts}}"
+msgstr "{repostCount, plural, one {Դիտել # վերահրապարակում} other {Դիտել # վերահրապարակում}}"
+
+msgid "{score}, full time"
+msgstr "{score}, ավարտված է"
+
+msgid "{score}, live"
+msgstr "{score}, ընթացքի մեջ"
+
+msgid "{serviceName} removed your content for violating our <0>Community Guidelines</0>."
+msgstr "{serviceName}-ը հեռացրել է բովանդակությունդ՝ մեր <0>համայնքի կանոնները</0> խախտելու համար։"
+
+msgid "{sourceName} unavailable"
+msgstr "{sourceName}-ն անհասանելի է"
+
+msgid "{timeElapsed} on <0>{appName}</0>"
+msgstr "{timeElapsed}՝ <0>{appName}</0>-ում"
+
+msgid "{title} is your default interest"
+msgstr "{title}-ը քո լռելյայն հետաքրքրությունն է"
+
+msgid "{title}, already pinned on the front page"
+msgstr "{title}-ը արդեն ամրացված է գլխավոր էջում"
+
+msgid "{title}. {description}"
+msgstr "{title}։ {description}"
+
+msgid "{total, plural, one {# comment} other {# comments}} in {momentCount, plural, one {# moment} other {# moments}}"
+msgstr "{total, plural, one {# մեկնաբանություն} other {# մեկնաբանություն}}՝ {momentCount, plural, one {# պահում} other {# պահում}}"
+
+msgid "{totalLabel} · {linked} along the video · {wholeVideo} on the whole video"
+msgstr "{totalLabel} · {linked}՝ տեսանյութի ընթացքում · {wholeVideo}՝ ամբողջ տեսանյութի վերաբերյալ"
+
+msgid "{userName} is a trusted verifier"
+msgstr "{userName}-ը վստահելի հաստատող է"
+
+msgid "{userName} is verified"
+msgstr "{userName}-ի հաշիվը հաստատված է"
+
+msgid "{userName}'s verifications"
+msgstr "{userName}-ի հաստատումները"
+
+msgid "{whenText} · your time"
+msgstr "{whenText} · քո տեղական ժամանակով"
+
+msgid "@{0} on Bluesky"
+msgstr "@{0}՝ Bluesky-ում"
+
+msgid "+{MEDIA_TIME_NUDGE_SECONDS} s"
+msgstr "+{MEDIA_TIME_NUDGE_SECONDS} վ"
+
+msgid "<0>{0}</0> is included in your Starter Pack"
+msgstr "<0>{0}</0>-ն ներառված է մեկնարկային հավաքածուում"
+
+msgid "<0>{0}</0> members"
+msgstr "<0>{0}</0> անդամ"
+
+msgid "<0>{displayName}</0><1/><2> added you</2>"
+msgstr "<0>{displayName}</0><1/><2> ավելացրել է քեզ</2>"
+
+msgid "−{MEDIA_TIME_NUDGE_SECONDS} s"
+msgstr "−{MEDIA_TIME_NUDGE_SECONDS} վ"
+
+msgid "A moderator reviewed your appeal and reversed the original decision. Your post has been restored and is visible again."
+msgstr "Վերահսկող մասնագետը քննել է բողոքարկումդ և հետարկել սկզբնական որոշումը։ Հրապարակումդ վերականգնվել է և կրկին տեսանելի է։"
+
+msgid "Account {authorName}"
+msgstr "{authorName} հաշիվ"
+
+msgid "Accounts with a scalloped check mark <0><1/></0> are trusted verifiers. They can verify individual accounts."
+msgstr "<0><1/></0> հատուկ հաստատման նշանով հաշիվները վստահելի հաստատողներ են։ Նրանք կարող են հաստատել առանձին հաշիվներ։"
+
+msgid "Add {displayName} to Starter Pack"
+msgstr "Ավելացնել {displayName}-ին մեկնարկային հավաքածուում"
+
+msgid "Add {title}"
+msgstr "Ավելացնել {title}"
+
+msgid "Add a comment at {time}"
+msgstr "Ավելացնել մեկնաբանություն {time} պահին"
+
+msgid "Add a temporary live status to your profile. When someone clicks on your avatar, they’ll see information about your live event."
+msgstr "Անձնական էջիդ ավելացրու ուղիղ եթերի ժամանակավոր կարգավիճակ։ Երբ որևէ մեկը սեղմի անձնական նկարիդ, կտեսնի ուղիղ միջոցառման մասին տեղեկությունները։"
+
+msgid "All {0}"
+msgstr "Բոլոր {0}"
+
+msgid "All of {name}"
+msgstr "Ամբողջ {name}"
+
+msgid "Allow users in {0} to reply"
+msgstr "Թույլատրել {0}-ի օգտատերերին պատասխանել"
+
+msgid "Alt text will be truncated. {MAX_ALT_TEXT, plural, other {Limit: {0} characters.}}"
+msgstr "Այլընտրանքային տեքստը կկրճատվի։ {MAX_ALT_TEXT, plural, other {Սահմանաչափը՝ {0} նիշ։}}"
+
+msgid "An error occurred while hiding suggestion. {0}"
+msgstr "Առաջարկը թաքցնելիս սխալ է տեղի ունեցել։ {0}"
+
+msgid "An error occurred. {0}"
+msgstr "Սխալ է տեղի ունեցել։ {0}"
+
+msgid "Answer the comments at {time}"
+msgstr "Պատասխանել {time} պահի մեկնաբանություններին"
+
+msgid "Appeal \"{0}\" label"
+msgstr "Բողոքարկել «{0}» նշումը"
+
+msgid "Are you searching for posts in {0} or {1}?"
+msgstr "Հրապարակումներ ես որոնում {0} թե՞ {1} լեզվով։"
+
+msgid "Are you searching for posts in {0}?"
+msgstr "Հրապարակումներ ես որոնում {0} լեզվո՞վ։"
+
+msgid "Are you searching for posts in {0}or {1}?"
+msgstr "Հրապարակումներ ես որոնում {0} թե՞ {1} լեզվով։"
+
+msgid "Are you sure you want to delete this message? The message will be deleted for you, but not for the other participants."
+msgstr "Վստա՞հ ես, որ ցանկանում ես ջնջել այս հաղորդագրությունը։ Այն կջնջվի միայն քեզ համար, ոչ թե մյուս մասնակիցների։"
+
+msgid "Are you sure you want to leave this conversation? Your messages will be deleted for you, but not for the other participants."
+msgstr "Վստա՞հ ես, որ ցանկանում ես լքել այս զրույցը։ Հաղորդագրություններդ կջնջվեն միայն քեզ համար, ոչ թե մյուս մասնակիցների։"
+
+msgid "Are you the person depicted, or an authorized representative acting on behalf of the person depicted?"
+msgstr "Դու պատկերված ա՞նձն ես, թե՞ նրա անունից հանդես եկող լիազորված ներկայացուցիչը։"
+
+msgid "Are you writing in <0>{suggestedLanguageName}</0>?"
+msgstr "Գրում ես <0>{suggestedLanguageName}</0> լեզվո՞վ։"
+
+msgid "Article by {authorName}"
+msgstr "Հոդվածի հեղինակ՝ {authorName}"
+
+msgid "at {time}"
+msgstr "ժամը՝ {time}"
+
+msgid "Based on your device's location, we think you're in <0>{region}</0>."
+msgstr "Ըստ սարքիդ գտնվելու վայրի՝ կարծում ենք, որ դու <0>{region}</0> տարածաշրջանում ես։"
+
+msgid "Based on your device's location, you're still in a region that requires age assurance."
+msgstr "Ըստ սարքիդ գտնվելու վայրի՝ դեռ տարիքի հաստատում պահանջող տարածաշրջանում ես։"
+
+msgid "Based on your network, we think you're in <0>{region}</0>. This estimate may be inaccurate if you're using a VPN."
+msgstr "Ըստ ցանցիդ՝ կարծում ենք, որ դու <0>{region}</0> տարածաշրջանում ես։ Այս գնահատականը կարող է սխալ լինել, եթե VPN ես օգտագործում։"
+
+msgid "Before you can get notifications for {name}'s posts, you must first verify your email."
+msgstr "{name}-ի հրապարակումների մասին ծանուցումներ ստանալուց առաջ պետք է հաստատես էլ․ փոստիդ հասցեն։"
+
+msgid "Blocking will not prevent labels from being applied on your account, but it will stop this account from replying in your threads or interacting with you."
+msgstr "Արգելափակումը չի կանխի հաշվիդ նշագրումը, սակայն այս հաշիվը չի կարողանա պատասխանել հրապարակումների շարքերիդ կամ փոխգործակցել քեզ հետ։"
+
+msgid "Bluesky cannot confirm the authenticity of the claimed date."
+msgstr "Bluesky-ն չի կարող հաստատել նշված ամսաթվի իսկությունը։"
+
+msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
+msgstr "Bluesky-ն օգնում է ընկերներին գտնել միմյանց՝ ստեղծելով կոդավորված թվային հետք, որը կոչվում է հեշ, և որոնելով համընկնող հեշերը։"
+
+msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
+msgstr "Bluesky-ն բաց ցանց է, որտեղ կարող ես ընտրել հոսթինգի մատակարարիդ։ Եթե մշակող ես, կարող ես գործարկել սեփական սերվերդ։"
+
+msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
+msgstr "Bluesky-ն բաց ցանց է, որտեղ կարող ես ընտրել սեփական մատակարարիդ։ Եթե նոր ես այստեղ, խորհուրդ ենք տալիս օգտագործել լռելյայն Bluesky Social տարբերակը։"
+
+msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
+msgstr "Bluesky-ն կոնտակտներդ պահպանում է կոդավորված տվյալների տեսքով։ Կոնտակտները հեռացնելիս այդ տվյալներն անմիջապես կջնջվեն։"
+
+msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgstr "Bluesky-ն հաշիվդ չի ցուցադրի մուտք չգործած օգտատերերին և մյուս հավելվածներին ևս կխնդրի նույնն անել։ Այլ հավելվածները կարող են չկատարել այս խնդրանքը։ Սա հաշիվդ մասնավոր չի դարձնում։"
+
+msgid "Browse posts about {displayName}"
+msgstr "Դիտել {displayName} թեմայով հրապարակումները"
+
+msgid "Browse posts tagged with {displayName}"
+msgstr "Դիտել {displayName} պիտակով հրապարակումները"
+
+msgid "Browse Starter Pack {displayName}"
+msgstr "Դիտել {displayName} մեկնարկային հավաքածուն"
+
+msgid "Browse topic {displayName}"
+msgstr "Դիտել {displayName} թեման"
+
+msgid "By {authorName}"
+msgstr "Հեղինակ՝ {authorName}"
+
+msgid "By {name}"
+msgstr "Հեղինակ՝ {name}"
+
+msgid "By <0>{ownerDisplayName}</0>"
+msgstr "Հեղինակ՝ <0>{ownerDisplayName}</0>"
+
+msgid "By clicking \"Continue\" you acknowledge that you understand and agree to these updates."
+msgstr "Սեղմելով «Շարունակել»՝ հաստատում ես, որ հասկանում և ընդունում ես այս թարմացումները։"
+
+msgid "By continuing, you consent to this use. You may change your mind any time by visiting settings. <0>Learn more</0>"
+msgstr "Շարունակելով՝ համաձայնում ես տվյալների այս օգտագործմանը։ Ցանկացած պահի կարող ես փոխել որոշումդ կարգավորումներում։ <0>Իմանալ ավելին</0>"
+
+msgid "Changes to the Starter Pack will not be reflected in the list after creation. The list will be an independent copy."
+msgstr "Մեկնարկային հավաքածուի փոփոխությունները ստեղծումից հետո չեն արտացոլվի ցանկում։ Ցանկն անկախ պատճեն կլինի։"
+
+msgid "Chat title changed to {0}"
+msgstr "Զրույցի վերնագիրը փոխվել է՝ {0}"
+
+msgid "Choose at least {MIN_ONBOARDING_INTERESTS}"
+msgstr "Ընտրիր առնվազն {MIN_ONBOARDING_INTERESTS}"
+
+msgid "Choose at least {MIN_ONBOARDING_INTERESTS} to help personalize your feed. You can change these anytime."
+msgstr "Ընտրիր առնվազն {MIN_ONBOARDING_INTERESTS} հետաքրքրություն՝ լրահոսդ անհատականացնելու համար։ Կարող ես դրանք փոխել ցանկացած պահի։"
+
+msgid "Choose the content service that supplies profiles, posts, and most feeds. This kind of service is sometimes called an AppView. This setting applies to every account on this device."
+msgstr "Ընտրիր անձնական էջերը, հրապարակումները և լրահոսերի մեծ մասը տրամադրող բովանդակության ծառայությունը։ Այսպիսի ծառայությունը երբեմն կոչվում է AppView։ Կարգավորումը վերաբերում է սարքի բոլոր հաշիվներին։"
+
+msgid "Choose where avatars, banners, and post images load from. This setting applies to every account on this device."
+msgstr "Ընտրիր անձնական նկարների, շապիկների և հրապարակումների պատկերների բեռնման աղբյուրը։ Կարգավորումը վերաբերում է սարքի բոլոր հաշիվներին։"
+
+msgid "Choose which service the “Translate” button opens. DeepL and LibreTranslate are privacy-friendly alternatives to Google."
+msgstr "Ընտրիր, թե որ ծառայությունն է բացում «Թարգմանել» կոճակը։ DeepL-ը և LibreTranslate-ը Google-ի՝ գաղտնիությանը նպաստող այլընտրանքներ են։"
+
+msgid "Choose your own timeline! Feeds built by the community help you find content you love."
+msgstr "Ընտրիր սեփական լրահոսդ։ Համայնքի ստեղծած լրահոսերն օգնում են գտնել սիրելի բովանդակություն։"
+
+msgid "Compose posts up to {0, plural, other {# characters}} in length"
+msgstr "Ստեղծիր առավելագույնը {0, plural, other {# նիշ}} պարունակող հրապարակումներ"
+
+msgid "Contact sync is not available on this device, as the app is unable to access your contacts."
+msgstr "Կոնտակտների համաժամացումը հասանելի չէ այս սարքում, քանի որ հավելվածը չի կարող հասանելիություն ստանալ կոնտակտներիդ։"
+
+msgid "Continue as {0} (currently signed in)"
+msgstr "Շարունակել որպես {0} (ներկայումս մուտք գործած հաշիվ)"
+
+msgid "Copy private app data between content services without changing which service is active. You can run the transfer again later."
+msgstr "Պատճենիր հավելվածի մասնավոր տվյալները բովանդակության ծառայությունների միջև՝ առանց ակտիվ ծառայությունը փոխելու։ Հետագայում կարող ես կրկին կատարել փոխանցումը։"
+
+msgid "Copy the selected data from {0} to {1}? Existing items at the destination will be kept. Notification preferences at the destination will be replaced."
+msgstr "Պատճենե՞լ ընտրված տվյալները {0}-ից {1}։ Ստացող ծառայության առկա տարրերը կպահպանվեն, իսկ ծանուցումների նախընտրությունները կփոխարինվեն։"
+
+msgid "Could not follow all matches. {0}"
+msgstr "Չհաջողվեց հետևել բոլոր համընկնող հաշիվներին։ {0}"
+
+msgid "Could not save changes: {0}"
+msgstr "Չհաջողվեց պահպանել փոփոխությունները՝ {0}"
+
+msgid "Could not upload contacts. {0}"
+msgstr "Չհաջողվեց վերբեռնել կոնտակտները։ {0}"
+
+msgid "Could not upload contacts. You need to re-verify your phone number to proceed"
+msgstr "Չհաջողվեց վերբեռնել կոնտակտները։ Շարունակելու համար պետք է կրկին հաստատես հեռախոսահամարդ։"
+
+msgid "Couldn’t change your handle. Your session may need an extra permission from your server to do this."
+msgstr "Չհաջողվեց փոխել օգտանունդ։ Դրա համար աշխատաշրջանիդ կարող է անհրաժեշտ լինել սերվերի լրացուցիչ թույլտվությունը։"
+
+msgid "Couldn’t open {label}"
+msgstr "Չհաջողվեց բացել {label}"
+
+msgid "Current · {0}"
+msgstr "Ընթացիկ · {0}"
+
+msgid "Ditch the trolls and clickbait. Find real people and conversations that matter to you."
+msgstr "Հրաժարվիր սադրիչներից և խաբուսիկ վերնագրերից։ Գտիր իրական մարդկանց ու քեզ կարևոր զրույցներ։"
+
+msgid "Don't worry! All existing messages and settings are saved and will be available after you verify you're an adult."
+msgstr "Մի անհանգստացիր։ Առկա բոլոր հաղորդագրություններն ու կարգավորումները պահպանված են և հասանելի կլինեն չափահաս լինելդ հաստատելուց հետո։"
+
+msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
+msgstr "Քո տարածաշրջանի օրենքների համաձայն՝ Bluesky-ի որոշ գործառույթներ սահմանափակված են մինչև չափահաս լինելդ հաստատելը։"
+
+msgid "Either the creator of this list has blocked you or you have blocked the creator."
+msgstr "Կամ այս ցանկի հեղինակն է արգելափակել քեզ, կամ դու՝ հեղինակին։"
+
+msgid "Embed this post in your website. Simply copy the following snippet and paste it into the HTML code of your website."
+msgstr "Ներկառուցիր այս հրապարակումը կայքիդ մեջ։ Պատճենիր հետևյալ հատվածը և տեղադրիր կայքիդ HTML կոդում։"
+
+msgid "Enable notifications for an account by visiting their profile and pressing the <0>bell icon</0> <1/>."
+msgstr "Հաշվի ծանուցումները միացնելու համար այցելիր նրա անձնական էջ և սեղմիր <0>զանգակի պատկերակը</0> <1/>։"
+
+msgid "Enter the 6-digit code sent to {prettyNumber}"
+msgstr "Մուտքագրիր {prettyNumber} համարին ուղարկված 6 նիշանոց կոդը"
+
+msgid "Enter the email you used to create your account. We'll send you a \"reset code\" so you can set a new password."
+msgstr "Մուտքագրիր հաշիվ ստեղծելիս օգտագործած էլ․ փոստիդ հասցեն։ Կուղարկենք վերականգնման կոդ, որպեսզի նոր գաղտնաբառ սահմանես։"
+
+msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
+msgstr "Արտաքին մեդիան կարող է թույլ տալ կայքերին տեղեկություններ հավաքել քո և սարքիդ մասին։ Ոչ մի տեղեկություն չի ուղարկվում կամ պահանջվում մինչև «Նվագարկել» կոճակը սեղմելը։"
+
+msgid "Failed to disconnect Germ DM. Error: {0}"
+msgstr "Չհաջողվեց անջատել Germ DM-ը։ Սխալ՝ {0}"
+
+msgid "Failed to reconnect Germ DM. Error: {0}"
+msgstr "Չհաջողվեց կրկին միացնել Germ DM-ը։ Սխալ՝ {0}"
+
+msgid "Failed to remove data due to a network error, please check your internet connection."
+msgstr "Ցանցային սխալի պատճառով չհաջողվեց հեռացնել տվյալները։ Ստուգիր համացանցային կապդ։"
+
+msgid "Failed to remove data. {0}"
+msgstr "Չհաջողվեց հեռացնել տվյալները։ {0}"
+
+msgid "Failed to save image: {0}"
+msgstr "Չհաջողվեց պահպանել պատկերը՝ {0}"
+
+msgid "Feeds are custom algorithms that users build with a little coding expertise. <0>See this guide</0> for more information."
+msgstr "Լրահոսերն անհատական ալգորիթմներ են, որոնք օգտատերերը ստեղծում են ծրագրավորման որոշակի գիտելիքներով։ Մանրամասների համար <0>դիտիր այս ուղեցույցը</0>։"
+
+msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgstr "Գտիր ընկերներիդ Bluesky-ում՝ հաստատելով հեռախոսահամարդ և համադրելով կոնտակտներդ։ Մենք պաշտպանում ենք տեղեկություններդ, իսկ հետագա քայլերը դու ես որոշում։ <0>Իմանալ ավելին</0>"
+
+msgid "Followed by <0>{0}</0>"
+msgstr "Հետևում է <0>{0}</0>-ն"
+
+msgid "Followed by <0>{0}</0> and {1, plural, one {# other} other {# others}}"
+msgstr "Հետևում են <0>{0}</0>-ն և ևս {1, plural, one {# օգտատեր} other {# օգտատեր}}"
+
+msgid "Followed by <0>{0}</0> and <1>{1}</1>"
+msgstr "Հետևում են <0>{0}</0>-ն և <1>{1}</1>-ը"
+
+msgid "Followed by <0>{0}</0>, <1>{1}</1>, and {2, plural, one {# other} other {# others}}"
+msgstr "Հետևում են <0>{0}</0>-ն, <1>{1}</1>-ը և ևս {2, plural, one {# օգտատեր} other {# օգտատեր}}"
+
+msgid "Followers of @{0} that you know"
+msgstr "@{0}-ի՝ քեզ ծանոթ հետևորդները"
+
+msgid "For more information about our appeals and redress process, please see our <0>Terms of Service</0>."
+msgstr "Բողոքարկման և իրավունքի վերականգնման գործընթացի մասին մանրամասների համար ծանոթացիր մեր <0>օգտագործման պայմաններին</0>։"
+
+msgid "For organizational accounts, confirm based on the person who is responsible for the account."
+msgstr "Կազմակերպության հաշիվների դեպքում հաստատիր՝ ելնելով հաշվի համար պատասխանատու անձի տվյալներից։"
+
+msgid "For security reasons, we’ll need to send a confirmation code to your email address <0>{currentEmail}</0>."
+msgstr "Անվտանգության նկատառումներով անհրաժեշտ է հաստատման կոդ ուղարկել <0>{currentEmail}</0> հասցեիդ։"
+
+msgid "Further violations of our Community Guidelines could lead to permanent suspension."
+msgstr "Համայնքի կանոնների հետագա խախտումները կարող են հանգեցնել հաշվի վերջնական կասեցման։"
+
+msgid "Get notifications for Starter Pack joins, verification, and other activity."
+msgstr "Ստացիր ծանուցումներ մեկնարկային հավաքածուին միանալու, հաստատման և այլ ակտիվության մասին։"
+
+msgid "Get notified of new posts from {name}"
+msgstr "Ստանալ {name}-ի նոր հրապարակումների ծանուցումներ"
+
+msgid "Get notified when {name} posts"
+msgstr "Ստանալ ծանուցում, երբ {name}-ը հրապարակում է"
+
+msgid "Have we got your location wrong? <0>Tap here to update your location with GPS.</0>"
+msgstr "Սխա՞լ ենք որոշել գտնվելու վայրդ։ <0>Սեղմիր այստեղ՝ GPS-ի միջոցով թարմացնելու համար։</0>"
+
+msgid "Help people know you're not a bot by uploading a picture or creating an avatar."
+msgstr "Վերբեռնիր նկար կամ ստեղծիր անձնական պատկեր, որպեսզի մարդիկ իմանան, որ բոտ չես։"
+
+msgid "Hmm, it looks like you're signed in with an <0>App Password</0>. To set your birthdate, you'll need to sign in with your main account password, or ask whomever controls this account to do so."
+msgstr "Կարծես մուտք ես գործել <0>հավելվածի գաղտնաբառով</0>։ Ծննդյան ամսաթիվդ սահմանելու համար մուտք գործիր հաշվի հիմնական գաղտնաբառով կամ խնդրիր հաշիվը կառավարող անձին դա անել։"
+
+msgid "Hmm, it seems we weren't able to compute your level of access. Please try again."
+msgstr "Չհաջողվեց որոշել հասանելիությանդ մակարդակը։ Կրկին փորձիր։"
+
+msgid "Hmm, some kind of issue occurred when contacting the feed server. Please let the feed owner know about this issue."
+msgstr "Լրահոսի սերվերին միանալիս խնդիր է առաջացել։ Տեղեկացրու լրահոսի սեփականատիրոջը։"
+
+msgid "Hmm, the feed server appears to be misconfigured. Please let the feed owner know about this issue."
+msgstr "Լրահոսի սերվերը կարծես սխալ է կարգավորված։ Տեղեկացրու լրահոսի սեփականատիրոջը։"
+
+msgid "Hmm, the feed server appears to be offline. Please let the feed owner know about this issue."
+msgstr "Լրահոսի սերվերը կարծես անջատված է։ Տեղեկացրու լրահոսի սեփականատիրոջը։"
+
+msgid "Hmm, the feed server gave a bad response. Please let the feed owner know about this issue."
+msgstr "Լրահոսի սերվերը սխալ պատասխան է վերադարձրել։ Տեղեկացրու լրահոսի սեփականատիրոջը։"
+
+msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
+msgstr "Համաձայնում եմ, որ Bluesky-ն օգտագործի կոնտակտներս փոխադարձ ընկերներ գտնելու համար և պահպանի հեշավորված տվյալները համադրման նպատակով, մինչև հրաժարվեմ։"
+
+msgid "I understand my topic and source selections will be published as a public record linked to my account, and agree to share them."
+msgstr "Հասկանում եմ, որ թեմաների և աղբյուրների ընտրություններս կհրապարակվեն որպես հաշվիս հետ կապված հանրային գրառում, և համաձայնում եմ կիսվել դրանցով։"
+
+msgid "If you are not yet an adult according to the laws of your country, your parent or legal guardian must read these Terms on your behalf."
+msgstr "Եթե երկրի օրենքների համաձայն դեռ չափահաս չես, ծնողդ կամ օրինական խնամակալդ պետք է քո անունից կարդա այս պայմանները։"
+
+msgid "If you have your own domain, you can use that as your handle. This lets you self-verify your identity. <0>Learn more here.</0>"
+msgstr "Եթե սեփական տիրույթ ունես, կարող ես այն օգտագործել որպես օգտանուն։ Դա թույլ է տալիս ինքնուրույն հաստատել ինքնությունդ։ <0>Իմանալ ավելին։</0>"
+
+msgid "If you want to restrict who can receive notifications for your account's activity, you can change this in <0>Settings → Privacy and Security</0>."
+msgstr "Եթե ցանկանում ես սահմանափակել հաշվիդ ակտիվության մասին ծանուցում ստացողներին, փոխիր դա <0>Կարգավորումներ → Գաղտնիություն և անվտանգություն</0> բաժնում։"
+
+msgid "Images cannot be saved unless permission is granted to access your photo library."
+msgstr "Պատկերները հնարավոր չէ պահպանել առանց լուսանկարներիդ պահոցի հասանելիության թույլտվության։"
+
+msgid "in reply to <0>{subject}</0>: {previewNode}"
+msgstr "ի պատասխան <0>{subject}</0>-ի՝ {previewNode}"
+
+msgid "Include or exclude matching posts (currently: {0})"
+msgstr "Ներառել կամ բացառել համապատասխան հրապարակումները (այժմ՝ {0})"
+
+msgid "Include posts and/or replies (currently: {currentLabel})"
+msgstr "Ներառել հրապարակումներ և/կամ պատասխաններ (այժմ՝ {currentLabel})"
+
+msgid "Include video timestamp ({videoTimestamp})"
+msgstr "Ներառել տեսանյութի ժամանակային նշումը ({videoTimestamp})"
+
+msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
+msgstr "Նշումներն օգտատերերի և բովանդակության մասին լրացուցիչ տեղեկություններ են։ Դրանք կարող են օգտագործվել բովանդակությունը թաքցնելու, զգուշացնելու և դասակարգելու համար։"
+
+msgid "Like ({0, plural, one {# like} other {# likes}})"
+msgstr "Հավանել ({0, plural, one {# հավանում} other {# հավանում}})"
+
+msgid "Liked by {0, plural, one {# user} other {# users}}"
+msgstr "Հավանել է {0, plural, one {# օգտատեր} other {# օգտատեր}}"
+
+msgid "Liked by {likeCount, plural, one {# user} other {# users}}"
+msgstr "Հավանել է {likeCount, plural, one {# օգտատեր} other {# օգտատեր}}"
+
+msgid "List description is too long. {DESCRIPTION_MAX_GRAPHEMES, plural, other {The maximum number of characters is #.}}"
+msgstr "Ցանկի նկարագրությունը չափազանց երկար է։ {DESCRIPTION_MAX_GRAPHEMES, plural, other {Նիշերի առավելագույն քանակը # է։}}"
+
+msgid "List name is too long. {DISPLAY_NAME_MAX_GRAPHEMES, plural, other {The maximum number of characters is #.}}"
+msgstr "Ցանկի անունը չափազանց երկար է։ {DISPLAY_NAME_MAX_GRAPHEMES, plural, other {Նիշերի առավելագույն քանակը # է։}}"
+
+msgid "Members could not be added because one of the selected accounts has blocked you."
+msgstr "Չհաջողվեց ավելացնել անդամներին, քանի որ ընտրված հաշիվներից մեկն արգելափակել է քեզ։"
+
+msgid "Members could not be added because you have blocked one of the selected accounts."
+msgstr "Չհաջողվեց ավելացնել անդամներին, քանի որ արգելափակել ես ընտրված հաշիվներից մեկը։"
+
+msgid "Need to report a copyright violation, legal request, or regulatory compliance issue?"
+msgstr "Անհրաժե՞շտ է հաղորդել հեղինակային իրավունքի խախտման, իրավական պահանջի կամ կարգավորող պահանջների պահպանման խնդրի մասին։"
+
+msgid "No more posts or replies found in recent activity. Older posts are unavailable at this time."
+msgstr "Վերջին ակտիվության մեջ այլ հրապարակումներ կամ պատասխաններ չեն գտնվել։ Ավելի հին հրապարակումներն այս պահին անհասանելի են։"
+
+msgid "No posts here yet. Click the {bell} bell icon on someone’s profile to keep up with their activity."
+msgstr "Այստեղ դեռ հրապարակումներ չկան։ Սեղմիր որևէ անձի էջի {bell} զանգակի պատկերակը՝ նրա ակտիվությանը հետևելու համար։"
+
+msgid "No posts here yet. Tap the {bell} bell icon on someone’s profile to keep up with their activity."
+msgstr "Այստեղ դեռ հրապարակումներ չկան։ Սեղմիր որևէ անձի էջի {bell} զանգակի պատկերակը՝ նրա ակտիվությանը հետևելու համար։"
+
+msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
+msgstr "Վերջին ակտիվության մեջ հրապարակումներ կամ պատասխաններ չեն գտնվել։ Ավելի հին հրապարակումներն այս պահին անհասանելի են։"
+
+msgid "Not every content service supports every feature. When needed, the app may still use Bluesky for features the selected service doesn’t support."
+msgstr "Բովանդակության բոլոր ծառայությունները չեն աջակցում բոլոր գործառույթներին։ Անհրաժեշտության դեպքում հավելվածը կարող է օգտագործել Bluesky-ն՝ ընտրված ծառայության չաջակցվող գործառույթների համար։"
+
+msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgstr "Նշում․ Bluesky-ն Atmosphere բաց հանրային ցանցի մաս է։ Այս կարգավորումներով մյուս հավելվածներին և կայքերին խնդրում ես սահմանափակել տեսանելիությունդ, սակայն նրանք կարող են չկատարել խնդրանքը։ Հանրային բովանդակությունդ դեռ կարող է հայտնվել այլ վայրերում։"
+
+msgid "Notification preferences from the source replace notification preferences at the destination. Other selected data is added without removing destination-only items."
+msgstr "Սկզբնաղբյուրի ծանուցումների նախընտրությունները փոխարինում են ստացող ծառայության համապատասխան նախընտրություններին։ Մյուս ընտրված տվյալներն ավելացվում են՝ առանց միայն ստացող ծառայությունում առկա տարրերը հեռացնելու։"
+
+msgid "Only use a content service you trust. Different services may return different content and apply different moderation policies."
+msgstr "Օգտագործիր միայն այն բովանդակության ծառայությունը, որին վստահում ես։ Տարբեր ծառայություններ կարող են տարբեր բովանդակություն տրամադրել և վերահսկման տարբեր քաղաքականություններ կիրառել։"
+
+msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
+msgstr "Մեր վերահսկող մասնագետները քննել են բողոքները և որոշել անջատել Bluesky-ի զրույցների հասանելիությունդ։"
+
+msgid "Permission to access your photo library was denied. Please enable it in your system settings."
+msgstr "Լուսանկարներիդ պահոցի հասանելիությունը մերժվել է։ Միացրու այն համակարգային կարգավորումներում։"
+
+msgid "Please check your email inbox for further instructions. It may take a minute or two to arrive."
+msgstr "Ստուգիր էլ․ փոստդ՝ հետագա հրահանգների համար։ Նամակը կարող է հասնել մեկ կամ երկու րոպեից։"
+
+msgid "Please enter a valid, non-temporary email address. You may need to access this email in the future."
+msgstr "Մուտքագրիր վավեր, ոչ ժամանակավոր էլ․ փոստի հասցե։ Հետագայում կարող է անհրաժեշտ լինել օգտվել դրանից։"
+
+msgid "Please explain why you think this label was incorrectly applied by {0}"
+msgstr "Բացատրիր, թե ինչու ես կարծում, որ {0}-ն այս նշումը սխալ է կիրառել"
+
+msgid "Please sign in as @{0}"
+msgstr "Մուտք գործիր որպես @{0}"
+
+msgctxt "english-only-resource"
+msgid "Please submit your report through the Report non-consensual intimate imagery (NCII) form."
+msgstr "Բողոքդ ուղարկիր առանց համաձայնության տարածված ինտիմ պատկերների (NCII) մասին հաղորդման ձևով։"
+
+msgid "Post failed to upload. Please check your Internet connection and try again."
+msgstr "Չհաջողվեց վերբեռնել հրապարակումը։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "Posts can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many posts, since it can result in no posts being shown."
+msgstr "Հրապարակումները կարող են լռեցվել ըստ տեքստի, պիտակների կամ երկուսի։ Խորհուրդ ենք տալիս խուսափել բազմաթիվ հրապարակումներում հանդիպող տարածված բառերից, քանի որ արդյունքում կարող են ընդհանրապես հրապարակումներ չցուցադրվել։"
+
+msgid "Rate limit exceeded – you've tried to change your handle too many times in a short period. Please wait a minute before trying again."
+msgstr "Սահմանաչափը գերազանցված է․ կարճ ժամանակում չափազանց շատ անգամ ես փորձել փոխել օգտանունդ։ Կրկին փորձիր մեկ րոպե անց։"
+
+msgid "Read {0, plural, one {# more reply} other {# more replies}}"
+msgstr "{0, plural, one {Կարդալ ևս # պատասխան} other {Կարդալ ևս # պատասխան}}"
+
+msgid "Replies ({hiddenReplyCount, plural, one {# reply} other {# replies}})"
+msgstr "Պատասխաններ ({hiddenReplyCount, plural, one {# պատասխան} other {# պատասխան}})"
+
+msgid "Reply ({0, plural, one {# reply} other {# replies}})"
+msgstr "Պատասխանել ({0, plural, one {# պատասխան} other {# պատասխան}})"
+
+msgid "Repost ({0, plural, one {# repost} other {# reposts}})"
+msgstr "Վերահրապարակել ({0, plural, one {# վերահրապարակում} other {# վերահրապարակում}})"
+
+msgid "See all {0, plural, one {# post} other {# posts}}"
+msgstr "{0, plural, one {Դիտել բոլոր # հրապարակումները} other {Դիտել բոլոր # հրապարակումները}}"
+
+msgid "Select from your lists <0>{numberOfListsSelected, plural, other {(# selected)}}</0>"
+msgstr "Ընտրել քո ցանկերից <0>{numberOfListsSelected, plural, other {(ընտրված է #)}}</0>"
+
+msgid "Some account features may be restricted. Strikes come off your record over time."
+msgstr "Հաշվի որոշ գործառույթներ կարող են սահմանափակվել։ Գրանցված խախտումները ժամանակի ընթացքում հանվում են հաշվից։"
+
+msgid "Something wasn't quite right with the data you're trying to report. Please contact support."
+msgstr "Խնդիր կա այն տվյալների հետ, որոնց վերաբերյալ փորձում ես բողոք ներկայացնել։ Կապ հաստատիր աջակցության ծառայության հետ։"
+
+msgid "Starter Packs let you easily share your favorite feeds and people with your friends."
+msgstr "Մեկնարկային հավաքածուները թույլ են տալիս հեշտությամբ կիսվել սիրելի լրահոսերով և մարդկանցով ընկերներիդ հետ։"
+
+msgid "Starter Packs let you share your favorite feeds and people with your friends."
+msgstr "Մեկնարկային հավաքածուները թույլ են տալիս կիսվել սիրելի լրահոսերով և մարդկանցով ընկերներիդ հետ։"
+
+msgid "Tell us why you believe this decision was a mistake. We will review your appeal along with the original content."
+msgstr "Բացատրիր, թե ինչու ես կարծում, որ այս որոշումը սխալ էր։ Կքննենք բողոքարկումդ սկզբնական բովանդակության հետ միասին։"
+
+msgid "Thanks for your report. We’ll look into it and take action in accordance with our <0>Community Guidelines</0>."
+msgstr "Շնորհակալություն բողոքիդ համար։ Կքննենք այն և գործողություններ կկատարենք մեր <0>համայնքի կանոնների</0> համաձայն։"
+
+msgid "Thanks, you have successfully verified your email address. You can close this dialog."
+msgstr "Շնորհակալություն, էլ․ փոստիդ հասցեն հաջողությամբ հաստատված է։ Կարող ես փակել այս պատուհանը։"
+
+msgid "The following settings will be used as your defaults when creating new posts. You can edit these for a specific post from the composer."
+msgstr "Հետևյալ կարգավորումները կօգտագործվեն որպես լռելյայն՝ նոր հրապարակումներ ստեղծելիս։ Յուրաքանչյուր հրապարակման համար կարող ես դրանք փոխել խմբագրիչում։"
+
+msgid "The verification code you have provided is invalid. Please make sure that you have used the correct verification link or request a new one."
+msgstr "Տրամադրած հաստատման կոդն անվավեր է։ Համոզվիր, որ ճիշտ հաստատման հղում ես օգտագործել կամ պահանջիր նորը։"
+
+msgid "The verification provider was unable to send a code to your phone number. Please check your phone number and try again."
+msgstr "Հաստատման մատակարարը չկարողացավ կոդ ուղարկել հեռախոսահամարիդ։ Ստուգիր համարը և կրկին փորձիր։"
+
+msgid "There is a limit to how often you can change your birthdate. You may need to wait a day or two before updating it again."
+msgstr "Ծննդյան ամսաթիվը փոխելու հաճախականությունը սահմանափակված է։ Հնարավոր է՝ անհրաժեշտ լինի մեկ կամ երկու օր անց կրկին թարմացնել այն։"
+
+msgid "There was an issue removing this feed. Please check your internet connection and try again."
+msgstr "Լրահոսը հեռացնելիս խնդիր է առաջացել։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "There was an issue updating your feeds, please check your internet connection and try again."
+msgstr "Լրահոսերդ թարմացնելիս խնդիր է առաջացել։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "There was an unexpected issue in the application. Please let us know if this happened to you!"
+msgstr "Հավելվածում անսպասելի խնդիր է առաջացել։ Տեղեկացրու մեզ, եթե դա պատահել է քեզ հետ։"
+
+msgid "This account has a checkmark because it's been verified by trusted sources."
+msgstr "Այս հաշիվն ունի հաստատման նշան, քանի որ հաստատվել է վստահելի աղբյուրների կողմից։"
+
+msgid "This account has one or more attempted verifications, but it is not currently verified."
+msgstr "Այս հաշվի համար կատարվել է հաստատման մեկ կամ ավելի փորձ, սակայն ներկայումս այն հաստատված չէ։"
+
+msgid "This account is blocked by one or more of your moderation lists. To unblock, please visit the lists directly and remove this user."
+msgstr "Այս հաշիվն արգելափակված է բովանդակության վերահսկման քո մեկ կամ մի քանի ցանկերի միջոցով։ Արգելափակումը չեղարկելու համար բացիր այդ ցանկերը և հեռացրու օգտատիրոջը։"
+
+msgid "This content could not be appealed. Please reload the notice and try again."
+msgstr "Չհաջողվեց բողոքարկել այս բովանդակությունը։ Կրկին բեռնիր ծանուցումը և փորձիր նորից։"
+
+msgid "This content is hosted by {0}. Do you want to enable external media?"
+msgstr "Այս բովանդակությունը տրամադրում է {0}-ը։ Ցանկանո՞ւմ ես միացնել արտաքին մեդիան։"
+
+msgid "This feature allows users to receive notifications for your new posts and replies. Who do you want to enable this for?"
+msgstr "Այս գործառույթն օգտատերերին թույլ է տալիս ծանուցումներ ստանալ նոր հրապարակումներիդ և պատասխաններիդ մասին։ Ո՞ւմ համար ես ցանկանում միացնել այն։"
+
+msgid "This feature is not available while using an app password. Please sign in with your main password."
+msgstr "Այս գործառույթը հասանելի չէ հավելվածի գաղտնաբառով մուտք գործելիս։ Մուտք գործիր հիմնական գաղտնաբառով։"
+
+msgid "This feature is not available while using an App Password. Please sign in with your main password."
+msgstr "Այս գործառույթը հասանելի չէ հավելվածի գաղտնաբառով մուտք գործելիս։ Մուտք գործիր հիմնական գաղտնաբառով։"
+
+msgid "This label was applied to the entire user account and will appear on all posts."
+msgstr "Այս նշումը կիրառվել է օգտատիրոջ ամբողջ հաշվի նկատմամբ և կհայտնվի բոլոր հրապարակումներում։"
+
+msgid "This moderation service does not support that report reason. Please choose a different reason or moderation service."
+msgstr "Բովանդակության վերահսկման այս ծառայությունը չի աջակցում բողոքի այդ պատճառին։ Ընտրիր այլ պատճառ կամ վերահսկման ծառայություն։"
+
+msgid "This user has requested that their content only be shown to signed-in users."
+msgstr "Այս օգտատերը խնդրել է իր բովանդակությունը ցուցադրել միայն մուտք գործած օգտատերերին։"
+
+msgid "This user is included in the <0>{0}</0> list which you have blocked."
+msgstr "Այս օգտատերը ներառված է քո արգելափակած <0>{0}</0> ցանկում։"
+
+msgid "This user is included in the <0>{0}</0> list which you have muted."
+msgstr "Այս օգտատերը ներառված է քո լռեցրած <0>{0}</0> ցանկում։"
+
+msgid "This will create a new list with the same name, description, and members as this Starter Pack."
+msgstr "Սա կստեղծի այս մեկնարկային հավաքածուի անունով, նկարագրությամբ և անդամներով նոր ցանկ։"
+
+msgid "This will delete \"{0}\" from your muted words. You can always add it back later."
+msgstr "Սա կջնջի «{0}» բառը լռեցված բառերիդ ցանկից։ Հետագայում կարող ես այն կրկին ավելացնել։"
+
+msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
+msgstr "Սա բոլոր օգտատերերի համար կհեռացնի հրապարակումդ այս մեջբերմամբ հրապարակումից և կփոխարինի տեղապահ նշումով։"
+
+msgid "Time remaining: {0, plural, one {# second} other {# seconds}}"
+msgstr "Մնացած ժամանակը՝ {0, plural, one {# վայրկյան} other {# վայրկյան}}"
+
+msgid "To disable the email 2FA method, please verify your access to the email address."
+msgstr "Էլ․ փոստով երկփուլ նույնականացումն անջատելու համար հաստատիր էլ․ փոստի հասցեիդ հասանելիությունը։"
+
+msgid "To disable your email 2FA method, please verify your access to <0>{0}</0>"
+msgstr "Էլ․ փոստով երկփուլ նույնականացումն անջատելու համար հաստատիր <0>{0}</0> հասցեի հասանելիությունը։"
+
+msgid "To log out, <0>click here</0>. Or if you’d prefer, you can <1>delete your account</1>."
+msgstr "Դուրս գալու համար <0>սեղմիր այստեղ</0>։ Կամ ցանկության դեպքում կարող ես <1>ջնջել հաշիվդ</1>։"
+
+msgid "To subscribe or manage your subscription, open {0} in a web browser."
+msgstr "Բաժանորդագրվելու կամ բաժանորդագրությունդ կառավարելու համար բացիր {0}-ն դիտարկիչում։"
+
+msgid "Too many contacts - you've exceeded the number of contacts you can import to find your friends"
+msgstr "Չափազանց շատ կոնտակտներ․ գերազանցել ես ընկերներ գտնելու նպատակով ներմուծվող կոնտակտների սահմանաչափը։"
+
+msgid "Transferring {activeName}…"
+msgstr "Փոխանցվում է {activeName}…"
+
+msgid "Unavailable on {destinationName}"
+msgstr "Անհասանելի է {destinationName}-ում"
+
+msgid "Unavailable on {sourceName}"
+msgstr "Անհասանելի է {sourceName}-ում"
+
+msgid "Undo repost ({0, plural, one {# repost} other {# reposts}})"
+msgstr "Չեղարկել վերահրապարակումը ({0, plural, one {# վերահրապարակում} other {# վերահրապարակում}})"
+
+msgid "Unfortunately, none of your subscribed labelers supports this report type."
+msgstr "Ցավոք, քո բաժանորդագրված նշագրող ծառայություններից ոչ մեկը չի աջակցում բողոքի այս տեսակին։"
+
+msgid "Unlike ({0, plural, one {# like} other {# likes}})"
+msgstr "Հեռացնել հավանումը ({0, plural, one {# հավանում} other {# հավանում}})"
+
+msgid "Username cannot be longer than {MAX_SERVICE_HANDLE_LENGTH, plural, other {# characters}}"
+msgstr "Օգտանունը չի կարող գերազանցել {MAX_SERVICE_HANDLE_LENGTH, plural, other {# նիշը}}"
+
+msgid "We couldn't find an account with that username. Please check that you've typed it correctly, or <0>set your hosting provider manually</0>."
+msgstr "Այս օգտանունով հաշիվ չգտնվեց։ Ստուգիր մուտքագրման ճշտությունը կամ <0>ձեռքով ընտրիր հոսթինգի մատակարարին</0>։"
+
+msgid "We couldn’t load this service’s identity information."
+msgstr "Չհաջողվեց բեռնել այս ծառայության նույնականացման տեղեկությունները։"
+
+msgid "We couldn't load your account settings. Check your internet connection and try again."
+msgstr "Չհաջողվեց բեռնել հաշվիդ կարգավորումները։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "We couldn’t verify this CDN. Check the URL and try again."
+msgstr "Չհաջողվեց հաստատել այս CDN-ը։ Ստուգիր հասցեն և կրկին փորձիր։"
+
+msgid "We couldn’t verify this service. Check the URL and try again."
+msgstr "Չհաջողվեց հաստատել այս ծառայությունը։ Ստուգիր հասցեն և կրկին փորձիր։"
+
+msgid "We couldn’t verify your hosting provider. Check your internet connection, or <0>set your hosting provider manually</0>."
+msgstr "Չհաջողվեց հաստատել հոսթինգի մատակարարիդ։ Ստուգիր համացանցային կապդ կամ <0>ձեռքով ընտրիր մատակարարին</0>։"
+
+msgid "We have sent another verification email to <0>{0}</0>."
+msgstr "<0>{0}</0> հասցեին կրկին հաստատման նամակ ենք ուղարկել։"
+
+msgid "We need to verify your number before we can look for your friends. A verification code will be sent to this number."
+msgstr "Ընկերներիդ որոնելուց առաջ պետք է հաստատենք հեռախոսահամարդ։ Այդ համարին կուղարկվի հաստատման կոդ։"
+
+msgid "We reviewed your appeal. The current status of your content or account is shown below."
+msgstr "Քննել ենք բողոքարկումդ։ Բովանդակությանդ կամ հաշվիդ ընթացիկ կարգավիճակը ցուցադրված է ստորև։"
+
+msgid "We were unable to determine if you are allowed to upload videos. Please try again."
+msgstr "Չհաջողվեց որոշել՝ թույլատրվա՞ծ է քեզ տեսանյութեր վերբեռնել։ Կրկին փորձիր։"
+
+msgid "We're sorry, but we weren't able to load your muted words at this time. Please try again."
+msgstr "Ցավոք, այս պահին չհաջողվեց բեռնել լռեցված բառերդ։ Կրկին փորձիր։"
+
+msgid "We're sorry! You can only subscribe to twenty labelers, and you've reached your limit of twenty."
+msgstr "Ցավոք, կարող ես բաժանորդագրվել առավելագույնը քսան նշագրող ծառայության, և արդեն հասել ես այդ սահմանաչափին։"
+
+msgid "You are verified. You will lose your verification status if you change your handle. <0>Learn more.</0>"
+msgstr "Հաշիվդ հաստատված է։ Օգտանունդ փոխելու դեպքում կկորցնես հաստատված կարգավիճակդ։ <0>Իմանալ ավելին։</0>"
+
+msgid "You can adjust your interests at any time from \"Content and media\" settings."
+msgstr "Ցանկացած պահի կարող ես փոխել հետաքրքրություններդ «Բովանդակություն և մեդիա» կարգավորումներից։"
+
+msgid "You can also download your chat data as a \"JSONL\" file. This file only includes chat messages that you have sent and does not include chat messages that you have received."
+msgstr "Կարող ես նաև ներբեռնել զրույցներիդ տվյալները JSONL ֆայլի տեսքով։ Ֆայլը ներառում է միայն քո ուղարկած, ոչ թե ստացած հաղորդագրությունները։"
+
+msgid "You can appeal once per decision. A different moderator will review the appeal."
+msgstr "Յուրաքանչյուր որոշում կարող ես բողոքարկել մեկ անգամ։ Բողոքարկումը կքննի մեկ այլ վերահսկող մասնագետ։"
+
+msgid "You can only add up to {MAX_GALLERY_IMAGES, plural, other {# images}} per post"
+msgstr "Մեկ հրապարակմանը կարող ես ավելացնել առավելագույնը {MAX_GALLERY_IMAGES, plural, other {# նկար}}"
+
+msgid "You can only save drafts up to 1000 characters. Would you like to discard this post before viewing your drafts?"
+msgstr "Կարող ես պահպանել առավելագույնը 1000 նիշ պարունակող սևագրեր։ Ցանկանո՞ւմ ես չեղարկել այս հրապարակումը սևագրերդ դիտելուց առաջ։"
+
+msgid "You can reactivate your account to continue logging in. Your profile and posts will be visible to other users."
+msgstr "Մուտքը շարունակելու համար կարող ես վերաակտիվացնել հաշիվդ։ Անձնական էջդ և հրապարակումներդ տեսանելի կլինեն մյուս օգտատերերին։"
+
+msgid "You can select up to {MAX_GALLERY_IMAGES, plural, other {# images}} in total."
+msgstr "Ընդհանուր առմամբ կարող ես ընտրել առավելագույնը {MAX_GALLERY_IMAGES, plural, other {# նկար}}։"
+
+msgid "You can submit one account appeal at a time. A different moderator will review the appeal."
+msgstr "Միաժամանակ կարող ես ներկայացնել հաշվի վերաբերյալ մեկ բողոքարկում։ Այն կքննի մեկ այլ վերահսկող մասնագետ։"
+
+msgid "You cannot add more than {EMOJI_REACTION_LIMIT, plural, one {# emoji reaction} other {# emoji reactions}}"
+msgstr "Չես կարող ավելացնել ավելի քան {EMOJI_REACTION_LIMIT, plural, one {# էմոջի արձագանք} other {# էմոջի արձագանք}}"
+
+msgid "You cannot update your birthdate while using an app password. Please sign in with your main password to update your birthdate."
+msgstr "Հավելվածի գաղտնաբառով մուտք գործելիս չես կարող թարմացնել ծննդյան ամսաթիվդ։ Դա անելու համար մուտք գործիր հիմնական գաղտնաբառով։"
+
+msgid "You have been previously removed from this group and can’t join it using this link."
+msgstr "Նախկինում հեռացվել ես այս խմբից և չես կարող միանալ այս հղումով։"
+
+msgid "You have not blocked any accounts yet. To block an account, go to their profile and select \"Block account\" from the menu on their account."
+msgstr "Դեռ որևէ հաշիվ չես արգելափակել։ Հաշիվն արգելափակելու համար բացիր նրա անձնական էջը և ընտրացանկից ընտրիր «Արգելափակել հաշիվը»։"
+
+msgid "You have not muted any accounts yet. To mute an account, go to their profile and select \"Mute account\" from the menu on their account."
+msgstr "Դեռ որևէ հաշիվ չես լռեցրել։ Հաշիվը լռեցնելու համար բացիր նրա անձնական էջը և ընտրացանկից ընտրիր «Լռեցնել հաշիվը»։"
+
+msgid "You have temporarily reached the limit for video uploads. Please try again later."
+msgstr "Ժամանակավորապես հասել ես տեսանյութերի վերբեռնման սահմանաչափին։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "You may only add up to {0, plural, other {{1} profiles}}"
+msgstr "Կարող ես ավելացնել առավելագույնը {0, plural, other {{1} անձնական էջ}}"
+
+msgid "You must be at least 13 years old to use {0}."
+msgstr "{0}-ից օգտվելու համար պետք է լինես առնվազն 13 տարեկան։"
+
+msgid "You must be at least 13 years old to use mu. Read our <0>Terms of Service</0> for more information."
+msgstr "mu-ից օգտվելու համար պետք է լինես առնվազն 13 տարեկան։ Մանրամասների համար կարդա մեր <0>օգտագործման պայմանները</0>։"
+
+msgid "You must be following at least seven other people to generate a Starter Pack."
+msgstr "Մեկնարկային հավաքածու ստեղծելու համար պետք է հետևես առնվազն յոթ այլ մարդու։"
+
+msgid "You previously deactivated @{0}."
+msgstr "Նախկինում ապաակտիվացրել ես @{0} հաշիվը։"
+
+msgid "You will receive an email with a \"reset code.\" Enter that code here, then enter your new password."
+msgstr "Էլ․ փոստով կստանաս վերականգնման կոդ։ Մուտքագրիր այդ կոդն այստեղ, այնուհետև՝ նոր գաղտնաբառդ։"
+
+msgid "You're signed in via your hosting provider (OAuth). Changing your email address isn't supported for OAuth sign-ins. Log out, choose “Sign in with password” on the sign-in screen, and use your main account password."
+msgstr "Մուտք ես գործել հոսթինգի մատակարարիդ միջոցով (OAuth)։ Այդ եղանակով մուտք գործելիս էլ․ փոստի փոփոխությունը չի աջակցվում։ Դուրս եկ հաշվից, մուտքի էջում ընտրիր «Մուտք գործել գաղտնաբառով» և օգտագործիր հիմնական գաղտնաբառդ։"
+
+msgid "You're signed in via your hosting provider (OAuth). Managing email 2FA isn't supported for OAuth sign-ins. Log out, choose “Sign in with password” on the sign-in screen, and use your main account password."
+msgstr "Մուտք ես գործել հոսթինգի մատակարարիդ միջոցով (OAuth)։ Այդ եղանակով մուտք գործելիս էլ․ փոստով երկփուլ նույնականացման կառավարումը չի աջակցվում։ Դուրս եկ հաշվից, մուտքի էջում ընտրիր «Մուտք գործել գաղտնաբառով» և օգտագործիր հիմնական գաղտնաբառդ։"
+
+msgid "You're signed in via your hosting provider (OAuth). Setting your birthdate isn't supported for OAuth sign-ins. To set it, log out and sign in again with your account password (use \"Sign in with password\" on the sign-in screen), set your birthdate, then continue."
+msgstr "Մուտք ես գործել հոսթինգի մատակարարիդ միջոցով (OAuth)։ Այդ եղանակով մուտք գործելիս ծննդյան ամսաթվի սահմանումը չի աջակցվում։ Դուրս եկ հաշվից, կրկին մուտք գործիր հաշվի գաղտնաբառով (մուտքի էջում ընտրիր «Մուտք գործել գաղտնաբառով»), սահմանիր ծննդյան ամսաթիվդ և շարունակիր։"
+
+msgid "You're signed in with an App Password. Please sign in with your main password to continue deactivating your account."
+msgstr "Մուտք ես գործել հավելվածի գաղտնաբառով։ Հաշվիդ ապաակտիվացումը շարունակելու համար մուտք գործիր հիմնական գաղտնաբառով։"
+
+msgid "You've already appealed this label and it's being reviewed by our moderation team."
+msgstr "Այս նշումն արդեն բողոքարկել ես, և այն քննվում է մեր վերահսկող թիմի կողմից։"
+
+msgid "You've reached the maximum number of requests allowed. Please try again later."
+msgstr "Հասել ես թույլատրված հարցումների առավելագույն քանակին։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "Your account has strikes against it. Strikes come off your record over time."
+msgstr "Հաշվիդ նկատմամբ խախտումներ են գրանցվել։ Դրանք ժամանակի ընթացքում հանվում են հաշվից։"
+
+msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
+msgstr "Հաշիվդ Bluesky-ում կասեցված է։ Մանրամասները և բողոքարկման հասանելի եղանակները տես ծանուցումներում։"
+
+msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
+msgstr "Հաշիվդ Bluesky-ում ժամանակավորապես կասեցված է։ Մանրամասները և բողոքարկման հասանելի եղանակները տես ծանուցումներում։"
+
+msgid "Your account was temporarily suspended for {hours, plural, one {# hour} other {# hours}}"
+msgstr "Հաշիվդ ժամանակավորապես կասեցվել է {hours, plural, one {# ժամով} other {# ժամով}}"
+
+msgid "Your appeal has been submitted. If your appeal succeeds, you will receive an email."
+msgstr "Բողոքարկումդ ուղարկված է։ Եթե այն բավարարվի, էլ․ փոստով նամակ կստանաս։"
+
+msgid "Your Atmosphere account holds data for every app you’ve used with it. Deactivating hides all of this in every app until you sign back in. Nothing is deleted."
+msgstr "Atmosphere հաշիվդ պարունակում է դրանով օգտագործած բոլոր հավելվածների տվյալները։ Ապաակտիվացումը թաքցնում է դրանք բոլոր հավելվածներում մինչև կրկին մուտք գործելդ։ Ոչինչ չի ջնջվում։"
+
+msgid "Your Atmosphere account holds data for every app you’ve used with it. Deleting it permanently removes all of this."
+msgstr "Atmosphere հաշիվդ պարունակում է դրանով օգտագործած բոլոր հավելվածների տվյալները։ Հաշիվը ջնջելիս այս բոլոր տվյալները վերջնականապես հեռացվում են։"
+
+msgid "Your choice will be remembered for future links. You can change it at any time in settings."
+msgstr "Ընտրությունդ կպահպանվի հետագա հղումների համար։ Ցանկացած պահի կարող ես այն փոխել կարգավորումներում։"
+
+msgid "Your content service isn’t responding, so the app is temporarily using another one."
+msgstr "Բովանդակության ծառայությունդ չի արձագանքում, ուստի հավելվածը ժամանակավորապես օգտագործում է մեկ այլ ծառայություն։"
+
+msgid "Your current handle <0>{0}</0> will automatically remain reserved for you. You can switch back to it at any time from this account."
+msgstr "Ընթացիկ <0>{0}</0> օգտանունդ ավտոմատ կերպով կմնա ամրագրված քեզ համար։ Այս հաշվից ցանկացած պահի կարող ես վերադառնալ դրան։"
+
+msgid "Your declared age is below the minimum required to use {0} in your region."
+msgstr "Հայտարարած տարիքդ փոքր է քո տարածաշրջանում {0}-ից օգտվելու նվազագույն տարիքից։"
+
+msgid "Your declared age is under 18. Some settings below may be disabled. If this was a mistake, you may edit your birthdate in your <0>account settings</0>."
+msgstr "Հայտարարած տարիքդ 18-ից փոքր է։ Ստորև որոշ կարգավորումներ կարող են անջատված լինել։ Եթե սխալ է եղել, կարող ես փոխել ծննդյան ամսաթիվդ <0>հաշվի կարգավորումներում</0>։"
+
+msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
+msgstr "Էլ․ փոստիդ հասցեն դեռ հաստատված չէ։ Bluesky-ի բոլոր գործառույթներից օգտվելու համար հաստատիր այն։"
+
+msgid "Your email is managed by your hosting provider. To verify <0>{0}</0> open your account page on {1}, then come back here."
+msgstr "Էլ․ փոստիդ հասցեն կառավարում է հոսթինգի մատակարարդ։ <0>{0}</0> հասցեն հաստատելու համար բացիր հաշվի էջդ {1}-ում, այնուհետև վերադարձիր այստեղ։"
+
+msgid "Your full handle will be <0>@{0}</0>"
+msgstr "Ամբողջական օգտանունդ կլինի <0>@{0}</0>"
+
+msgid "Your next billing date is {paidUntil}."
+msgstr "Հաջորդ վճարման ամսաթիվը՝ {paidUntil}։"
+
+msgid "Your profile, posts, and everything else in your Atmosphere account will be hidden in every app. You can reactivate your account at any time by logging in."
+msgstr "Անձնական էջդ, հրապարակումներդ և Atmosphere հաշվիդ մյուս բոլոր տվյալները կթաքցվեն բոլոր հավելվածներում։ Ցանկացած պահի կարող ես վերաակտիվացնել հաշիվդ՝ մուտք գործելով։"
+
+msgid "Your selections are saved privately to your account. Only you can see them."
+msgstr "Ընտրություններդ գաղտնի կերպով պահպանվում են հաշվումդ։ Միայն դու կարող ես տեսնել դրանք։"
+
+msgid "Your subscription ends on {paidUntil}."
+msgstr "Բաժանորդագրությունդ ավարտվում է {paidUntil}։"
