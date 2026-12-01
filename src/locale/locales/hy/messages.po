@@ -7252,3 +7252,3124 @@ msgstr "Նոր {count, plural, one {հրապարակում} other {հրապար�
 
 msgid "New {count, plural, one {post} other {posts}} from <0/>"
 msgstr "Նոր {count, plural, one {հրապարակում} other {հրապարակումներ}} <0/> օգտատիրոջից"
+
+msgid "<0>Tap here to update your approximate location via GPS.</0>"
+msgstr "<0>Սեղմիր այստեղ՝ GPS-ի միջոցով մոտավոր գտնվելու վայրդ թարմացնելու համար։</0>"
+
+msgid "A moderator reviewed your appeal and reversed the original decision."
+msgstr "Վերահսկող մասնագետը քննել է բողոքարկումդ և հետարկել սկզբնական որոշումը։"
+
+msgid "A network error occurred. Please check your internet connection"
+msgstr "Ցանցային սխալ է տեղի ունեցել։ Ստուգիր համացանցային կապդ։"
+
+msgid "A reply to a message sent before you joined"
+msgstr "Պատասխան՝ քո միանալուց առաջ ուղարկված հաղորդագրությանը"
+
+msgid "A selected recipient is not followed by the sender."
+msgstr "Ուղարկողը չի հետևում ընտրված ստացողներից մեկին։"
+
+msgid "About what?"
+msgstr "Ինչի՞ մասին։"
+
+msgid "Access requested! The group owner will review your request."
+msgstr "Հարցումն ուղարկված է։ Խմբի սեփականատերը կքննի այն։"
+
+msgid "Adult content can only be enabled via the Web at <0>bsky.app</0>."
+msgstr "Մեծահասակների համար նախատեսված բովանդակությունը հնարավոր է միացնել միայն <0>bsky.app</0> կայքում։"
+
+msgid "An error occurred while generating your Starter Pack. Want to try again?"
+msgstr "Մեկնարկային հավաքածուդ ստեղծելիս սխալ է տեղի ունեցել։ Կցանկանա՞ս կրկին փորձել։"
+
+msgid "An issue occurred starting the group chat, please try again."
+msgstr "Խմբային զրույցը սկսելիս խնդիր է առաջացել։ Կրկին փորձիր։"
+
+msgid "an unknown labeler"
+msgstr "անհայտ նշագրող ծառայություն"
+
+msgid "Artistic or non-erotic nudity."
+msgstr "Գեղարվեստական կամ ոչ էրոտիկ մերկություն։"
+
+msgid "AT Protocol FAQ"
+msgstr "AT Protocol-ի հաճախակի տրվող հարցեր"
+
+msgid "Before creating a post or replying, you must first verify your email."
+msgstr "Հրապարակում ստեղծելուց կամ պատասխանելուց առաջ պետք է հաստատես էլ․ փոստիդ հասցեն։"
+
+msgid "Before creating a Starter Pack, you must first verify your email."
+msgstr "Մեկնարկային հավաքածու ստեղծելուց առաջ պետք է հաստատես էլ․ փոստիդ հասցեն։"
+
+msgid "Begin the age assurance process by completing the fields below."
+msgstr "Սկսիր տարիքի հաստատումը՝ լրացնելով ստորև ներկայացված դաշտերը։"
+
+msgid "Bluesky needs camera access to scan QR codes from other profiles."
+msgstr "Bluesky-ին անհրաժեշտ է տեսախցիկի հասանելիություն՝ այլ անձնական էջերի QR կոդերը սկանավորելու համար։"
+
+msgid "Bluesky will proactively verify notable and authentic accounts."
+msgstr "Bluesky-ն իր նախաձեռնությամբ կհաստատի հայտնի և իսկական հաշիվները։"
+
+msgid "Bring up to 50 friends together in one chat."
+msgstr "Միավորիր մինչև 50 ընկերոջ մեկ զրույցում։"
+
+msgid "Cancels signing in so you can check your username"
+msgstr "Չեղարկում է մուտքը, որպեսզի ստուգես օգտանունդ"
+
+msgid "Chat recipient is not followed by the sender."
+msgstr "Ուղարկողը չի հետևում հաղորդագրությունը ստացողին։"
+
+msgid "Choose a feed to find posts in."
+msgstr "Ընտրիր լրահոս՝ դրանում հրապարակումներ գտնելու համար։"
+
+msgid "Choose a starter pack to find its people's posts."
+msgstr "Ընտրիր մեկնարկային հավաքածու՝ դրանում ներառված մարդկանց հրապարակումները գտնելու համար։"
+
+msgid "Choose this color as your avatar"
+msgstr "Ընտրիր այս գույնը որպես անձնական պատկեր"
+
+msgid "Choose two different content services."
+msgstr "Ընտրիր բովանդակության երկու տարբեր ծառայություն։"
+
+msgid "Closes password update alert"
+msgstr "Փակում է գաղտնաբառի թարմացման ծանուցումը"
+
+msgid "Closes post composer and discards post draft"
+msgstr "Փակում է հրապարակման խմբագրիչը և չեղարկում սևագիրը"
+
+msgid "Comments along the video"
+msgstr "Մեկնաբանություններ տեսանյութի ընթացքում"
+
+msgid "Communication sent"
+msgstr "Հաղորդագրությունն ուղարկված է"
+
+msgid "Companion"
+msgstr "Ուղեկից"
+
+msgid "Complete onboarding and start using your account"
+msgstr "Ավարտիր սկզբնական կարգավորումը և սկսիր օգտվել հաշվից"
+
+msgid "Confirming your payment…"
+msgstr "Վճարումը հաստատվում է…"
+
+msgid "Copied build version to clipboard"
+msgstr "Հավելվածի կառուցման տարբերակը պատճենված է"
+
+msgid "Copies build version to clipboard"
+msgstr "Պատճենում է հավելվածի կառուցման տարբերակը"
+
+msgid "Copies the canonical profile URL to the clipboard"
+msgstr "Պատճենում է անձնական էջի հիմնական հասցեն"
+
+msgid "Copy article AT URI"
+msgstr "Պատճենել հոդվածի AT հասցեն"
+
+msgid "Copy author DID"
+msgstr "Պատճենել հեղինակի DID նույնացուցիչը"
+
+msgid "Copy gallery AT URI"
+msgstr "Պատճենել պատկերասրահի AT հասցեն"
+
+msgid "Copy livestream AT URI"
+msgstr "Պատճենել ուղիղ եթերի AT հասցեն"
+
+msgid "Copy post at:// URI"
+msgstr "Պատճենել հրապարակման at:// հասցեն"
+
+msgid "Copy publication AT URI"
+msgstr "Պատճենել հրատարակության AT հասցեն"
+
+msgid "Could not follow all matches - please check your network connection."
+msgstr "Չհաջողվեց հետևել բոլոր համընկնող հաշիվներին։ Ստուգիր ցանցային կապդ։"
+
+msgid "Could not load Atmosphere content. Please try again."
+msgstr "Չհաջողվեց բեռնել Atmosphere-ի բովանդակությունը։ Կրկին փորձիր։"
+
+msgid "Could not load your subscription status."
+msgstr "Չհաջողվեց բեռնել բաժանորդագրությանդ կարգավիճակը։"
+
+msgid "Could not start checkout. Try again."
+msgstr "Չհաջողվեց սկսել վճարումը։ Կրկին փորձիր։"
+
+msgid "Couldn’t load this publication."
+msgstr "Չհաջողվեց բեռնել այս հրատարակությունը։"
+
+msgid "Couldn’t publish the front page. Your changes are still here. Try again."
+msgstr "Չհաջողվեց հրապարակել գլխավոր էջը։ Փոփոխություններդ պահպանված են։ Կրկին փորձիր։"
+
+msgid "Counter"
+msgstr "Հաշվիչ"
+
+msgid "Coverage and reactions"
+msgstr "Լուսաբանում և արձագանքներ"
+
+msgid "Cream"
+msgstr "Կրեմագույն"
+
+msgid "Dawn"
+msgstr "Լուսաբաց"
+
+msgid "Debug Moderation"
+msgstr "Վերահսկման վրիպազերծում"
+
+msgid "Disconnect Germ DM"
+msgstr "Անջատել Germ DM-ը"
+
+msgid "Discover the Atmosphere"
+msgstr "Բացահայտել Atmosphere-ը"
+
+msgid "Does not include nudity."
+msgstr "Մերկություն չի պարունակում։"
+
+msgid "Download Bluesky"
+msgstr "Ներբեռնել Bluesky-ն"
+
+msgid "Dusk"
+msgstr "Մթնշաղ"
+
+msgid "e.g. Politics"
+msgstr "օրինակ՝ քաղաքականություն"
+
+msgid "e.g. Portfolio"
+msgstr "օրինակ՝ պորտֆոլիո"
+
+msgid "e.g. Spammers"
+msgstr "օրինակ՝ սպամ տարածողներ"
+
+msgid "e.g. Users that repeatedly reply with ads."
+msgstr "օրինակ՝ օգտատերեր, որոնք պարբերաբար գովազդով են պատասխանում։"
+
+msgid "Ensure you have selected a language for each caption file."
+msgstr "Համոզվիր, որ ենթագրերի յուրաքանչյուր ֆայլի համար լեզու ես ընտրել։"
+
+msgid "Enter only the service’s base URL, without a path, query, or fragment."
+msgstr "Մուտքագրիր միայն ծառայության հիմնական հասցեն՝ առանց ուղու, հարցման կամ հատվածի։"
+
+msgid "Enter the CDN’s base URL, without a query or fragment."
+msgstr "Մուտքագրիր CDN-ի հիմնական հասցեն՝ առանց հարցման կամ հատվածի։"
+
+msgid "Enters full screen"
+msgstr "Անցնում է ամբողջաէկրան ռեժիմի"
+
+msgid "Excludes users you follow"
+msgstr "Բացառում է քո հետևած օգտատերերին"
+
+msgid "Expands the list of record types"
+msgstr "Բացում է գրառումների տեսակների ցանկը"
+
+msgid "Explicit or potentially disturbing media."
+msgstr "Բացահայտ կամ հնարավոր անհանգստացնող մեդիա։"
+
+msgid "Explicit sexual images."
+msgstr "Սեռական բացահայտ պատկերներ։"
+
+msgid "Failed to hide suggestion, please check your internet connection"
+msgstr "Չհաջողվեց թաքցնել առաջարկը։ Ստուգիր համացանցային կապդ։"
+
+msgid "Failed to launch SMS app"
+msgstr "Չհաջողվեց բացել SMS հավելվածը"
+
+msgid "Feature feeds"
+msgstr "Առանձնացնել լրահոսեր"
+
+msgid "Feed toggle"
+msgstr "Լրահոսի փոխարկիչ"
+
+msgid "Feeds to feature"
+msgstr "Առանձնացվող լրահոսեր"
+
+msgid "Fetch update"
+msgstr "Ստանալ թարմացումը"
+
+msgid "Fill drawing area"
+msgstr "Լցնել նկարչության տարածքը"
+
+msgid "Fill with your posts"
+msgstr "Լցնել քո հրապարակումներով"
+
+msgid "Filter who can opt to receive notifications for your activity"
+msgstr "Սահմանել՝ ով կարող է ընտրել քո ակտիվության ծանուցումները ստանալը"
+
+msgid "Final"
+msgstr "Վերջնական"
+
+msgid "Finally!"
+msgstr "Վերջապե՜ս։"
+
+msgid "Focus code input"
+msgstr "Ակտիվացնել կոդի դաշտը"
+
+msgid "Focus the search field"
+msgstr "Ակտիվացնել որոնման դաշտը"
+
+msgid "Follow the video"
+msgstr "Հետևել տեսանյութին"
+
+msgid "Forget the noise"
+msgstr "Մոռացիր աղմուկը"
+
+msgid "Fox"
+msgstr "Աղվես"
+
+msgid "Free your feed"
+msgstr "Ազատիր լրահոսդ"
+
+msgid "From the comments"
+msgstr "Մեկնաբանություններից"
+
+msgid "From which outlets?"
+msgstr "Ո՞ր լրատվամիջոցներից։"
+
+msgid "Front page published"
+msgstr "Գլխավոր էջը հրապարակված է"
+
+msgid "Germ DM disconnected"
+msgstr "Germ DM-ն անջատված է"
+
+msgid "Germ DM Link"
+msgstr "Germ DM-ի հղում"
+
+msgid "Germ DM reconnected"
+msgstr "Germ DM-ը կրկին միացված է"
+
+msgid "Get notified about posts and replies from accounts you choose."
+msgstr "Ստացիր ծանուցումներ քո ընտրած հաշիվների հրապարակումների և պատասխանների մասին։"
+
+msgctxt "moderation-inbox-setting"
+msgid "Get notified when a label is added to your account and posts."
+msgstr "Ստացիր ծանուցումներ, երբ հաշվիդ կամ հրապարակումներիդ նշում է ավելացվում։"
+
+msgid "Give your profile a face"
+msgstr "Անձնական էջիդ պատկեր ավելացրու"
+
+msgid "Go Live"
+msgstr "Սկսել ուղիղ եթեր"
+
+msgid "Go live for"
+msgstr "Ուղիղ եթեր՝"
+
+msgid "Go to"
+msgstr "Անցնել"
+
+msgid "Go to user's profile"
+msgstr "Անցնել օգտատիրոջ անձնական էջ"
+
+msgid "Going"
+msgstr "Մասնակցում եմ"
+
+msgid "Going live is currently disabled for your account"
+msgstr "Ուղիղ եթերի գործառույթն այս պահին անջատված է հաշվիդ համար"
+
+msgid "Grant access"
+msgstr "Տրամադրել հասանելիություն"
+
+msgid "Grey"
+msgstr "Մոխրագույն"
+
+msgid "Grey and white"
+msgstr "Մոխրագույն և սպիտակ"
+
+msgid "Group Chats"
+msgstr "Խմբային զրույցներ"
+
+msgid "Group is locked"
+msgstr "Խումբը կողպված է"
+
+msgid "Half way there!"
+msgstr "Կես ճանապարհն անցել ես։"
+
+msgid "Happy GIFs"
+msgstr "Ուրախ GIF-եր"
+
+msgid "Hashtag"
+msgstr "Հեշթեգ"
+
+msgid "Hex color"
+msgstr "Գույնի HEX կոդ"
+
+msgid "Hey there 👋"
+msgstr "Ողջույն 👋"
+
+msgid "Hi there!"
+msgstr "Ողջո՜ւյն։"
+
+msgid "Hidden"
+msgstr "Թաքցված"
+
+msgid "Hidden by your moderation settings"
+msgstr "Թաքցված է բովանդակության վերահսկման կարգավորումներով"
+
+msgid "Hidden by your moderation settings."
+msgstr "Թաքցված է բովանդակության վերահսկման կարգավորումներով։"
+
+msgid "Hidden list"
+msgstr "Թաքցված ցանկ"
+
+msgid "Hide customization options"
+msgstr "Թաքցնել անհատականացման ընտրանքները"
+
+msgid "Hide earlier comments"
+msgstr "Թաքցնել նախորդ մեկնաբանությունները"
+
+msgid "Hide earlier moments"
+msgstr "Թաքցնել նախորդ պահերը"
+
+msgid "Hide group chat updates"
+msgstr "Թաքցնել խմբային զրույցի թարմացումները"
+
+msgid "Hide lists"
+msgstr "Թաքցնել ցանկերը"
+
+msgid "Hide password"
+msgstr "Թաքցնել գաղտնաբառը"
+
+msgid "Hide the rankings"
+msgstr "Թաքցնել վարկանիշները"
+
+msgid "Hide trending topics"
+msgstr "Թաքցնել տարածված թեմաները"
+
+msgid "Hide trending videos?"
+msgstr "Թաքցնե՞լ տարածված տեսանյութերը։"
+
+msgid "Hides the invite friends promo banner"
+msgstr "Թաքցնում է ընկերներ հրավիրելու վահանակը"
+
+msgid "Hides this banner permanently"
+msgstr "Վերջնականապես թաքցնում է այս վահանակը"
+
+msgid "Hmm, it seems your device was unable to share age information with us."
+msgstr "Կարծես սարքդ չկարողացավ մեզ փոխանցել տարիքի վերաբերյալ տեղեկությունը։"
+
+msgid "Hmm, we're having trouble finding this feed. It may have been deleted."
+msgstr "Չհաջողվեց գտնել այս լրահոսը։ Հնարավոր է՝ այն ջնջվել է։"
+
+msgid "Host"
+msgstr "Հոսթ"
+
+msgid "How it works:"
+msgstr "Ինչպես է աշխատում՝"
+
+msgid "How should we open this link?"
+msgstr "Ինչպե՞ս բացենք այս հղումը։"
+
+msgid "How we use your number:"
+msgstr "Ինչպես ենք օգտագործում հեռախոսահամարդ՝"
+
+msgid "Hue"
+msgstr "Գուներանգ"
+
+msgid "I am 18 or older"
+msgstr "Ես 18 կամ ավելի տարեկան եմ"
+
+msgid "I understand"
+msgstr "Հասկանում եմ"
+
+msgid "If this is wrong, you can <0>update it here</0>."
+msgstr "Եթե սա սխալ է, կարող ես <0>թարմացնել այստեղ</0>։"
+
+msgid "If you're a developer, you can host your own server."
+msgstr "Եթե մշակող ես, կարող ես գործարկել սեփական սերվերդ։"
+
+msgid "Image"
+msgstr "Պատկեր"
+
+msgid "Image CDN"
+msgstr "Պատկերների CDN"
+
+msgid "Image content"
+msgstr "Պատկերի բովանդակություն"
+
+msgid "Image is hidden due to your moderation settings."
+msgstr "Պատկերը թաքցված է բովանդակության վերահսկման կարգավորումների պատճառով։"
+
+msgid "Image is unavailable."
+msgstr "Պատկերն անհասանելի է։"
+
+msgid "Image options"
+msgstr "Պատկերի ընտրանքներ"
+
+msgid "Image saved"
+msgstr "Պատկերը պահպանված է"
+
+msgid "Image saved to your camera roll!"
+msgstr "Պատկերը պահպանվել է լուսանկարներիդ պահոցում։"
+
+msgid "Image viewer"
+msgstr "Պատկերների դիտիչ"
+
+msgid "Import Contacts"
+msgstr "Ներմուծել կոնտակտները"
+
+msgid "Import contacts or invite your friends"
+msgstr "Ներմուծիր կոնտակտներդ կամ հրավիրիր ընկերներիդ"
+
+msgid "Import contacts to find your friends"
+msgstr "Ներմուծիր կոնտակտներդ՝ ընկերներիդ գտնելու համար"
+
+msgid "Include every outlet"
+msgstr "Ներառել բոլոր լրատվամիջոցները"
+
+msgid "Include posts made since this date"
+msgstr "Ներառել այս ամսաթվից հետո արված հրապարակումները"
+
+msgid "Include posts made until this date"
+msgstr "Ներառել մինչև այս ամսաթիվն արված հրապարակումները"
+
+msgid "Infinite"
+msgstr "Անսահման"
+
+msgid "Interested"
+msgstr "Հետաքրքրված եմ"
+
+msgid "Intro"
+msgstr "Ներածություն"
+
+msgid "Introducing activity notifications"
+msgstr "Ներկայացնում ենք ակտիվության ծանուցումները"
+
+msgid "Introducing drafts"
+msgstr "Ներկայացնում ենք սևագրերը"
+
+msgid "Introducing finding friends via contacts"
+msgstr "Ներկայացնում ենք կոնտակտներով ընկերներ գտնելու գործառույթը"
+
+msgid "Introducing group chats"
+msgstr "Ներկայացնում ենք խմբային զրույցները"
+
+msgid "Introducing saved posts AKA bookmarks"
+msgstr "Ներկայացնում ենք պահպանված հրապարակումները"
+
+msgid "Invalid group chat code."
+msgstr "Խմբային զրույցի անվավեր կոդ։"
+
+msgid "Invalid phone number"
+msgstr "Անվավեր հեռախոսահամար"
+
+msgid "Invalid saved feed"
+msgstr "Անվավեր պահպանված լրահոս"
+
+msgid "Invalid saved list"
+msgstr "Անվավեր պահպանված ցանկ"
+
+msgid "Invalid Verification Code"
+msgstr "Հաստատման անվավեր կոդ"
+
+msgid "Investigations"
+msgstr "Հետաքննություններ"
+
+msgid "Invite"
+msgstr "Հրավիրել"
+
+msgid "Invite Friends"
+msgstr "Հրավիրել ընկերներին"
+
+msgid "Invite friends <0/>"
+msgstr "Հրավիրել ընկերներին <0/>"
+
+msgid "Invite link created"
+msgstr "Հրավերի հղումը ստեղծված է"
+
+msgid "Invite link edited"
+msgstr "Հրավերի հղումը խմբագրված է"
+
+msgid "Invite link enabled"
+msgstr "Հրավերի հղումը միացված է"
+
+msgid "Invite people to this Starter Pack!"
+msgstr "Մարդկանց հրավիրիր այս մեկնարկային հավաքածու։"
+
+msgid "Invite your friends"
+msgstr "Հրավիրիր ընկերներիդ"
+
+msgid "Invite your friends to follow your favorite feeds and people"
+msgstr "Հրավիրիր ընկերներիդ հետևելու սիրելի լրահոսերիդ ու մարդկանց"
+
+msgid "Is your location wrong? <0>Update it with GPS.</0>"
+msgstr "Գտնվելու վայրդ սխա՞լ է։ <0>Թարմացրու GPS-ի միջոցով։</0>"
+
+msgid "Join group chat"
+msgstr "Միանալ խմբային զրույցին"
+
+msgid "Journalism"
+msgstr "Լրագրություն"
+
+msgid "Keep me posted"
+msgstr "Տեղեկացրու ինձ"
+
+msgid "Keep this interest"
+msgstr "Պահպանել այս հետաքրքրությունը"
+
+msgid "Keep this page open while the transfer is running."
+msgstr "Փոխանցման ընթացքում բաց պահիր այս էջը։"
+
+msgid "Keyboard shortcuts"
+msgstr "Ստեղնաշարի արագ հրամաններ"
+
+msgctxt "english-only-resource"
+msgid "Learn more about <0>how to use advanced search</0>."
+msgstr "Իմացիր ավելին <0>ընդլայնված որոնման օգտագործման մասին</0>։"
+
+msgid "Learn more about age assurance"
+msgstr "Իմանալ ավելին տարիքի հաստատման մասին"
+
+msgid "Learn more about how inviting friends works"
+msgstr "Իմանալ ավելին ընկերների հրավիրման մասին"
+
+msgctxt "english-only-resource"
+msgid "Learn more about importing contacts"
+msgstr "Իմանալ ավելին կոնտակտների ներմուծման մասին"
+
+msgid "Learn more about self hosting your PDS."
+msgstr "Իմանալ ավելին սեփական PDS-ի գործարկման մասին։"
+
+msgid "Learn more about the moderation applied to this content"
+msgstr "Իմանալ ավելին այս բովանդակության նկատմամբ կիրառված վերահսկման մասին"
+
+msgid "Learn more about this warning"
+msgstr "Իմանալ ավելին այս զգուշացման մասին"
+
+msgctxt "english-only-resource"
+msgid "Learn more about verification on Bluesky"
+msgstr "Իմանալ ավելին Bluesky-ում հաշիվների հաստատման մասին"
+
+msgid "Learn more about what is public on Bluesky."
+msgstr "Իմանալ ավելին Bluesky-ում հանրային տվյալների մասին։"
+
+msgid "Learn more about your Germ DM link"
+msgstr "Իմանալ ավելին Germ DM-ի հղման մասին"
+
+msgid "Learn more in your <0>account settings.</0>"
+msgstr "Իմացիր ավելին <0>հաշվիդ կարգավորումներում։</0>"
+
+msgid "Leave conversation"
+msgstr "Լքել զրույցը"
+
+msgctxt "button"
+msgid "Leave conversation"
+msgstr "Լքել զրույցը"
+
+msgid "Left group chat."
+msgstr "Լքել ես խմբային զրույցը։"
+
+msgid "Let me choose"
+msgstr "Ինքս ընտրեմ"
+
+msgid "LibreTranslate instance"
+msgstr "LibreTranslate սերվեր"
+
+msgid "LibreTranslate instance URL"
+msgstr "LibreTranslate սերվերի հասցե"
+
+msgid "Like 10 posts"
+msgstr "Հավանել 10 հրապարակում"
+
+msgid "Like 10 posts to train the Discover feed"
+msgstr "Հավանիր 10 հրապարակում՝ «Բացահայտել» լրահոսը հարմարեցնելու համար"
+
+msgid "Like or unlike the selected post"
+msgstr "Հավանել ընտրված հրապարակումը կամ հեռացնել հավանումը"
+
+msgid "Liked by"
+msgstr "Հավանել են"
+
+msgid "Link"
+msgstr "Հղում"
+
+msgid "Link copied"
+msgstr "Հղումը պատճենված է"
+
+msgid "Link copied to clipboard"
+msgstr "Հղումը պատճենված է"
+
+msgid "Link details"
+msgstr "Հղման մանրամասներ"
+
+msgid "List avatar"
+msgstr "Ցանկի պատկեր"
+
+msgid "List created, but failed to add some members"
+msgstr "Ցանկը ստեղծվել է, սակայն որոշ անդամների ավելացնել չհաջողվեց"
+
+msgid "List description"
+msgstr "Ցանկի նկարագրություն"
+
+msgid "List has been hidden"
+msgstr "Ցանկը թաքցվել է"
+
+msgid "List must have a name."
+msgstr "Ցանկը պետք է անուն ունենա։"
+
+msgid "List name"
+msgstr "Ցանկի անուն"
+
+msgid "Lists allow you to see content from your favorite people."
+msgstr "Ցանկերը թույլ են տալիս տեսնել սիրելի մարդկանց բովանդակությունը։"
+
+msgid "Lists blocking this user:"
+msgstr "Այս օգտատիրոջն արգելափակող ցանկեր՝"
+
+msgid "Live"
+msgstr "Ուղիղ եթեր"
+
+msgid "LIVE"
+msgstr "ՈՒՂԻՂ ԵԹԵՐ"
+
+msgid "Live event hidden"
+msgstr "Ուղիղ միջոցառումը թաքցված է"
+
+msgid "Live event unhidden"
+msgstr "Ուղիղ միջոցառումը կրկին տեսանելի է"
+
+msgid "Live feature is in beta"
+msgstr "Ուղիղ եթերի գործառույթը փորձնական փուլում է"
+
+msgid "Live link"
+msgstr "Ուղիղ եթերի հղում"
+
+msgid "Livestream"
+msgstr "Ուղիղ եթեր"
+
+msgid "Livestream options"
+msgstr "Ուղիղ եթերի ընտրանքներ"
+
+msgid "Load new posts from the people you follow"
+msgstr "Բեռնել քո հետևած մարդկանց նոր հրապարակումները"
+
+msgid "Load older actions"
+msgstr "Բեռնել նախորդ գործողությունները"
+
+msgid "Load older items"
+msgstr "Բեռնել նախորդ տարրերը"
+
+msgid "Loading Atmosphere content"
+msgstr "Atmosphere-ի բովանդակությունը բեռնվում է"
+
+msgid "Loading lists..."
+msgstr "Ցանկերը բեռնվում են..."
+
+msgid "Loading more posts"
+msgstr "Այլ հրապարակումներ են բեռնվում"
+
+msgid "Loading post interaction settings..."
+msgstr "Հրապարակման փոխգործակցության կարգավորումները բեռնվում են..."
+
+msgid "Loading recommendations"
+msgstr "Առաջարկները բեռնվում են"
+
+msgid "Logged out"
+msgstr "Դուրս ես եկել հաշվից"
+
+msgid "Logs out so you can sign in with your password"
+msgstr "Դուրս է բերում հաշվից, որպեսզի մուտք գործես գաղտնաբառով"
+
+msgid "Looks like you're missing a following feed. <0>Click here to add one.</0>"
+msgstr "Կարծես չունես հետևած հաշիվների լրահոս։ <0>Սեղմիր այստեղ՝ ավելացնելու համար։</0>"
+
+msgid "Love GIFs"
+msgstr "Սիրո GIF-եր"
+
+msgid "Make adjustments to email settings for your account"
+msgstr "Կարգավորել հաշվիդ էլ․ փոստի ընտրանքները"
+
+msgid "Make sure this is where you intend to go!"
+msgstr "Համոզվիր, որ ցանկանում ես անցնել հենց այս հասցեով։"
+
+msgid "Mark as read"
+msgstr "Նշել որպես կարդացված"
+
+msgid "Medium"
+msgstr "Միջին"
+
+msgid "Member removed from group chat."
+msgstr "Անդամը հեռացվել է խմբային զրույցից։"
+
+msgid "mentioned users"
+msgstr "հիշատակված օգտատերեր"
+
+msgid "Message content is not included in this report."
+msgstr "Հաղորդագրության բովանդակությունը ներառված չէ այս բողոքում։"
+
+msgid "Message failed to send."
+msgstr "Չհաջողվեց ուղարկել հաղորդագրությունը։"
+
+msgid "Message options"
+msgstr "Հաղորդագրության ընտրանքներ"
+
+msgid "Messages from this person are hidden while they are blocking you."
+msgstr "Այս անձի հաղորդագրությունները թաքցված են, քանի դեռ նա արգելափակել է քեզ։"
+
+msgid "Messages from this person are hidden while you are blocking them."
+msgstr "Այս անձի հաղորդագրությունները թաքցված են, քանի դեռ դու արգելափակել ես նրան։"
+
+msgctxt "toast"
+msgid "Moderation list created"
+msgstr "Բովանդակության վերահսկման ցանկը ստեղծված է"
+
+msgctxt "toast"
+msgid "Moderation list updated"
+msgstr "Բովանդակության վերահսկման ցանկը թարմացված է"
+
+msgid "Moderator has chosen to set a general warning on the content."
+msgstr "Վերահսկող մասնագետը որոշել է բովանդակության համար ընդհանուր զգուշացում սահմանել։"
+
+msgid "Moments"
+msgstr "Պահեր"
+
+msgid "Moments in this video"
+msgstr "Այս տեսանյութի պահերը"
+
+msgid "More from this outlet"
+msgstr "Ավելին այս լրատվամիջոցից"
+
+msgid "More stories"
+msgstr "Այլ նյութեր"
+
+msgid "More ways to share"
+msgstr "Կիսվելու այլ եղանակներ"
+
+msgid "Most discussed"
+msgstr "Ամենաքննարկվող"
+
+msgid "Most talked-about moments"
+msgstr "Ամենաքննարկվող պահերը"
+
+msgid "Move canvas"
+msgstr "Տեղափոխել նկարչական դաշտը"
+
+msgid "Move earlier"
+msgstr "Տեղափոխել ավելի վաղ"
+
+msgid "Move feed down"
+msgstr "Լրահոսը տեղափոխել ներքև"
+
+msgid "Move feed up"
+msgstr "Լրահոսը տեղափոխել վերև"
+
+msgid "Move later"
+msgstr "Տեղափոխել ավելի ուշ"
+
+msgid "Movies"
+msgstr "Ֆիլմեր"
+
+msgid "Music"
+msgstr "Երաժշտություն"
+
+msgid "Mute conversation"
+msgstr "Լռեցնել զրույցը"
+
+msgid "Mute, leave, or remove people anytime. It’s your chat."
+msgstr "Ցանկացած պահի կարող ես լռեցնել զրույցը, լքել այն կամ հեռացնել մարդկանց։ Սա քո զրույցն է։"
+
+msgid "Mutual group chats"
+msgstr "Ընդհանուր խմբային զրույցներ"
+
+msgid "My favorite feeds and people - join me!"
+msgstr "Իմ սիրելի լրահոսերն ու մարդիկ․ միացի՛ր ինձ։"
+
+msgid "My Feeds"
+msgstr "Իմ լրահոսերը"
+
+msgid "My Starter Pack"
+msgstr "Իմ մեկնարկային հավաքածուն"
+
+msgid "Nature"
+msgstr "Բնություն"
+
+msgid "Navigate and interact without taking your hands off the keyboard."
+msgstr "Տեղաշարժվիր և փոխգործակցիր՝ առանց ձեռքերդ ստեղնաշարից հեռացնելու։"
+
+msgid "Navigate to Starter Pack"
+msgstr "Անցնել մեկնարկային հավաքածու"
+
+msgid "Navigates to your profile"
+msgstr "Տանում է քո անձնական էջ"
+
+msgid "Nevermind, create a handle for me"
+msgstr "Փոխեցի միտքս, ստեղծիր օգտանուն ինձ համար"
+
+msgid "New Feature"
+msgstr "Նոր գործառույթ"
+
+msgid "New group chat"
+msgstr "Նոր խմբային զրույց"
+
+msgctxt "action"
+msgid "New group chat"
+msgstr "Նոր խմբային զրույց"
+
+msgid "New group chat with:"
+msgstr "Նոր խմբային զրույց հետևյալ անձանց հետ՝"
+
+msgid "New interest"
+msgstr "Նոր հետաքրքրություն"
+
+msgid "New posts are ready to load from the people you follow"
+msgstr "Քո հետևած մարդկանց նոր հրապարակումները պատրաստ են բեռնման"
+
+msgid "New Starter Pack"
+msgstr "Նոր մեկնարկային հավաքածու"
+
+msgid "New to Bluesky? <0>Sign up</0>"
+msgstr "Նո՞ր ես Bluesky-ում։ <0>Գրանցվել</0>"
+
+msgid "Newest"
+msgstr "Նորագույն"
+
+msgid "News preferences"
+msgstr "Նորությունների նախընտրություններ"
+
+msgid "Newsroom"
+msgstr "Լրատվական խմբագրություն"
+
+msgid "Newsrooms"
+msgstr "Լրատվական խմբագրություններ"
+
+msgid "Newsrooms from the sources in your news feed"
+msgstr "Քո նորությունների լրահոսի աղբյուրների խմբագրությունները"
+
+msgid "Night"
+msgstr "Գիշեր"
+
+msgid "No activity yet."
+msgstr "Դեռ ակտիվություն չկա։"
+
+msgid "No apps in this category yet."
+msgstr "Այս կատեգորիայում դեռ հավելվածներ չկան։"
+
+msgid "No chats yet"
+msgstr "Դեռ զրույցներ չկան"
+
+msgid "No comments to show at this moment."
+msgstr "Այս պահին ցուցադրելու մեկնաբանություններ չկան։"
+
+msgid "No contacts found"
+msgstr "Կոնտակտներ չեն գտնվել"
+
+msgid "No current stories on these topics"
+msgstr "Այս թեմաներով ընթացիկ նյութեր չկան"
+
+msgid "No expiry set"
+msgstr "Ավարտի ժամկետ սահմանված չէ"
+
+msgid "No featured outlets right now."
+msgstr "Այս պահին առանձնացված լրատվամիջոցներ չկան։"
+
+msgid "No feeds found. Try searching for something else."
+msgstr "Լրահոսեր չեն գտնվել։ Փորձիր այլ որոնում։"
+
+msgid "No feeds match."
+msgstr "Համապատասխան լրահոսեր չկան։"
+
+msgid "No feeds yet. Pin feeds in the app, or create one."
+msgstr "Դեռ լրահոսեր չկան։ Ամրացրու լրահոսեր հավելվածում կամ ստեղծիր մեկը։"
+
+msgid "No GIFs to show right now. Try again in a moment."
+msgstr "Այս պահին ցուցադրելու GIF-եր չկան։ Կրկին փորձիր քիչ անց։"
+
+msgid "No image"
+msgstr "Պատկեր չկա"
+
+msgid "No lists"
+msgstr "Ցանկեր չկան"
+
+msgid "No matches in the loaded items."
+msgstr "Բեռնված տարրերում համընկնումներ չկան։"
+
+msgid "No matches in the loaded posts."
+msgstr "Բեռնված հրապարակումներում համընկնումներ չկան։"
+
+msgid "No media yet"
+msgstr "Դեռ մեդիա չկա"
+
+msgid "No name"
+msgstr "Անուն չկա"
+
+msgid "No new accounts to follow."
+msgstr "Հետևելու նոր հաշիվներ չկան։"
+
+msgid "No news feeds are reachable right now."
+msgstr "Նորությունների լրահոսերն այս պահին անհասանելի են։"
+
+msgid "No news from here right now."
+msgstr "Այս աղբյուրից այժմ նորություններ չկան։"
+
+msgid "No one but the author can quote this post."
+msgstr "Միայն հեղինակը կարող է մեջբերել այս հրապարակումը։"
+
+msgid "No one in the network has posted about this yet."
+msgstr "Ցանցում դեռ ոչ ոք այս մասին չի հրապարակել։"
+
+msgid "No outlets are available right now."
+msgstr "Այս պահին հասանելի լրատվամիջոցներ չկան։"
+
+msgid "No people to show."
+msgstr "Ցուցադրելու մարդիկ չկան։"
+
+msgid "No posts found."
+msgstr "Հրապարակումներ չեն գտնվել։"
+
+msgid "No posts to show."
+msgstr "Ցուցադրելու հրապարակումներ չկան։"
+
+msgid "No recent articles."
+msgstr "Վերջին հոդվածներ չկան։"
+
+msgid "No recent GIFs yet. Pick one to see it here."
+msgstr "Դեռ վերջերս օգտագործված GIF-եր չկան։ Ընտրիր մեկը՝ այստեղ տեսնելու համար։"
+
+msgid "No recent posts from this publication."
+msgstr "Այս հրատարակությունից վերջին հրապարակումներ չկան։"
+
+msgid "No recent posts from this publisher."
+msgstr "Այս հրատարակչից վերջին հրապարակումներ չկան։"
+
+msgid "No recent posts from your news sources."
+msgstr "Քո լրատվական աղբյուրներից վերջին հրապարակումներ չկան։"
+
+msgid "No recommendations right now. Check back soon."
+msgstr "Այս պահին առաջարկներ չկան։ Վերադարձիր ավելի ուշ։"
+
+msgid "No replies yet"
+msgstr "Դեռ պատասխաններ չկան"
+
+msgid "No results found"
+msgstr "Արդյունքներ չեն գտնվել"
+
+msgid "No results found for your query with advanced search filters applied."
+msgstr "Ընդլայնված որոնման զտիչներով հարցմանդ արդյունքներ չեն գտնվել։"
+
+msgid "No sources match your selected topics yet."
+msgstr "Դեռ աղբյուրներ չկան, որոնք համապատասխանում են ընտրված թեմաներիդ։"
+
+msgid "No Starter Packs yet"
+msgstr "Դեռ մեկնարկային հավաքածուներ չկան"
+
+msgid "No starter packs yet."
+msgstr "Դեռ մեկնարկային հավաքածուներ չկան։"
+
+msgid "No stories yet."
+msgstr "Դեռ նյութեր չկան։"
+
+msgid "No thanks"
+msgstr "Ոչ, շնորհակալություն"
+
+msgid "No translation received from your device."
+msgstr "Սարքից թարգմանություն չի ստացվել։"
+
+msgid "No trending topics are available right now."
+msgstr "Այս պահին տարածված թեմաներ չկան։"
+
+msgid "No video posts yet"
+msgstr "Դեռ տեսանյութերով հրապարակումներ չկան"
+
+msgid "Nobody"
+msgstr "Ոչ ոք"
+
+msgid "Nobody was found. Try searching for someone else."
+msgstr "Ոչ ոք չի գտնվել։ Փորձիր որոնել այլ անձի։"
+
+msgid "Non-sexual Nudity"
+msgstr "Ոչ սեռական մերկություն"
+
+msgid "None of these feeds is available."
+msgstr "Այս լրահոսերից ոչ մեկը հասանելի չէ։"
+
+msgid "Not available on this platform"
+msgstr "Հասանելի չէ այս հարթակում"
+
+msgid "Not followed by anyone you’re following"
+msgstr "Քո հետևած մարդկանցից ոչ ոք չի հետևում"
+
+msgid "Not Found"
+msgstr "Չի գտնվել"
+
+msgid "Not now"
+msgstr "Ոչ հիմա"
+
+msgid "Nothing matches this interest right now."
+msgstr "Այս հետաքրքրությանը համապատասխան բովանդակություն այս պահին չկա։"
+
+msgid "Nothing saved yet"
+msgstr "Դեռ ոչինչ չի պահպանվել"
+
+msgid "now"
+msgstr "հիմա"
+
+msgid "Now playing"
+msgstr "Նվագարկվում է"
+
+msgid "Nudity"
+msgstr "Մերկություն"
+
+msgid "Number should be a mobile number"
+msgstr "Համարը պետք է բջջային հեռախոսահամար լինի"
+
+msgid "Oh no!"
+msgstr "Օ՜հ, ոչ։"
+
+msgid "One"
+msgstr "Մեկ"
+
+msgid "One of the selected recipients does not allow group chats."
+msgstr "Ընտրված ստացողներից մեկը չի թույլատրում խմբային զրույցներ։"
+
+msgid "One of the selected recipients has blocked you and cannot be messaged."
+msgstr "Ընտրված ստացողներից մեկն արգելափակել է քեզ, և նրան հնարավոր չէ հաղորդագրություն ուղարկել։"
+
+msgid "One or more GIFs is missing alt text."
+msgstr "Մեկ կամ մի քանի GIF չունի այլընտրանքային տեքստ։"
+
+msgid "Online"
+msgstr "Առցանց"
+
+msgid "Only"
+msgstr "Միայն"
+
+msgid "Only followers can join this group chat."
+msgstr "Այս խմբային զրույցին կարող են միանալ միայն հետևորդները։"
+
+msgid "Only image files are supported"
+msgstr "Աջակցվում են միայն պատկերային ֆայլերը"
+
+msgid "Only people the chat owner follows can join"
+msgstr "Կարող են միանալ միայն այն մարդիկ, որոնց հետևում է զրույցի սեփականատերը"
+
+msgid "Only secure links can be added. Use a link that starts with https://."
+msgstr "Հնարավոր է ավելացնել միայն անվտանգ հղումներ։ Օգտագործիր https://-ով սկսվող հղում։"
+
+msgid "Only you see this page"
+msgstr "Այս էջը միայն դու ես տեսնում"
+
+msgid "Oops, something went wrong!"
+msgstr "Ինչ-որ բան սխալ է տեղի ունեցել։"
+
+msgid "Oops, this profile doesn't exist. Try scanning another one."
+msgstr "Այս անձնական էջը գոյություն չունի։ Փորձիր սկանավորել մեկ ուրիշը։"
+
+msgid "Oops!"
+msgstr "Վա՜յ։"
+
+msgid "Open all replies to this comment"
+msgstr "Բացել այս մեկնաբանության բոլոր պատասխանները"
+
+msgid "Open drawer menu"
+msgstr "Բացել կողային ընտրացանկը"
+
+msgid "Open front page"
+msgstr "Բացել գլխավոր էջը"
+
+msgid "Open full emoji list"
+msgstr "Բացել էմոջիների ամբողջական ցանկը"
+
+msgid "Open Germ DM"
+msgstr "Բացել Germ DM-ը"
+
+msgid "Open group chat"
+msgstr "Բացել խմբային զրույցը"
+
+msgid "Open group chat settings"
+msgstr "Բացել խմբային զրույցի կարգավորումները"
+
+msgid "Open link"
+msgstr "Բացել հղումը"
+
+msgid "Open message options"
+msgstr "Բացել հաղորդագրության ընտրանքները"
+
+msgid "Open news feed"
+msgstr "Բացել նորությունների լրահոսը"
+
+msgid "Open newsrooms"
+msgstr "Բացել լրատվական խմբագրությունները"
+
+msgid "Open pack"
+msgstr "Բացել հավաքածուն"
+
+msgid "Open profile"
+msgstr "Բացել անձնական էջը"
+
+msgid "Open QR code scanner"
+msgstr "Բացել QR կոդի սկաները"
+
+msgid "Open sharing options"
+msgstr "Բացել կիսվելու ընտրանքները"
+
+msgid "Open Starter Pack menu"
+msgstr "Բացել մեկնարկային հավաքածուի ընտրացանկը"
+
+msgid "Open the article"
+msgstr "Բացել հոդվածը"
+
+msgid "Open the discussion thread"
+msgstr "Բացել քննարկման շարքը"
+
+msgid "Open the frontpage"
+msgstr "Բացել գլխավոր էջը"
+
+msgid "Open the selected post"
+msgstr "Բացել ընտրված հրապարակումը"
+
+msgid "Open the selected post’s image"
+msgstr "Բացել ընտրված հրապարակման պատկերը"
+
+msgid "Open the thread"
+msgstr "Բացել հրապարակումների շարքը"
+
+msgid "Open this group chat"
+msgstr "Բացել այս խմբային զրույցը"
+
+msgid "Open your news feed"
+msgstr "Բացել քո նորությունների լրահոսը"
+
+msgid "Opening checkout…"
+msgstr "Բացվում է վճարման էջը…"
+
+msgid "Opens a dialog to add a content warning to your post"
+msgstr "Բացում է հրապարակմանը զգուշացում ավելացնելու պատուհանը"
+
+msgid "Opens a dialog to change the hosting provider you sign in to"
+msgstr "Բացում է մուտքի հոսթինգի մատակարարի փոփոխման պատուհանը"
+
+msgid "Opens a dialog to choose who can interact with this post"
+msgstr "Բացում է հրապարակման փոխգործակցության թույլտվությունների պատուհանը"
+
+msgid "Opens a list of people and chats to send it to"
+msgstr "Բացում է մարդկանց և զրույցների ցանկը՝ ուղարկելու համար"
+
+msgid "Opens alt text dialog"
+msgstr "Բացում է այլընտրանքային տեքստի պատուհանը"
+
+msgid "Opens camera on device"
+msgstr "Բացում է սարքի տեսախցիկը"
+
+msgid "Opens captions and alt text dialog"
+msgstr "Բացում է ենթագրերի և այլընտրանքային տեքստի պատուհանը"
+
+msgid "Opens change handle dialog"
+msgstr "Բացում է օգտանվան փոփոխման պատուհանը"
+
+msgid "Opens composer"
+msgstr "Բացում է հրապարակման խմբագրիչը"
+
+msgid "Opens device camera"
+msgstr "Բացում է սարքի տեսախցիկը"
+
+msgid "Opens flow to create a new Bluesky account"
+msgstr "Բացում է Bluesky-ի նոր հաշիվ ստեղծելու գործընթացը"
+
+msgid "Opens flow to sign in to your existing Bluesky account"
+msgstr "Բացում է Bluesky-ի գործող հաշիվ մուտք գործելու գործընթացը"
+
+msgid "Opens full image"
+msgstr "Բացում է ամբողջական պատկերը"
+
+msgid "Opens helpdesk in browser"
+msgstr "Աջակցության էջը բացում է դիտարկիչում"
+
+msgid "Opens image picker"
+msgstr "Բացում է պատկերների ընտրիչը"
+
+msgid "Opens live status dialog"
+msgstr "Բացում է ուղիղ եթերի կարգավիճակի պատուհանը"
+
+msgid "Opens password reset form"
+msgstr "Բացում է գաղտնաբառի վերականգնման ձևը"
+
+msgid "Opens post language settings"
+msgstr "Բացում է հրապարակման լեզվի կարգավորումները"
+
+msgid "Opens profile"
+msgstr "Բացում է անձնական էջը"
+
+msgid "Opens the article"
+msgstr "Բացում է հոդվածը"
+
+msgid "Opens the find and invite friends settings"
+msgstr "Բացում է ընկերների որոնման և հրավիրման կարգավորումները"
+
+msgid "Opens the GIF picker dialog"
+msgstr "Բացում է GIF ընտրելու պատուհանը"
+
+msgid "Opens the invite friends sheet to share your profile"
+msgstr "Բացում է ընկերների հրավիրման պատուհանը՝ անձնական էջով կիսվելու համար"
+
+msgid "Opens the original and edited versions of this post"
+msgstr "Բացում է հրապարակման սկզբնական և խմբագրված տարբերակները"
+
+msgid "Opens the photos in a dialog"
+msgstr "Լուսանկարները բացում է պատուհանում"
+
+msgid "Opens the post composer"
+msgstr "Բացում է հրապարակման խմբագրիչը"
+
+msgid "Opens this draft in the composer"
+msgstr "Այս սևագիրը բացում է հրապարակման խմբագրիչում"
+
+msgid "Opens this profile"
+msgstr "Բացում է այս անձնական էջը"
+
+msgid "Opt out"
+msgstr "Դուրս գալ"
+
+msgid "Opted out"
+msgstr "Դուրս ես եկել"
+
+msgid "Opted out of this Starter Pack"
+msgstr "Դուրս ես եկել այս մեկնարկային հավաքածուից"
+
+msgid "Options:"
+msgstr "Ընտրանքներ՝"
+
+msgid "Or, continue with another account."
+msgstr "Կամ շարունակիր այլ հաշվով։"
+
+msgid "Or, sign in to one of your other accounts."
+msgstr "Կամ մուտք գործիր մյուս հաշիվներիցդ մեկը։"
+
+msgid "Other account"
+msgstr "Այլ հաշիվ"
+
+msgid "Our blog post"
+msgstr "Մեր բլոգի հոդվածը"
+
+msgid "Our moderation team has received your report."
+msgstr "Բովանդակության վերահսկման մեր թիմը ստացել է բողոքդ։"
+
+msgid "Owner"
+msgstr "Սեփականատեր"
+
+msgid "Owner must lock the group before leaving."
+msgstr "Սեփականատերը պետք է կողպի խումբը նախքան այն լքելը։"
+
+msgid "Page not found"
+msgstr "Էջը չի գտնվել"
+
+msgid "Party GIFs"
+msgstr "Տոնական GIF-եր"
+
+msgid "Payment is still processing. Check again shortly."
+msgstr "Վճարումը դեռ մշակվում է։ Կրկին ստուգիր քիչ անց։"
+
+msgid "People going to this event"
+msgstr "Այս միջոցառմանը մասնակցող մարդիկ"
+
+msgid "People you follow"
+msgstr "Մարդիկ, որոնց հետևում ես"
+
+msgid "People you mention"
+msgstr "Մարդիկ, որոնց հիշատակում ես"
+
+msgid "Personalize the message"
+msgstr "Անհատականացնել հաղորդագրությունը"
+
+msgid "Pets"
+msgstr "Ընտանի կենդանիներ"
+
+msgid "Phone number"
+msgstr "Հեռախոսահամար"
+
+msgid "Phone number verified"
+msgstr "Հեռախոսահամարը հաստատված է"
+
+msgid "Photo options"
+msgstr "Լուսանկարի ընտրանքներ"
+
+msgid "Photography"
+msgstr "Լուսանկարչություն"
+
+msgid "Pick a color theme"
+msgstr "Ընտրիր գունային թեմա"
+
+msgid "Pictures meant for adults."
+msgstr "Մեծահասակների համար նախատեսված պատկերներ։"
+
+msgid "Pin"
+msgstr "Ամրացնել"
+
+msgid "Pinned Feeds"
+msgstr "Ամրացված լրահոսեր"
+
+msgid "Pinned on the front page"
+msgstr "Ամրացված է գլխավոր էջում"
+
+msgid "Please explain why you think your Go Live access was incorrectly disabled."
+msgstr "Բացատրիր, թե ինչու ես կարծում, որ ուղիղ եթերի հասանելիությունը սխալմամբ է անջատվել։"
+
+msgid "Please select a language"
+msgstr "Ընտրիր լեզու"
+
+msgid "Please use the Bluesky mobile app to scan a QR code."
+msgstr "QR կոդ սկանավորելու համար օգտագործիր Bluesky-ի բջջային հավելվածը։"
+
+msgid "Please use the native app to import your contacts."
+msgstr "Կոնտակտները ներմուծելու համար օգտագործիր սարքի հավելվածը։"
+
+msgid "Please use the native app to sync your contacts."
+msgstr "Կոնտակտները համաժամացնելու համար օգտագործիր սարքի հավելվածը։"
+
+msgid "Porn"
+msgstr "Պոռնոգրաֆիա"
+
+msgid "Post a photo"
+msgstr "Հրապարակել լուսանկար"
+
+msgid "Post a video"
+msgstr "Հրապարակել տեսանյութ"
+
+msgid "Post interaction settings"
+msgstr "Հրապարակման փոխգործակցության կարգավորումներ"
+
+msgctxt "toast"
+msgid "Post pinned"
+msgstr "Հրապարակումն ամրացված է"
+
+msgctxt "toast"
+msgid "Post unpinned"
+msgstr "Հրապարակումն ապամրացված է"
+
+msgid "Posts are unavailable for this account."
+msgstr "Այս հաշվի հրապարակումներն անհասանելի են։"
+
+msgid "Potentially misleading link"
+msgstr "Հնարավոր մոլորեցնող հղում"
+
+msgid "Potentially misleading link warning"
+msgstr "Զգուշացում հնարավոր մոլորեցնող հղման մասին"
+
+msgid "Powered by"
+msgstr "Աշխատում է հետևյալի միջոցով՝"
+
+msgid "Preferences"
+msgstr "Նախընտրություններ"
+
+msgid "Preferred language"
+msgstr "Նախընտրելի լեզու"
+
+msgid "Preview"
+msgstr "Նախադիտում"
+
+msgid "Processing..."
+msgstr "Մշակվում է..."
+
+msgid "Profile link copied"
+msgstr "Անձնական էջի հղումը պատճենված է"
+
+msgid "Profile not found"
+msgstr "Անձնական էջը չի գտնվել"
+
+msgid "Publication"
+msgstr "Հրատարակություն"
+
+msgid "Publication options"
+msgstr "Հրատարակության ընտրանքներ"
+
+msgid "Publish changes"
+msgstr "Հրապարակել փոփոխությունները"
+
+msgid "Publish from the composer"
+msgstr "Հրապարակել խմբագրիչից"
+
+msgid "Publishing…"
+msgstr "Հրապարակվում է…"
+
+msgid "QR code copied to your clipboard!"
+msgstr "QR կոդը պատճենված է։"
+
+msgid "QR code has been downloaded!"
+msgstr "QR կոդը ներբեռնված է։"
+
+msgid "QR code saved to your camera roll!"
+msgstr "QR կոդը պահպանվել է լուսանկարներիդ պահոցում։"
+
+msgid "Rankings"
+msgstr "Վարկանիշներ"
+
+msgid "Rate limit exceeded. Please try again later."
+msgstr "Գործողությունների սահմանաչափը գերազանցված է։ Կրկին փորձիր ավելի ուշ։"
+
+msgid "Reactions"
+msgstr "Արձագանքներ"
+
+msgid "Reactivate your account"
+msgstr "Վերաակտիվացրու հաշիվդ"
+
+msgid "Read blog post"
+msgstr "Կարդալ բլոգի հոդվածը"
+
+msgid "Read less"
+msgstr "Կարդալ ավելի քիչ"
+
+msgid "Read more"
+msgstr "Կարդալ ավելին"
+
+msgid "Read our blog post"
+msgstr "Կարդալ մեր բլոգի հոդվածը"
+
+msgid "Read the Bluesky Privacy Policy"
+msgstr "Կարդալ Bluesky-ի գաղտնիության քաղաքականությունը"
+
+msgid "Read the Bluesky Terms of Service"
+msgstr "Կարդալ Bluesky-ի օգտագործման պայմանները"
+
+msgid "Read the updated Privacy Policy"
+msgstr "Կարդալ թարմացված գաղտնիության քաղաքականությունը"
+
+msgid "Read the updated Terms"
+msgstr "Կարդալ թարմացված պայմանները"
+
+msgid "Recent"
+msgstr "Վերջին"
+
+msgid "Recent GIFs"
+msgstr "Վերջին GIF-երը"
+
+msgid "Recently used"
+msgstr "Վերջերս օգտագործված"
+
+msgid "Recently used colors"
+msgstr "Վերջերս օգտագործված գույներ"
+
+msgid "Redo"
+msgstr "Կրկնել գործողությունը"
+
+msgid "Refresh the current feed"
+msgstr "Թարմացնել ընթացիկ լրահոսը"
+
+msgid "Regions"
+msgstr "Տարածաշրջաններ"
+
+msgid "Reload notice"
+msgstr "Կրկին բեռնել ծանուցումը"
+
+msgid "Reload published version"
+msgstr "Կրկին բեռնել հրապարակված տարբերակը"
+
+msgid "Remove Avatar"
+msgstr "Հեռացնել անձնական նկարը"
+
+msgid "Remove Banner"
+msgstr "Հեռացնել շապիկը"
+
+msgid "Remove from saved feeds"
+msgstr "Հեռացնել պահպանված լրահոսերից"
+
+msgid "Remove link"
+msgstr "Հեռացնել հղումը"
+
+msgid "Remove live status"
+msgstr "Հեռացնել ուղիղ եթերի կարգավիճակը"
+
+msgid "Remove this entry to continue."
+msgstr "Շարունակելու համար հեռացրու այս գրառումը։"
+
+msgid "Remove user from list"
+msgstr "Հեռացնել օգտատիրոջը ցանկից"
+
+msgid "Remove user from Starter Pack"
+msgstr "Հեռացնել օգտատիրոջը մեկնարկային հավաքածուից"
+
+msgid "Remove your news feed?"
+msgstr "Հեռացնե՞լ նորությունների լրահոսդ։"
+
+msgid "Remove your verification for this account?"
+msgstr "Հեռացնե՞լ այս հաշվին քո տրամադրած հաստատումը։"
+
+msgid "Removed from list"
+msgstr "Հեռացվել է ցանկից"
+
+msgid "Removed from saved feeds"
+msgstr "Հեռացվել է պահպանված լրահոսերից"
+
+msgid "Removed from Starter Pack"
+msgstr "Հեռացվել է մեկնարկային հավաքածուից"
+
+msgid "Removed post"
+msgstr "Հեռացված հրապարակում"
+
+msgid "Removed unavailable services"
+msgstr "Անհասանելի ծառայությունները հեռացվել են"
+
+msgid "Removed verification"
+msgstr "Հաստատումը հեռացվել է"
+
+msgctxt "description"
+msgid "Replied to <0><1/></0>"
+msgstr "Պատասխանել է <0><1/></0>"
+
+msgid "Replied-to message was sent before you joined"
+msgstr "Պատասխան ստացած հաղորդագրությունն ուղարկվել է քո միանալուց առաջ"
+
+msgid "Replied-to message, tap to scroll to it"
+msgstr "Պատասխան ստացած հաղորդագրություն․ սեղմիր՝ դրան անցնելու համար"
+
+msgid "Replies disabled"
+msgstr "Պատասխաններն անջատված են"
+
+msgid "Replies to this post are disabled."
+msgstr "Այս հրապարակման պատասխաններն անջատված են։"
+
+msgid "Reply settings are chosen by the author of the thread"
+msgstr "Պատասխանների կարգավորումներն ընտրում է հրապարակումների շարքի հեղինակը"
+
+msgid "Reply to the discussion thread"
+msgstr "Պատասխանել քննարկման շարքին"
+
+msgid "Reply to the selected post"
+msgstr "Պատասխանել ընտրված հրապարակմանը"
+
+msgid "Report article"
+msgstr "Բողոքարկել հոդվածը"
+
+msgid "Report link"
+msgstr "Բողոքարկել հղումը"
+
+msgid "Report livestream"
+msgstr "Բողոքարկել ուղիղ եթերը"
+
+msgid "Report message"
+msgstr "Բողոքարկել հաղորդագրությունը"
+
+msgid "Report photo"
+msgstr "Բողոքարկել լուսանկարը"
+
+msgid "Report publication"
+msgstr "Բողոքարկել հրատարակությունը"
+
+msgid "Report sent"
+msgstr "Բողոքն ուղարկված է"
+
+msgid "Report Starter Pack"
+msgstr "Բողոքարկել մեկնարկային հավաքածուն"
+
+msgid "Report submitted"
+msgstr "Բողոքը ներկայացված է"
+
+msgid "Reporters"
+msgstr "Լրագրողներ"
+
+msgid "Repost or undo repost"
+msgstr "Վերահրապարակել կամ չեղարկել վերահրապարակումը"
+
+msgid "Reposted By"
+msgstr "Վերահրապարակել են"
+
+msgid "Reposts Hidden"
+msgstr "Վերահրապարակումները թաքցված են"
+
+msgid "Request access to group chat"
+msgstr "Հարցում ուղարկել խմբային զրույցին միանալու համար"
+
+msgid "Request to join"
+msgstr "Միանալու հարցում ուղարկել"
+
+msgid "Requested"
+msgstr "Հարցումն ուղարկված է"
+
+msgid "Required in your region"
+msgstr "Պարտադիր է քո տարածաշրջանում"
+
+msgid "Resend code"
+msgstr "Կրկին ուղարկել կոդը"
+
+msgid "Resend Email"
+msgstr "Կրկին ուղարկել նամակը"
+
+msgid "Resend Verification Email"
+msgstr "Կրկին ուղարկել հաստատման նամակը"
+
+msgid "Reset"
+msgstr "Վերակայել"
+
+msgid "Restart the app to load images from the selected CDN."
+msgstr "Վերագործարկիր հավելվածը՝ ընտրված CDN-ից պատկերները բեռնելու համար։"
+
+msgid "Restart the app to use the selected content service."
+msgstr "Վերագործարկիր հավելվածը՝ ընտրված բովանդակության ծառայությունն օգտագործելու համար։"
+
+msgid "Restore default"
+msgstr "Վերականգնել լռելյայն կարգավորումը"
+
+msgid "Restored post"
+msgstr "Վերականգնված հրապարակում"
+
+msgid "Resume the transfer to continue."
+msgstr "Շարունակելու համար վերսկսիր փոխանցումը։"
+
+msgid "Resume transfer"
+msgstr "Վերսկսել փոխանցումը"
+
+msgid "Resync contacts"
+msgstr "Կրկին համաժամացնել կոնտակտները"
+
+msgid "Retries signing in"
+msgstr "Կրկին փորձում է մուտք գործել"
+
+msgid "Retry incomplete items"
+msgstr "Կրկին փորձել չավարտված տարրերը"
+
+msgid "Retry loading people"
+msgstr "Կրկին փորձել բեռնել մարդկանց ցանկը"
+
+msgid "Retry loading pinned feeds"
+msgstr "Կրկին փորձել բեռնել ամրացված լրահոսերը"
+
+msgid "Retry loading posts"
+msgstr "Կրկին փորձել բեռնել հրապարակումները"
+
+msgid "Retry loading report options"
+msgstr "Կրկին փորձել բեռնել բողոքի ընտրանքները"
+
+msgid "Return to previous page"
+msgstr "Վերադառնալ նախորդ էջ"
+
+msgid "Return to the previous feed"
+msgstr "Վերադառնալ նախորդ լրահոս"
+
+msgid "Returns to home page"
+msgstr "Վերադառնում է գլխավոր էջ"
+
+msgid "Returns to the previous step"
+msgstr "Վերադառնում է նախորդ քայլին"
+
+msgid "Reveal password"
+msgstr "Ցուցադրել գաղտնաբառը"
+
+msgid "Reverse the order"
+msgstr "Շրջել հերթականությունը"
+
+msgid "Review your sources"
+msgstr "Վերանայել աղբյուրներդ"
+
+msgid "Reviewed, no action taken"
+msgstr "Քննված է, գործողություն չի կատարվել"
+
+msgid "Sad GIFs"
+msgstr "Տխուր GIF-եր"
+
+msgid "Saturation and brightness"
+msgstr "Հագեցվածություն և պայծառություն"
+
+msgid "Save anyway"
+msgstr "Այնուամենայնիվ պահպանել"
+
+msgid "Save card"
+msgstr "Պահպանել քարտը"
+
+msgid "Save QR code"
+msgstr "Պահպանել QR կոդը"
+
+msgid "Save section"
+msgstr "Պահպանել բաժինը"
+
+msgid "Save these options for next time"
+msgstr "Պահպանել այս ընտրանքները հաջորդ անգամվա համար"
+
+msgid "Saved Feeds"
+msgstr "Պահպանված լրահոսեր"
+
+msgid "Saved Posts"
+msgstr "Պահպանված հրապարակումներ"
+
+msgid "Scan"
+msgstr "Սկանավորել"
+
+msgid "Scan QR code"
+msgstr "Սկանավորել QR կոդը"
+
+msgid "Science"
+msgstr "Գիտություն"
+
+msgid "Scroll to the message this is replying to"
+msgstr "Անցնել այն հաղորդագրությանը, որին սա պատասխանում է"
+
+msgid "Search by name or interest"
+msgstr "Որոնել ըստ անվան կամ հետաքրքրության"
+
+msgid "Search chats"
+msgstr "Որոնել զրույցներ"
+
+msgid "Search contacts"
+msgstr "Որոնել կոնտակտներ"
+
+msgid "Search feeds"
+msgstr "Որոնել լրահոսեր"
+
+msgid "Search for feeds that you want to suggest to others."
+msgstr "Որոնիր լրահոսեր, որոնք ցանկանում ես առաջարկել ուրիշներին։"
+
+msgid "Search for people"
+msgstr "Որոնել մարդկանց"
+
+msgid "Search GIFs"
+msgstr "Որոնել GIF-եր"
+
+msgid "Search KLIPY"
+msgstr "Որոնել KLIPY-ում"
+
+msgid "Search languages"
+msgstr "Որոնել լեզուներ"
+
+msgid "Search profiles"
+msgstr "Որոնել անձնական էջեր"
+
+msgid "Searches for profiles"
+msgstr "Որոնում է անձնական էջեր"
+
+msgid "Section description"
+msgstr "Բաժնի նկարագրություն"
+
+msgid "Section layout"
+msgstr "Բաժնի դասավորություն"
+
+msgid "Section title"
+msgstr "Բաժնի վերնագիր"
+
+msgid "See all"
+msgstr "Դիտել բոլորը"
+
+msgid "See all featured outlets"
+msgstr "Դիտել բոլոր առանձնացված լրատվամիջոցները"
+
+msgid "See all newsrooms"
+msgstr "Դիտել բոլոր լրատվական խմբագրությունները"
+
+msgid "See all outlets"
+msgstr "Դիտել բոլոր լրատվամիջոցները"
+
+msgid "See all posts featuring this article"
+msgstr "Դիտել այս հոդվածը ներառող բոլոր հրապարակումները"
+
+msgid "See more apps"
+msgstr "Դիտել այլ հավելվածներ"
+
+msgid "See the conversation"
+msgstr "Դիտել զրույցը"
+
+msgid "See the frontpage"
+msgstr "Դիտել գլխավոր էջը"
+
+msgid "See this guide"
+msgstr "Դիտել այս ուղեցույցը"
+
+msgid "See what will be deleted"
+msgstr "Տեսնել՝ ինչ կջնջվի"
+
+msgid "See what will be hidden"
+msgstr "Տեսնել՝ ինչ կթաքցվի"
+
+msgid "Select a label to see more information about it."
+msgstr "Ընտրիր նշում՝ դրա մասին լրացուցիչ տեղեկություն տեսնելու համար։"
+
+msgid "Select an app language"
+msgstr "Ընտրել հավելվածի լեզուն"
+
+msgid "Select an option"
+msgstr "Ընտրել տարբերակ"
+
+msgid "Select at least one type of data to transfer."
+msgstr "Ընտրիր փոխանցվող տվյալների առնվազն մեկ տեսակ։"
+
+msgid "Select drawing color"
+msgstr "Ընտրել նկարչության գույնը"
+
+msgid "Select duration"
+msgstr "Ընտրել տևողությունը"
+
+msgid "Select from your lists"
+msgstr "Ընտրել քո ցանկերից"
+
+msgid "Select group chat members"
+msgstr "Ընտրել խմբային զրույցի անդամներին"
+
+msgid "Select language"
+msgstr "Ընտրել լեզու"
+
+msgid "Select languages"
+msgstr "Ընտրել լեզուներ"
+
+msgid "Select telephone code"
+msgstr "Ընտրել հեռախոսային կոդը"
+
+msgid "Select the next post"
+msgstr "Ընտրել հաջորդ հրապարակումը"
+
+msgid "Select the previous post"
+msgstr "Ընտրել նախորդ հրապարակումը"
+
+msgid "Select the regions and topics you care about."
+msgstr "Ընտրիր քեզ հետաքրքրող տարածաշրջաններն ու թեմաները։"
+
+msgid "Select the regions, languages and topics you care about."
+msgstr "Ընտրիր քեզ հետաքրքրող տարածաշրջանները, լեզուներն ու թեմաները։"
+
+msgid "Selected post"
+msgstr "Ընտրված հրապարակում"
+
+msgid "Send code"
+msgstr "Ուղարկել կոդը"
+
+msgid "Send error report"
+msgstr "Ուղարկել սխալի մասին հաղորդումը"
+
+msgid "Send post to..."
+msgstr "Ուղարկել հրապարակումը..."
+
+msgid "Send the message from your phone"
+msgstr "Ուղարկիր հաղորդագրությունը հեռախոսիցդ"
+
+msgid "Set precisely which groups of people can reply to your post"
+msgstr "Հստակ սահմանել մարդկանց այն խմբերը, որոնք կարող են պատասխանել հրապարակմանդ"
+
+msgid "Set who can reply to your post"
+msgstr "Սահմանել՝ ով կարող է պատասխանել հրապարակմանդ"
+
+msgid "Sets email for password reset"
+msgstr "Սահմանում է գաղտնաբառի վերականգնման էլ․ փոստը"
+
+msgid "Sets the app accent color"
+msgstr "Սահմանում է հավելվածի շեշտադրման գույնը"
+
+msgid "Settings for activity from others"
+msgstr "Այլ օգտատերերի ակտիվության կարգավորումներ"
+
+msgid "Settings for allowing others to be notified of your posts"
+msgstr "Քո հրապարակումների մասին ուրիշներին ծանուցելու կարգավորումներ"
+
+msgid "Settings for like notifications"
+msgstr "Հավանումների ծանուցումների կարգավորումներ"
+
+msgid "Settings for mention notifications"
+msgstr "Հիշատակումների ծանուցումների կարգավորումներ"
+
+msgid "Settings for new follower notifications"
+msgstr "Նոր հետևորդների ծանուցումների կարգավորումներ"
+
+msgid "Settings for notifications for everything else"
+msgstr "Մնացած ծանուցումների կարգավորումներ"
+
+msgid "Settings for notifications for likes of your reposts"
+msgstr "Վերահրապարակումներիդ հավանումների ծանուցումների կարգավորումներ"
+
+msgid "Settings for notifications for reposts of your reposts"
+msgstr "Վերահրապարակումներիդ վերահրապարակման ծանուցումների կարգավորումներ"
+
+msgid "Settings for quote notifications"
+msgstr "Մեջբերումների ծանուցումների կարգավորումներ"
+
+msgid "Settings for reply notifications"
+msgstr "Պատասխանների ծանուցումների կարգավորումներ"
+
+msgid "Settings for repost notifications"
+msgstr "Վերահրապարակումների ծանուցումների կարգավորումներ"
+
+msgid "Sexual activity or erotic nudity."
+msgstr "Սեռական գործողություններ կամ էրոտիկ մերկություն։"
+
+msgid "Sexually Suggestive"
+msgstr "Սեռական ակնարկներ պարունակող"
+
+msgid "Share age range"
+msgstr "Կիսվել տարիքային միջակայքով"
+
+msgid "Share author DID"
+msgstr "Կիսվել հեղինակի DID նույնացուցիչով"
+
+msgid "Share image"
+msgstr "Կիսվել պատկերով"
+
+msgid "Share invite link"
+msgstr "Կիսվել հրավերի հղումով"
+
+msgid "Share link"
+msgstr "Կիսվել հղումով"
+
+msgid "Share link dialog"
+msgstr "Հղումով կիսվելու պատուհան"
+
+msgid "Share post at:// URI"
+msgstr "Կիսվել հրապարակման at:// հասցեով"
+
+msgid "Share Profile"
+msgstr "Կիսվել անձնական էջով"
+
+msgid "Share QR code"
+msgstr "Կիսվել QR կոդով"
+
+msgid "Share this Starter Pack"
+msgstr "Կիսվել այս մեկնարկային հավաքածուով"
+
+msgid "Share this story"
+msgstr "Կիսվել այս նյութով"
+
+msgid "Share your contacts to find friends"
+msgstr "Կիսվիր կոնտակտներով՝ ընկերներիդ գտնելու համար"
+
+msgid "Short links can’t be added. Use the full link instead."
+msgstr "Կարճ հղումներ ավելացնել հնարավոր չէ։ Օգտագործիր ամբողջական հղումը։"
+
+msgid "Show all"
+msgstr "Ցուցադրել բոլորը"
+
+msgid "Show alt text"
+msgstr "Ցուցադրել այլընտրանքային տեքստը"
+
+msgid "Show badge"
+msgstr "Ցուցադրել նշանը"
+
+msgid "Show badge and filter from feeds"
+msgstr "Ցուցադրել նշանը և զտել լրահոսերից"
+
+msgid "Show cover photo at the top"
+msgstr "Վերևում ցուցադրել շապիկի նկարը"
+
+msgid "Show customization options"
+msgstr "Ցուցադրել անհատականացման ընտրանքները"
+
+msgid "Show every topic"
+msgstr "Ցուցադրել բոլոր թեմաները"
+
+msgid "Show fewer"
+msgstr "Ցուցադրել ավելի քիչ"
+
+msgid "Show group chat updates"
+msgstr "Ցուցադրել խմբային զրույցի թարմացումները"
+
+msgid "Show keyboard shortcuts"
+msgstr "Ցուցադրել ստեղնաշարի արագ հրամանները"
+
+msgid "Show link details"
+msgstr "Ցուցադրել հղման մանրամասները"
+
+msgid "Show list anyway"
+msgstr "Այնուամենայնիվ ցուցադրել ցանկը"
+
+msgid "Show lists of users to select from"
+msgstr "Ցուցադրել ընտրության համար նախատեսված օգտատերերի ցանկերը"
+
+msgid "Show more posts"
+msgstr "Ցուցադրել ավելի շատ հրապարակումներ"
+
+msgid "Show posts from all your interests"
+msgstr "Ցուցադրել բոլոր հետաքրքրություններիդ հրապարակումները"
+
+msgid "Show the companion"
+msgstr "Ցուցադրել ուղեկցին"
+
+msgid "Show the rankings"
+msgstr "Ցուցադրել վարկանիշները"
+
+msgid "Show warning"
+msgstr "Ցուցադրել զգուշացումը"
+
+msgid "Show warning and filter from feeds"
+msgstr "Ցուցադրել զգուշացումը և զտել լրահոսերից"
+
+msgid "Show when you’re live"
+msgstr "Ցուցադրել, երբ ուղիղ եթերում ես"
+
+msgid "Shows how view counts work"
+msgstr "Ցուցադրում է, թե ինչպես են հաշվարկվում դիտումները"
+
+msgid "Shows information about when this post was created"
+msgstr "Ցուցադրում է հրապարակման ստեղծման ժամանակի մասին տեղեկություն"
+
+msgid "Shows other accounts you can switch to"
+msgstr "Ցուցադրում է մյուս հաշիվները, որոնց կարող ես անցնել"
+
+msgid "Shows the content"
+msgstr "Ցուցադրում է բովանդակությունը"
+
+msgid "Shows the service address"
+msgstr "Ցուցադրում է ծառայության հասցեն"
+
+msgid "Sign in or create an account"
+msgstr "Մուտք գործել կամ ստեղծել հաշիվ"
+
+msgid "Sign in to account that is not listed"
+msgstr "Մուտք գործել ցանկում չներառված հաշիվ"
+
+msgid "Sign in to Bluesky or create a new account"
+msgstr "Մուտք գործել Bluesky կամ ստեղծել նոր հաշիվ"
+
+msgid "Sign Out"
+msgstr "Դուրս գալ"
+
+msgid "Sign-in Required"
+msgstr "Անհրաժեշտ է մուտք գործել"
+
+msgid "Skip contact sharing and continue to the app"
+msgstr "Բաց թողնել կոնտակտներով կիսվելը և շարունակել հավելվածում"
+
+msgid "Social"
+msgstr "Սոցիալական"
+
+msgid "Social media you control."
+msgstr "Սոցիալական մեդիա, որը դու ես կառավարում։"
+
+msgid "Software Dev"
+msgstr "Ծրագրային ապահովման մշակում"
+
+msgid "Some can reply"
+msgstr "Որոշ մարդիկ կարող են պատասխանել"
+
+msgid "Some data couldn’t be transferred. See the results below."
+msgstr "Որոշ տվյալներ չհաջողվեց փոխանցել։ Արդյունքները տես ստորև։"
+
+msgid "Some moderation services in your list are no longer available."
+msgstr "Քո ցանկի որոշ վերահսկման ծառայություններ այլևս հասանելի չեն։"
+
+msgid "Some of your verifications are invalid."
+msgstr "Քո հաստատումներից մի քանիսն անվավեր են։"
+
+msgid "Some other feeds you might like"
+msgstr "Այլ լրահոսեր, որոնք կարող են քեզ դուր գալ"
+
+msgid "Some people can reply"
+msgstr "Որոշ մարդիկ կարող են պատասխանել"
+
+msgid "Some saved feeds are invalid. Remove them before saving your changes."
+msgstr "Պահպանված որոշ լրահոսեր անվավեր են։ Հեռացրու դրանք՝ փոփոխությունները պահպանելուց առաջ։"
+
+msgid "Someone joined"
+msgstr "Ինչ-որ մեկը միացել է"
+
+msgid "Someone joined the group"
+msgstr "Ինչ-որ մեկը միացել է խմբին"
+
+msgid "Someone left"
+msgstr "Ինչ-որ մեկը լքել է զրույցը"
+
+msgid "Someone left the group"
+msgstr "Ինչ-որ մեկը լքել է խումբը"
+
+msgid "Someone replied"
+msgstr "Ինչ-որ մեկը պատասխանել է"
+
+msgid "Someone was added"
+msgstr "Ինչ-որ մեկն ավելացվել է"
+
+msgid "Someone was added to the group"
+msgstr "Ինչ-որ մեկն ավելացվել է խմբին"
+
+msgid "Someone was removed"
+msgstr "Ինչ-որ մեկը հեռացվել է"
+
+msgid "Someone was removed from the group"
+msgstr "Ինչ-որ մեկը հեռացվել է խմբից"
+
+msgid "Something went wrong!"
+msgstr "Ինչ-որ բան սխալ է տեղի ունեցել։"
+
+msgid "Something wrong? Let us know."
+msgstr "Խնդի՞ր կա։ Տեղեկացրու մեզ։"
+
+msgid "Sorry! Your session expired. Please sign in again."
+msgstr "Աշխատաշրջանիդ ժամկետն ավարտվել է։ Կրկին մուտք գործիր։"
+
+msgid "Sort comments"
+msgstr "Դասավորել մեկնաբանությունները"
+
+msgid "Sport"
+msgstr "Սպորտ"
+
+msgid "Start a conversation, and it will appear here."
+msgstr "Սկսիր զրույց, և այն կհայտնվի այստեղ։"
+
+msgid "Start a group chat"
+msgstr "Սկսել խմբային զրույց"
+
+msgid "Start a new chat"
+msgstr "Սկսել նոր զրույց"
+
+msgid "Start a new transfer"
+msgstr "Սկսել նոր փոխանցում"
+
+msgid "Start chat"
+msgstr "Սկսել զրույց"
+
+msgid "Start data transfer?"
+msgstr "Սկսե՞լ տվյալների փոխանցումը։"
+
+msgid "Start transfer"
+msgstr "Սկսել փոխանցումը"
+
+msgid "Starter pack"
+msgstr "Մեկնարկային հավաքածու"
+
+msgid "Starter Pack is invalid"
+msgstr "Մեկնարկային հավաքածուն անվավեր է"
+
+msgid "Status Page"
+msgstr "Կարգավիճակի էջ"
+
+msgid "Storage cleared, you need to restart the app now."
+msgstr "Պահոցը մաքրված է։ Այժմ անհրաժեշտ է վերագործարկել հավելվածը։"
+
+msgid "Stories"
+msgstr "Նյութեր"
+
+msgid "Stories are unavailable for this account."
+msgstr "Այս հաշվի նյութերն անհասանելի են։"
+
+msgid "Submit Appeal"
+msgstr "Ուղարկել բողոքարկումը"
+
+msgid "Subscribe to account activity"
+msgstr "Բաժանորդագրվել հաշվի ակտիվությանը"
+
+msgid "Subscribe to use profile decorations."
+msgstr "Բաժանորդագրվիր՝ անձնական էջի զարդարանքներն օգտագործելու համար։"
+
+msgid "Subscription active"
+msgstr "Բաժանորդագրությունն ակտիվ է"
+
+msgid "Success"
+msgstr "Հաջողվեց"
+
+msgid "Successfully joined the group chat!"
+msgstr "Հաջողությամբ միացել ես խմբային զրույցին։"
+
+msgid "Successfully verified"
+msgstr "Հաջողությամբ հաստատված է"
+
+msgid "Suggested"
+msgstr "Առաջարկվող"
+
+msgid "Suggestive"
+msgstr "Ակնարկներ պարունակող"
+
+msgid "Support"
+msgstr "Աջակցություն"
+
+msgid "Supported sites"
+msgstr "Աջակցվող կայքեր"
+
+msgid "Suspended accounts cannot participate in a group chat."
+msgstr "Կասեցված հաշիվները չեն կարող մասնակցել խմբային զրույցներին։"
+
+msgid "Suspended accounts cannot participate in chat."
+msgstr "Կասեցված հաշիվները չեն կարող մասնակցել զրույցներին։"
+
+msgid "Switch"
+msgstr "Փոխել"
+
+msgid "Tap for details"
+msgstr "Սեղմիր մանրամասների համար"
+
+msgid "Tap here to update your location with GPS."
+msgstr "Սեղմիր այստեղ՝ GPS-ով գտնվելու վայրդ թարմացնելու համար։"
+
+msgid "Tap to close context menu"
+msgstr "Սեղմիր՝ համատեքստային ընտրացանկը փակելու համար"
+
+msgid "Tap to copy this invite link"
+msgstr "Սեղմիր՝ այս հրավերի հղումը պատճենելու համար"
+
+msgid "Tap to dismiss"
+msgstr "Սեղմիր՝ փակելու համար"
+
+msgid "Tap to join this group chat immediately"
+msgstr "Սեղմիր՝ այս խմբային զրույցին անմիջապես միանալու համար"
+
+msgid "Tap to open this group chat"
+msgstr "Սեղմիր՝ այս խմբային զրույցը բացելու համար"
+
+msgid "Tap to remove"
+msgstr "Սեղմիր՝ հեռացնելու համար"
+
+msgid "Tap to request access to join this group chat"
+msgstr "Սեղմիր՝ այս խմբային զրույցին միանալու հարցում ուղարկելու համար"
+
+msgid "Tap to retry"
+msgstr "Սեղմիր՝ կրկին փորձելու համար"
+
+msgid "Tap to show all reactions"
+msgstr "Սեղմիր՝ բոլոր արձագանքները ցուցադրելու համար"
+
+msgid "Tap to view reactions"
+msgstr "Սեղմիր՝ արձագանքները դիտելու համար"
+
+msgid "Tech"
+msgstr "Տեխնոլոգիաներ"
+
+msgid "Technology"
+msgstr "Տեխնոլոգիաներ"
+
+msgid "Tell us a little more"
+msgstr "Մի փոքր ավելին պատմիր"
+
+msgid "Text field"
+msgstr "Տեքստային դաշտ"
+
+msgid "Thank you for your feedback! It has been sent to the feed operator."
+msgstr "Շնորհակալություն կարծիքիդ համար։ Այն ուղարկվել է լրահոսի կառավարչին։"
+
+msgid "Thanks! You're all set."
+msgstr "Շնորհակալություն։ Ամեն ինչ պատրաստ է։"
+
+msgid "That contains the following:"
+msgstr "Պարունակում է հետևյալը՝"
+
+msgid "That doesn’t look like a link. Try something like yoursite.com."
+msgstr "Սա հղման նման չէ։ Փորձիր yoursite.com-ի նման հասցե։"
+
+msgid "That Starter Pack could not be found."
+msgstr "Չհաջողվեց գտնել այդ մեկնարկային հավաքածուն։"
+
+msgid "That's all, folks!"
+msgstr "Այսքանն էր։"
+
+msgid "That's everything!"
+msgstr "Այսքանն է։"
+
+msgid "The action against your account was reversed"
+msgstr "Հաշվիդ նկատմամբ գործողությունը հետարկվել է"
+
+msgid "The action against your content was reversed"
+msgstr "Բովանդակությանդ նկատմամբ գործողությունը հետարկվել է"
+
+msgid "The comments could not be loaded."
+msgstr "Չհաջողվեց բեռնել մեկնաբանությունները։"
+
+msgid "The Community Guidelines have been moved to <0/>"
+msgstr "Համայնքի կանոնները տեղափոխվել են <0/>"
+
+msgid "The Copyright Policy has been moved to <0/>"
+msgstr "Հեղինակային իրավունքի քաղաքականությունը տեղափոխվել է <0/>"
+
+msgid "The following labels were applied to this account or this post."
+msgstr "Այս հաշվի կամ հրապարակման նկատմամբ կիրառվել են հետևյալ նշումները։"
+
+msgid "The following labels were applied to this account."
+msgstr "Այս հաշվի նկատմամբ կիրառվել են հետևյալ նշումները։"
+
+msgid "The following labels were applied to this post."
+msgstr "Այս հրապարակման նկատմամբ կիրառվել են հետևյալ նշումները։"
+
+msgid "The following labels were applied to your account."
+msgstr "Հաշվիդ նկատմամբ կիրառվել են հետևյալ նշումները։"
+
+msgid "The Privacy Policy has been moved to <0/>"
+msgstr "Գաղտնիության քաղաքականությունը տեղափոխվել է <0/>"
+
+msgid "The transfer has finished."
+msgstr "Փոխանցումն ավարտվել է։"
+
+msgid "The URL must identify a compatible content service."
+msgstr "Հասցեն պետք է մատնանշի համատեղելի բովանդակության ծառայություն։"
+
+msgid "There is no frontpage here."
+msgstr "Այստեղ գլխավոր էջ չկա։"
+
+msgid "There was a problem loading GIFs. Check your connection and try again."
+msgstr "GIF-երը բեռնելիս խնդիր է առաջացել։ Ստուգիր կապդ և կրկին փորձիր։"
+
+msgid "There was an issue fetching the list. Tap here to try again."
+msgstr "Ցանկը բեռնելիս խնդիր է առաջացել։ Սեղմիր այստեղ՝ կրկին փորձելու համար։"
+
+msgid "There was an issue fetching your app passwords"
+msgstr "Հավելվածներիդ գաղտնաբառերը բեռնելիս խնդիր է առաջացել"
+
+msgid "There was an issue fetching your service info"
+msgstr "Ծառայությանդ տեղեկությունները բեռնելիս խնդիր է առաջացել"
+
+msgid "These are your default settings"
+msgstr "Սրանք քո լռելյայն կարգավորումներն են"
+
+msgid "They own this chat"
+msgstr "Նրանք այս զրույցի սեփականատերն են"
+
+msgid "This account has been marked as automated by its owner."
+msgstr "Այս հաշիվը սեփականատիրոջ կողմից նշվել է որպես ավտոմատացված։"
+
+msgid "This account has blocked you and can’t be added."
+msgstr "Այս հաշիվն արգելափակել է քեզ և չի կարող ավելացվել։"
+
+msgid "This account has requested that users sign in to view their profile."
+msgstr "Այս հաշիվը պահանջում է, որ օգտատերերը մուտք գործեն՝ անձնական էջը դիտելու համար։"
+
+msgid "This action can be undone at any time."
+msgstr "Այս գործողությունը կարող ես հետարկել ցանկացած պահի։"
+
+msgid "This activity can’t be shown right now."
+msgstr "Այս ակտիվությունը հնարավոր չէ ցուցադրել տվյալ պահին։"
+
+msgid "This appeal will be sent to Bluesky's moderation service."
+msgstr "Այս բողոքարկումը կուղարկվի Bluesky-ի բովանդակության վերահսկման ծառայությանը։"
+
+msgid "This chat is full"
+msgstr "Այս զրույցի անդամների սահմանաչափը լրացել է"
+
+msgid "This code is invalid. Resend to get a new code."
+msgstr "Այս կոդն անվավեր է։ Կրկին ուղարկիր՝ նոր կոդ ստանալու համար։"
+
+msgid "This content has been hidden by the moderators."
+msgstr "Այս բովանդակությունը թաքցվել է վերահսկող մասնագետների կողմից։"
+
+msgid "This content has received a general warning from moderators."
+msgstr "Այս բովանդակությունը վերահսկող մասնագետներից ընդհանուր զգուշացում է ստացել։"
+
+msgid "This conversation is locked."
+msgstr "Այս զրույցը կողպված է։"
+
+msgid "This feed is no longer online. We are showing <0>Discover</0> instead."
+msgstr "Այս լրահոսն այլևս հասանելի չէ։ Փոխարենը ցուցադրում ենք <0>«Բացահայտել»</0> լրահոսը։"
+
+msgid "This invite link has been disabled."
+msgstr "Հրավերի այս հղումն անջատված է։"
+
+msgid "This invite link is invalid"
+msgstr "Հրավերի այս հղումն անվավեր է"
+
+msgid "This is a one-time thing. It's private and not shared with other users."
+msgstr "Սա միանգամյա գործողություն է։ Տեղեկությունը գաղտնի է և չի փոխանցվում այլ օգտատերերին։"
+
+msgid "This is not a valid link"
+msgstr "Սա վավեր հղում չէ"
+
+msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
+msgstr "Այս հղումը հնարավոր չէ ավելացնել։ Այն տանում է Bluesky-ում արգելափակված կայք։"
+
+msgid "This link is taking you to the following website:"
+msgstr "Այս հղումը քեզ տանում է հետևյալ կայք՝"
+
+msgid "This message is hidden because this user is blocking you."
+msgstr "Այս հաղորդագրությունը թաքցված է, քանի որ օգտատերն արգելափակել է քեզ։"
+
+msgid "This message is hidden because you are blocking this user."
+msgstr "Այս հաղորդագրությունը թաքցված է, քանի որ դու արգելափակել ես օգտատիրոջը։"
+
+msgid "This person is blocking you"
+msgstr "Այս անձն արգելափակել է քեզ"
+
+msgid "This post was deleted by its author"
+msgstr "Այս հրապարակումը ջնջվել է հեղինակի կողմից"
+
+msgid "This reply is about the whole video."
+msgstr "Այս պատասխանը վերաբերում է ամբողջ տեսանյութին։"
+
+msgid "This should only take a few minutes."
+msgstr "Սա պետք է տևի ընդամենը մի քանի րոպե։"
+
+msgid "This user does not have a display name, and therefore cannot be verified."
+msgstr "Այս օգտատերը ցուցադրվող անուն չունի, ուստի չի կարող հաստատվել։"
+
+msgid "This user has blocked you and cannot be messaged."
+msgstr "Այս օգտատերն արգելափակել է քեզ, և նրան հնարավոր չէ հաղորդագրություն ուղարկել։"
+
+msgid "This user has disabled chat and cannot be messaged."
+msgstr "Այս օգտատերն անջատել է զրույցները, և նրան հնարավոր չէ հաղորդագրություն ուղարկել։"
+
+msgid "This user is new here. Press for more info about when they joined."
+msgstr "Այս օգտատերը նոր է այստեղ։ Սեղմիր՝ միանալու ժամանակի մասին տեղեկություն ստանալու համար։"
+
+msgid "This video can’t be previewed in your browser. It will still be uploaded."
+msgstr "Տեսանյութը հնարավոր չէ նախադիտել դիտարկիչում։ Այն, այնուամենայնիվ, կվերբեռնվի։"
+
+msgid "This video is not available."
+msgstr "Այս տեսանյութն անհասանելի է։"
+
+msgid "This video's insights aren't available."
+msgstr "Այս տեսանյութի վիճակագրությունն անհասանելի է։"
+
+msgid "Threads Preferences"
+msgstr "Հրապարակումների շարքերի կարգավորումներ"
+
+msgid "Three"
+msgstr "Երեք"
+
+msgid "Title"
+msgstr "Վերնագիր"
+
+msgid "Title (100 characters max)"
+msgstr "Վերնագիր (առավելագույնը 100 նիշ)"
+
+msgid "Title (optional)"
+msgstr "Վերնագիր (ըստ ցանկության)"
+
+msgid "Toggles the sound"
+msgstr "Միացնում կամ անջատում է ձայնը"
+
+msgid "Too many attempts. Please wait a few minutes and try again."
+msgstr "Չափազանց շատ փորձեր։ Կրկին փորձիր մի քանի րոպե անց։"
+
+msgid "Too many codes sent. Please wait a few minutes and try again."
+msgstr "Չափազանց շատ կոդեր են ուղարկվել։ Կրկին փորձիր մի քանի րոպե անց։"
+
+msgid "Topic"
+msgstr "Թեմա"
+
+msgid "Topics"
+msgstr "Թեմաներ"
+
+msgid "Transfer app data"
+msgstr "Փոխանցել հավելվածի տվյալները"
+
+msgid "Transfer progress"
+msgstr "Փոխանցման ընթացք"
+
+msgid "Transfer summary"
+msgstr "Փոխանցման ամփոփում"
+
+msgid "Translation to the same language is unavailable on your device."
+msgstr "Նույն լեզվով թարգմանությունը սարքումդ անհասանելի է։"
+
+msgid "Trending GIFs"
+msgstr "Տարածված GIF-եր"
+
+msgid "Trending topics"
+msgstr "Տարածված թեմաներ"
+
+msgid "Trending videos"
+msgstr "Տարածված տեսանյութեր"
+
+msgid "Trusted Verifier"
+msgstr "Վստահելի հաստատող"
+
+msgid "Try again in a moment."
+msgstr "Կրկին փորձիր քիչ անց։"
+
+msgid "Try it"
+msgstr "Փորձել"
+
+msgid "Two"
+msgstr "Երկու"
+
+msgid "Unable to connect. Please check your internet connection and try again."
+msgstr "Հնարավոր չէ միանալ։ Ստուգիր համացանցային կապդ և կրկին փորձիր։"
+
+msgid "Unable to delete"
+msgstr "Հնարավոր չէ ջնջել"
+
+msgid "Unable to find a selected recipient."
+msgstr "Չհաջողվեց գտնել ընտրված ստացողին։"
+
+msgid "Unable to find the selected recipient."
+msgstr "Չհաջողվեց գտնել ընտրված ստացողին։"
+
+msgid "Unable to load your account"
+msgstr "Չհաջողվեց բեռնել հաշիվդ"
+
+msgid "Unable to resolve handle"
+msgstr "Չհաջողվեց գտնել օգտանվանը համապատասխան հաշիվը"
+
+msgid "Unavailable"
+msgstr "Անհասանելի"
+
+msgid "Unblock account?"
+msgstr "Չեղարկե՞լ հաշվի արգելափակումը։"
+
+msgid "Unfollows the user"
+msgstr "Դադարում է հետևել օգտատիրոջը"
+
+msgid "Unknown verifier"
+msgstr "Անհայտ հաստատող"
+
+msgid "Unlock profile decorations"
+msgstr "Ապակողպել անձնական էջի զարդարանքները"
+
+msgid "Unmute conversation"
+msgstr "Չեղարկել զրույցի լռեցումը"
+
+msgid "Unsubscribe from list"
+msgstr "Չեղարկել ցանկի բաժանորդագրությունը"
+
+msgid "Unsubscribed from list"
+msgstr "Ցանկի բաժանորդագրությունը չեղարկված է"
+
+msgid "Up to 50 people"
+msgstr "Մինչև 50 մարդ"
+
+msgid "Update in Lists"
+msgstr "Թարմացնել ցանկերում"
+
+msgid "Update your age"
+msgstr "Թարմացրու տարիքդ"
+
+msgid "Update your location"
+msgstr "Թարմացրու գտնվելու վայրդ"
+
+msgctxt "toast"
+msgid "Updating quote attachment failed"
+msgstr "Չհաջողվեց թարմացնել մեջբերման կցումը"
+
+msgctxt "toast"
+msgid "Updating reply visibility failed"
+msgstr "Չհաջողվեց թարմացնել պատասխանի տեսանելիությունը"
+
+msgid "Upload a text file to:"
+msgstr "Վերբեռնել տեքստային ֆայլ հետևյալ հասցեում՝"
+
+msgid "Upload from Camera"
+msgstr "Վերբեռնել տեսախցիկից"
+
+msgid "Upload from Files"
+msgstr "Վերբեռնել ֆայլերից"
+
+msgid "Upload from Library"
+msgstr "Վերբեռնել պատկերասրահից"
+
+msgid "Uploading images..."
+msgstr "Պատկերները վերբեռնվում են..."
+
+msgid "Uploading link thumbnail..."
+msgstr "Հղման նախադիտման պատկերը վերբեռնվում է..."
+
+msgid "Use in-app browser"
+msgstr "Օգտագործել ներկառուցված դիտարկիչը"
+
+msgid "Use my default browser"
+msgstr "Օգտագործել իմ լռելյայն դիտարկիչը"
+
+msgid "user"
+msgstr "օգտատեր"
+
+msgctxt "toast"
+msgid "User blocked"
+msgstr "Օգտատերն արգելափակված է"
+
+msgid "User blocked by list"
+msgstr "Օգտատերն արգելափակված է ցանկի միջոցով"
+
+msgid "User Blocking You"
+msgstr "Օգտատերն արգելափակել է քեզ"
+
+msgid "User list by you"
+msgstr "Քո ստեղծած օգտատերերի ցանկը"
+
+msgctxt "toast"
+msgid "User list created"
+msgstr "Օգտատերերի ցանկը ստեղծված է"
+
+msgctxt "toast"
+msgid "User list updated"
+msgstr "Օգտատերերի ցանկը թարմացված է"
+
+msgid "Verification failed, please try again."
+msgstr "Հաստատումը ձախողվեց։ Կրկին փորձիր։"
+
+msgid "Verified Account"
+msgstr "Հաստատված հաշիվ"
+
+msgid "Verified by:"
+msgstr "Հաստատել է՝"
+
+msgid "Verify again"
+msgstr "Կրկին հաստատել"
+
+msgid "Verify DNS Record"
+msgstr "Հաստատել DNS գրառումը"
+
+msgid "Verify email dialog"
+msgstr "Էլ․ փոստի հաստատման պատուհան"
+
+msgid "Verify now"
+msgstr "Հաստատել հիմա"
+
+msgid "Verify now using KWS"
+msgstr "Հաստատել հիմա KWS-ի միջոցով"
+
+msgid "Verify phone number"
+msgstr "Հաստատել հեռախոսահամարը"
+
+msgid "Verify Text File"
+msgstr "Հաստատել տեքստային ֆայլը"
+
+msgid "Verify this account?"
+msgstr "Հաստատե՞լ այս հաշիվը։"
+
+msgid "Verify your age"
+msgstr "Հաստատիր տարիքդ"
+
+msgid "Verifying"
+msgstr "Հաստատվում է"
+
+msgid "Verifying your age assurance status"
+msgstr "Տարիքի հաստատման կարգավիճակդ ստուգվում է"
+
+msgid "Verifying..."
+msgstr "Հաստատվում է..."
+
+msgid "Video Feed"
+msgstr "Տեսանյութերի լրահոս"
+
+msgid "Video insights"
+msgstr "Տեսանյութի վիճակագրություն"
+
+msgid "Video is paused"
+msgstr "Տեսանյութը դադարեցված է"
+
+msgid "Video is playing"
+msgstr "Տեսանյութը նվագարկվում է"
+
+msgid "Videos"
+msgstr "Տեսանյութեր"
+
+msgid "View all activity"
+msgstr "Դիտել ամբողջ ակտիվությունը"
+
+msgid "View all support sites"
+msgstr "Դիտել աջակցության բոլոր կայքերը"
+
+msgid "View article"
+msgstr "Դիտել հոդվածը"
+
+msgid "View author profile"
+msgstr "Դիտել հեղինակի անձնական էջը"
+
+msgid "View blogpost for more details"
+msgstr "Մանրամասների համար դիտել բլոգի հոդվածը"
+
+msgid "View details"
+msgstr "Դիտել մանրամասները"
+
+msgid "View information about these labels"
+msgstr "Դիտել տեղեկություններ այս նշումների մասին"
+
+msgid "View keyboard shortcuts"
+msgstr "Դիտել ստեղնաշարի արագ հրամանները"
+
+msgid "View livestream"
+msgstr "Դիտել ուղիղ եթերը"
+
+msgid "View more trending videos"
+msgstr "Դիտել այլ տարածված տեսանյութեր"
+
+msgid "View on Grain"
+msgstr "Դիտել Grain-ում"
+
+msgid "View photo"
+msgstr "Դիտել լուսանկարը"
+
+msgid "View publication"
+msgstr "Դիտել հրատարակությունը"
+
+msgid "View shortcuts"
+msgstr "Դիտել արագ հրամանները"
+
+msgid "View the article"
+msgstr "Դիտել հոդվածը"
+
+msgid "View this user's verifications"
+msgstr "Դիտել այս օգտատիրոջ հաստատումները"
+
+msgid "View video"
+msgstr "Դիտել տեսանյութը"
+
+msgid "View your verifications"
+msgstr "Դիտել քո հաստատումները"
+
+msgid "Views full image"
+msgstr "Ցուցադրում է ամբողջական պատկերը"
+
+msgid "Visit frontpage"
+msgstr "Այցելել գլխավոր էջ"
+
+msgid "Visit this frontpage"
+msgstr "Այցելել այս գլխավոր էջը"
+
+msgid "Visit this newsroom"
+msgstr "Այցելել այս լրատվական խմբագրությունը"
+
+msgid "Waiting for your answer"
+msgstr "Սպասում է պատասխանիդ"
+
+msgid "Warn content"
+msgstr "Զգուշացնել բովանդակության մասին"
+
+msgid "Warn content and filter from feeds"
+msgstr "Զգուշացնել բովանդակության մասին և զտել լրահոսերից"
+
+msgid "Watch now"
+msgstr "Դիտել հիմա"
+
+msgid "Watch with comments"
+msgstr "Դիտել մեկնաբանություններով"
+
+msgid "We could not find this list. It was probably deleted."
+msgstr "Չհաջողվեց գտնել այս ցանկը։ Հավանաբար այն ջնջվել է։"
+
+msgid "We couldn't find any results for that tag."
+msgstr "Այդ պիտակի համար արդյունքներ չգտնվեցին։"
+
+msgid "We couldn't find any results for that topic."
+msgstr "Այդ թեմայով արդյունքներ չգտնվեցին։"
+
+msgid "We couldn’t reach this link. Check it, or save anyway."
+msgstr "Չհաջողվեց բացել այս հղումը։ Ստուգիր այն կամ պահպանիր այնուամենայնիվ։"
+
+msgid "We recommend selecting at least two interests."
+msgstr "Խորհուրդ ենք տալիս ընտրել առնվազն երկու հետաքրքրություն։"
+
+msgid "We reviewed your appeal and are keeping our original decision in place."
+msgstr "Քննել ենք բողոքարկումդ և անփոփոխ ենք թողնում սկզբնական որոշումը։"
+
+msgid "We were unable to load your birthdate preferences. Please try again."
+msgstr "Չհաջողվեց բեռնել ծննդյան ամսաթվիդ կարգավորումները։ Կրկին փորձիր։"
+
+msgid "We were unable to load your configured labelers at this time."
+msgstr "Այս պահին չհաջողվեց բեռնել քո կարգավորած նշագրող ծառայությունները։"
+
+msgid "We will let you know when your account is ready."
+msgstr "Կտեղեկացնենք, երբ հաշիվդ պատրաստ լինի։"
+
+msgid "We will notify you when we find your friends."
+msgstr "Կծանուցենք քեզ, երբ գտնենք ընկերներիդ։"
+
+msgid "We're having network issues, try again"
+msgstr "Ցանցային խնդիրներ կան։ Կրկին փորձիր։"
+
+msgid "We’re having network issues, try again"
+msgstr "Ցանցային խնդիրներ կան։ Կրկին փորձիր։"
+
+msgid "We’re so excited to have you join us!"
+msgstr "Ուրախ ենք, որ միացել ես մեզ։"
+
+msgid "We're sorry, you cannot access this screen at this time."
+msgstr "Ցավոք, այս պահին չես կարող բացել այս էջը։"
+
+msgid "We're sorry! We can't find the page you were looking for."
+msgstr "Ցավոք, չհաջողվեց գտնել փնտրածդ էջը։"
+
+msgid "We're updating our policies"
+msgstr "Թարմացնում ենք մեր քաղաքականությունները"
+
+msgid "We've confirmed your age assurance status. You can now close this dialog."
+msgstr "Տարիքիդ հաստատման կարգավիճակը ստուգված է։ Այժմ կարող ես փակել այս պատուհանը։"
+
+msgid "We’ve taken action on your account. See your notices for details."
+msgstr "Հաշվիդ նկատմամբ գործողություն ենք կատարել։ Մանրամասները տես ծանուցումներում։"
+
+msgid "Welcome back!"
+msgstr "Բարի վերադարձ։"
+
+msgid "Welcome to the social internet 😀"
+msgstr "Բարի գալուստ սոցիալական համացանց 😀"
+
+msgid "Welcome, friend!"
+msgstr "Բարի գալուստ, ընկեր։"
+
+msgid "What do you want to call your Starter Pack?"
+msgstr "Ինչպե՞ս ես ցանկանում անվանել մեկնարկային հավաքածուդ։"
+
+msgid "What is the Atmosphere?"
+msgstr "Ի՞նչ է Atmosphere-ը։"
+
+msgid "What should your news feed cover?"
+msgstr "Ի՞նչ թեմաներ պետք է լուսաբանի նորություններիդ լրահոսը։"
+
+msgid "Which link do you want to report?"
+msgstr "Ո՞ր հղման վերաբերյալ ես ցանկանում բողոք ներկայացնել։"
+
+msgid "White"
+msgstr "Սպիտակ"
+
+msgid "Who can interact with this post?"
+msgstr "Ո՞վ կարող է փոխգործակցել այս հրապարակման հետ։"
+
+msgid "Who can reply"
+msgstr "Ով կարող է պատասխանել"
+
+msgid "Who can verify?"
+msgstr "Ո՞վ կարող է հաստատել։"
+
+msgid "Whoops! Trending videos failed to load."
+msgstr "Չհաջողվեց բեռնել տարածված տեսանյութերը։"
+
+msgid "Why are you appealing?"
+msgstr "Ինչո՞ւ ես բողոքարկում։"
+
+msgid "Why should this article be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս հոդվածը։"
+
+msgid "Why should this conversation be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս զրույցը։"
+
+msgid "Why should this feed be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս լրահոսը։"
+
+msgid "Why should this gallery be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս պատկերասրահը։"
+
+msgid "Why should this link be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս հղումը։"
+
+msgid "Why should this list be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս ցանկը։"
+
+msgid "Why should this livestream be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս ուղիղ եթերը։"
+
+msgid "Why should this message be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս հաղորդագրությունը։"
+
+msgid "Why should this photo be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս լուսանկարը։"
+
+msgid "Why should this publication be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս հրատարակությունը։"
+
+msgid "Why should this record be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս գրառումը։"
+
+msgid "Why should this Starter Pack be reviewed?"
+msgstr "Ինչո՞ւ պետք է քննվի այս մեկնարկային հավաքածուն։"
+
+msgid "With you"
+msgstr "Քեզ հետ"
+
+msgid "World"
+msgstr "Աշխարհ"
+
+msgid "Would you like to block this user and/or delete this conversation?"
+msgstr "Ցանկանո՞ւմ ես արգելափակել այս օգտատիրոջը և/կամ ջնջել այս զրույցը։"
+
+msgid "Would you like to block this user and/or leave this conversation?"
+msgstr "Ցանկանո՞ւմ ես արգելափակել այս օգտատիրոջը և/կամ լքել այս զրույցը։"
+
+msgid "Write a post"
+msgstr "Գրել հրապարակում"
+
+msgid "Writers"
+msgstr "Գրողներ"
+
+msgid "Yes, delete this Starter Pack"
+msgstr "Այո, ջնջել այս մեկնարկային հավաքածուն"
+
+msgid "Yes, reactivate my account"
+msgstr "Այո, վերաակտիվացնել իմ հաշիվը"
+
+msgid "Yesterday"
+msgstr "Երեկ"
+
+msgid "You are a trusted verifier"
+msgstr "Դու վստահելի հաստատող ես"
+
+msgid "You are blocking the chat owner"
+msgstr "Դու արգելափակել ես զրույցի սեփականատիրոջը"
+
+msgid "You are blocking this person"
+msgstr "Դու արգելափակել ես այս անձին"
+
+msgid "You are creating an account on"
+msgstr "Դու հաշիվ ես ստեղծում հետևյալ ծառայությունում՝"
+
+msgid "You are Live"
+msgstr "Դու ուղիղ եթերում ես"
+
+msgid "You are no longer live"
+msgstr "Դու այլևս ուղիղ եթերում չես"
+
+msgid "You are now live!"
+msgstr "Այժմ դու ուղիղ եթերում ես։"
+
+msgid "You are verified"
+msgstr "Հաշիվդ հաստատված է"
+
+msgid "You can also discover new Custom Feeds to follow."
+msgstr "Կարող ես նաև բացահայտել նոր հատուկ լրահոսեր՝ հետևելու համար։"
+
+msgid "You can always opt out and delete your data"
+msgstr "Միշտ կարող ես հրաժարվել և ջնջել տվյալներդ"
+
+msgid "You can read chat history but can’t send new messages."
+msgstr "Կարող ես կարդալ զրույցի պատմությունը, բայց չես կարող նոր հաղորդագրություններ ուղարկել։"
+
+msgid "You can save up to 10 links. Remove a link before saving."
+msgstr "Կարող ես պահպանել մինչև 10 հղում։ Պահպանելուց առաջ հեռացրու որևէ հղում։"
+
+msgid "You can update this later from your settings."
+msgstr "Հետագայում կարող ես սա թարմացնել կարգավորումներից։"
+
+msgid "You cannot create a group chat yet."
+msgstr "Դեռ չես կարող խմբային զրույց ստեղծել։"
+
+msgid "You don't have any lists yet."
+msgstr "Դեռ ցանկեր չունես։"
+
+msgid "You don't have any pinned feeds."
+msgstr "Ամրացված լրահոսեր չունես։"
+
+msgid "You don't have any saved feeds."
+msgstr "Պահպանված լրահոսեր չունես։"
+
+msgid "You got here first"
+msgstr "Դու առաջինն ես այստեղ"
+
+msgid "You have blocked this account and can’t add them."
+msgstr "Դու արգելափակել ես այս հաշիվը և չես կարող այն ավելացնել։"
+
+msgid "You have hidden this post"
+msgstr "Դու թաքցրել ես այս հրապարակումը"
+
+msgid "You have muted this user"
+msgstr "Դու լռեցրել ես այս օգտատիրոջը"
+
+msgid "You have no lists."
+msgstr "Ցանկեր չունես։"
+
+msgid "You have no Starter Packs."
+msgstr "Մեկնարկային հավաքածուներ չունես։"
+
+msgid "You have reached the end"
+msgstr "Հասել ես ավարտին"
+
+msgid "You haven't created a Starter Pack yet!"
+msgstr "Դեռ մեկնարկային հավաքածու չես ստեղծել։"
+
+msgid "You haven't created any lists yet."
+msgstr "Դեռ որևէ ցանկ չես ստեղծել։"
+
+msgid "You may appeal non-self labels if you feel they were placed in error."
+msgstr "Կարող ես բողոքարկել այլոց կողմից կիրառված նշումները, եթե կարծում ես, որ դրանք սխալ են։"
+
+msgid "You may appeal these labels if you feel they were placed in error."
+msgstr "Կարող ես բողոքարկել այս նշումները, եթե կարծում ես, որ դրանք սխալ են։"
+
+msgid "You may only add up to 3 feeds"
+msgstr "Կարող ես ավելացնել առավելագույնը 3 լրահոս"
+
+msgid "You must be a chat owner to remove a member."
+msgstr "Անդամ հեռացնելու համար պետք է լինես զրույցի սեփականատերը։"
+
+msgid "You must grant access to your photo library to save a QR code"
+msgstr "QR կոդը պահպանելու համար պետք է տրամադրես լուսանկարներիդ պահոցի հասանելիություն"
+
+msgid "You must grant access to your photo library to save the image"
+msgstr "Պատկերը պահպանելու համար պետք է տրամադրես լուսանկարներիդ պահոցի հասանելիություն"
+
+msgid "You own this chat"
+msgstr "Դու այս զրույցի սեփականատերն ես"
+
+msgid "You replied"
+msgstr "Դու պատասխանել ես"
+
+msgid "You replied to yourself"
+msgstr "Դու պատասխանել ես ինքդ քեզ"
+
+msgid "You'll follow the suggested users once you finish creating your account!"
+msgstr "Հաշիվդ ստեղծելուց հետո կհետևես առաջարկվող օգտատերերին։"
+
+msgid "You'll follow these people right away"
+msgstr "Դու անմիջապես կհետևես այս մարդկանց"
+
+msgid "You'll stay updated with these feeds"
+msgstr "Այս լրահոսերով տեղյակ կմնաս նորություններին"
+
+msgid "You're all set!"
+msgstr "Ամեն ինչ պատրաստ է։"
+
+msgid "You’re in control"
+msgstr "Դու ես կառավարում"
+
+msgid "You’ve already added this link."
+msgstr "Այս հղումն արդեն ավելացրել ես։"
+
+msgid "You've chosen to hide a word or tag within this post."
+msgstr "Դու ընտրել ես թաքցնել այս հրապարակման մեջ առկա բառը կամ պիտակը։"
+
+msgid "You've denied access to your contacts"
+msgstr "Դու մերժել ես կոնտակտներիդ հասանելիությունը"
+
+msgid "You've found some people to follow"
+msgstr "Դու գտել ես մարդկանց՝ հետևելու համար"
+
+msgid "You've reached the end of the active content."
+msgstr "Հասել ես ակտիվ բովանդակության ավարտին։"
+
+msgid "You've reached the start of the active content."
+msgstr "Հասել ես ակտիվ բովանդակության սկզբին։"
+
+msgid "You've reached your daily limit for video uploads (too many bytes)"
+msgstr "Հասել ես տեսանյութերի վերբեռնման օրական ծավալի սահմանաչափին"
+
+msgid "You've reached your daily limit for video uploads (too many videos)"
+msgstr "Հասել ես տեսանյութերի վերբեռնման օրական քանակի սահմանաչափին"
+
+msgid "You've replied to every comment linked to a second of the video."
+msgstr "Դու պատասխանել ես տեսանյութի որևէ վայրկյանին կցված բոլոր մեկնաբանություններին։"
+
+msgid "You've run out of videos to watch. Maybe it's a good time to take a break?"
+msgstr "Դիտելու տեսանյութերն ավարտվել են։ Գուցե հանգստանալու հարմար պա՞հ է։"
+
+msgid "Your ability to submit reports was restricted"
+msgstr "Բողոքներ ներկայացնելու հնարավորությունը սահմանափակվել է"
+
+msgid "Your account cannot submit reports while it is suspended."
+msgstr "Հաշիվդ չի կարող բողոքներ ներկայացնել կասեցման ընթացքում։"
+
+msgid "Your account credentials were revoked"
+msgstr "Հաշվիդ մուտքի հավատարմագրերը չեղարկվել են"
+
+msgid "Your account doesn’t have any records yet."
+msgstr "Հաշիվդ դեռ որևէ գրառում չունի։"
+
+msgid "Your account has been deleted, see ya! ✌️"
+msgstr "Հաշիվդ ջնջված է։ Ցտեսություն։ ✌️"
+
+msgid "Your account has moderation actions"
+msgstr "Հաշվիդ նկատմամբ վերահսկման գործողություններ են կատարվել"
+
+msgid "Your account has strikes against it"
+msgstr "Հաշվիդ նկատմամբ խախտումներ են գրանցվել"
+
+msgid "Your account is at risk of permanent suspension"
+msgstr "Հաշիվդ վերջնականապես կասեցվելու վտանգի տակ է"
+
+msgid "Your account is too new"
+msgstr "Հաշիվդ շատ նոր է"
+
+msgid "Your account may be suspended or at risk of suspension"
+msgstr "Հաշիվդ կարող է կասեցված լինել կամ կասեցման վտանգի տակ լինել"
+
+msgid "Your account must be at least 7 days old to create a new group chat."
+msgstr "Նոր խմբային զրույց ստեղծելու համար հաշիվդ պետք է առնվազն 7 օր առաջ ստեղծված լինի։"
+
+msgid "Your age isn't verified yet. If you just finished, try again in a minute."
+msgstr "Տարիքդ դեռ հաստատված չէ։ Եթե նոր ես ավարտել գործընթացը, կրկին փորձիր մեկ րոպե անց։"
+
+msgid "Your contact <0/> is on Bluesky"
+msgstr "Քո կոնտակտը՝ <0/>, Bluesky-ում է"
+
+msgid "Your content languages"
+msgstr "Բովանդակությանդ լեզուները"
+
+msgid "Your decorations are active."
+msgstr "Զարդարանքներդ ակտիվ են։"
+
+msgid "Your email"
+msgstr "Քո էլ․ փոստը"
+
+msgid "Your first like!"
+msgstr "Քո առաջին հավանումը։"
+
+msgid "Your followers"
+msgstr "Քո հետևորդները"
+
+msgid "Your links changed in another app. Please try again."
+msgstr "Հղումներդ փոփոխվել են այլ հավելվածում։ Կրկին փորձիր։"
+
+msgid "Your News"
+msgstr "Քո նորությունները"
+
+msgid "Your outlets"
+msgstr "Քո լրատվամիջոցները"
+
+msgid "Your personalized feed of stories from across your sources."
+msgstr "Քո աղբյուրներից նյութերի անհատականացված լրահոսը։"
+
+msgid "Your posts"
+msgstr "Քո հրապարակումները"
+
+msgid "Your preferred language"
+msgstr "Քո նախընտրելի լեզուն"
+
+msgid "Your report has been resolved. Read our <0>Community Guidelines</0>."
+msgstr "Բողոքդ քննվել է։ Կարդա մեր <0>համայնքի կանոնները</0>։"
+
+msgid "Your server does not support changing your handle from this app."
+msgstr "Սերվերդ չի աջակցում այս հավելվածից օգտանվան փոփոխմանը։"
+
+msgid "Your session is upgraded. You can now change your handle."
+msgstr "Աշխատաշրջանիդ թույլտվությունները ընդլայնվել են։ Այժմ կարող ես փոխել օգտանունդ։"
+
+msgid "Your verifications"
+msgstr "Քո հաստատումները"
