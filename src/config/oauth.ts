@@ -33,6 +33,14 @@ export const OAUTH_BASE_URL: string =
   process.env.EXPO_PUBLIC_OAUTH_BASE_URL || shared.defaultBaseUrl
 
 export const OAUTH_CLIENT_NAME: string = shared.clientName
+
+// Public clients still use PKCE, PAR and DPoP; no shared signing key.
+const clientMode =
+  process.env.EXPO_PUBLIC_OAUTH_CLIENT_MODE || shared.clientMode
+if (clientMode !== 'public' && clientMode !== 'confidential') {
+  throw new Error('Invalid OAuth client mode')
+}
+export const OAUTH_CLIENT_MODE = clientMode
 /** Scope NEW authorization requests ask for. Kept minimal (transition + handle). */
 export const OAUTH_SCOPE: string = shared.scope
 /**
@@ -72,9 +80,8 @@ export const OAUTH_PUBLIC_JWKS: {keys: Record<string, unknown>[]} = publicJwks
  * as a Bunny Edge Script - see ../../services/oauth. Prod-only; loopback/dev
  * stays a public client and never calls this. Override per deployment with
  * EXPO_PUBLIC_OAUTH_ASSERTION_URL (Expo inlines EXPO_PUBLIC_* at build).
- * Default points at a conventional subdomain route - set it to wherever the
- * script is actually deployed.
+ * Confidential mode requires an explicitly configured assertion endpoint.
  */
 export const OAUTH_ASSERTION_URL: string =
   process.env.EXPO_PUBLIC_OAUTH_ASSERTION_URL ||
-  'https://oauth.mu.social/client-assertion'
+  ''
