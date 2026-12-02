@@ -119,9 +119,9 @@ it.each(ACCENT_KEYS)(
   '%s keeps button fills and theme links at WCAG AA contrast',
   key => {
     const themes = buildThemes(key)
-    expect(
-      contrast(ACCENTS[key].primary_500, '#FFFFFF'),
-    ).toBeGreaterThanOrEqual(4.5)
+    expect(contrast(ACCENTS[key].primary_500, '#FFFFFF')).toBeGreaterThanOrEqual(
+      4.5,
+    )
     for (const mode of ['light', 'dark', 'dim'] as const) {
       const theme = themes[mode]
       expect(
