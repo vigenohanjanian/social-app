@@ -5,7 +5,7 @@ name: PR Tests
 
 on:
   push:
-    branches: [main]
+    branches: [amsky/development]
   pull_request:
     types: [opened, synchronize]
 
@@ -25,7 +25,7 @@ env:
   NODE_OPTIONS: --max-old-space-size=4096
 
 jobs:
-  # Populate this from main so every PR can restore the same trusted baseline.
+  # Populate this from the development branch for PR bundle comparisons.
   bundle-analyzer-base:
     runs-on: ubuntu-24.04
     if: ${{ github.event_name == 'push' }}
@@ -233,8 +233,10 @@ jobs:
           fetch-depth: 100
 
       - name: ⬇️ Fetch commits from base branch
-        run: git fetch origin main:main --depth 100
         if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: git fetch origin "refs/heads/${BASE_REF}:refs/heads/${BASE_REF}" --depth 100
 
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
@@ -320,6 +322,7 @@ jobs:
     needs: fingerprint-native
     runs-on: ubuntu-latest
     if: >-
+      vars.SEVAGIR_NATIVE_OTA_ENABLED == 'true' &&
       github.event_name == 'pull_request' &&
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.user.type != 'Bot' &&
