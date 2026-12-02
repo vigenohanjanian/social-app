@@ -310,7 +310,7 @@ export function fixLegacyLanguageCode(code: string | null): string | null {
  * If no match, returns `en`.
  */
 export function findSupportedAppLanguage(languageTags: (string | undefined)[]) {
-  const supported = new Set(
+  const supported = new Set<AppLanguage>(
     Object.values(AppLanguage).filter(lang => lang !== AppLanguage.tr),
   )
   for (const tag of languageTags) {
