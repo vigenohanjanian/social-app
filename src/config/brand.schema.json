@@ -68,6 +68,11 @@
           "description": "App origin; client_id is <defaultBaseUrl>/oauth-client-metadata.json. Override per build with EXPO_PUBLIC_OAUTH_BASE_URL."
         },
         "clientName": {"type": "string"},
+        "clientMode": {
+          "type": "string",
+          "enum": ["public", "confidential"],
+          "description": "Hosted web OAuth mode. Override at build time with EXPO_PUBLIC_OAUTH_CLIENT_MODE."
+        },
         "scope": {
           "type": "string",
           "description": "Scope NEW logins request. Keep transitional-only (atproto + transition:*) so every PDS accepts it."
