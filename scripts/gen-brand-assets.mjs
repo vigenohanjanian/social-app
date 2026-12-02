@@ -27,10 +27,7 @@ const BRAND = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'src/config/brand.json'), 'utf8'),
 )
 const LOGOS = JSON.parse(
-  fs.readFileSync(
-    path.join(ROOT, 'src/config/brand-logo.generated.json'),
-    'utf8',
-  ),
+  fs.readFileSync(path.join(ROOT, 'src/config/brand-logo.generated.json'), 'utf8'),
 )
 const A = BRAND.colors.accents[BRAND.colors.defaultAccent]
 const N = BRAND.colors.neutral
@@ -91,7 +88,10 @@ function composeLogo({w, h, role, background, foreground, scale}) {
     background +
     `<svg x="${x}" y="${y}" width="${logoWidth}" height="${logoHeight}" viewBox="${logo.viewBox}">` +
     // A fixed-color Sevagir mark needs a contrasting variant on blue cards.
-    paint(inner(logo.xml), foreground).replace(/fill="#2466DF"/gi, `fill="${foreground}"`) +
+    paint(inner(logo.xml), foreground).replace(
+      /fill="#2466DF"/gi,
+      `fill="${foreground}"`,
+    ) +
     '</svg></svg>'
   )
 }
