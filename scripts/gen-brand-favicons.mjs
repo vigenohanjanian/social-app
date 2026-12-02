@@ -58,11 +58,16 @@ function renderIcon(size, transparent) {
   const content = mark.xml
     .replace(/^<svg\b[^>]*>/i, '')
     .replace(/<\/svg>\s*$/i, '')
-    .replace(/theme:([A-Za-z0-9_]+)/g, (_, key) => accent[key] ?? accent.primary_500)
+    .replace(
+      /theme:([A-Za-z0-9_]+)/g,
+      (_, key) => accent[key] ?? accent.primary_500,
+    )
     .replace(/currentColor/g, accent.primary_500)
   const svg =
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">` +
-    (transparent ? '' : `<rect width="${size}" height="${size}" fill="#F0F6FF"/>`) +
+    (transparent
+      ? ''
+      : `<rect width="${size}" height="${size}" fill="#F0F6FF"/>`) +
     `<svg x="${x}" y="${y}" width="${width}" height="${height}" viewBox="${viewBox}">` +
     content +
     '</svg></svg>'

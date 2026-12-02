@@ -48,7 +48,7 @@ done
 BRAND_SLUG="$(node -p 'require("./src/config/brand.json").name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"")')"
 PRIMARY_HOST="$(node -p 'require("./src/config/brand.json").hosts[0]')"
 SITE_URL="${SITE_URL:-https://${PRIMARY_HOST}}"
-WEB_WORKER="${BRAND_SLUG}-web"
+WEB_WORKER="${BRAND_SLUG}"
 OAUTH_WORKER="${BRAND_SLUG}-oauth-assertion"
 
 echo "Brand '${BRAND_SLUG}' -> site ${SITE_URL}"
@@ -84,7 +84,10 @@ if [ "$BUILD" = 1 ]; then
   export EXPO_PUBLIC_ENABLE_METRICS=false
   export EXPO_PUBLIC_OAUTH_BASE_URL="$SITE_URL"
   if [ "$PUBLIC_CLIENT" = 0 ]; then
+    export EXPO_PUBLIC_OAUTH_CLIENT_MODE=confidential
     export EXPO_PUBLIC_OAUTH_ASSERTION_URL="$OAUTH_ASSERTION_URL"
+  else
+    export EXPO_PUBLIC_OAUTH_CLIENT_MODE=public
   fi
   # build-web = Metro export + post-web-build + gen-oauth-metadata (emits
   # oauth-client-metadata.json into web-build/). No Plausible env -> disabled.

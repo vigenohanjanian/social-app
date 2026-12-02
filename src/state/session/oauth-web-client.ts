@@ -3,7 +3,7 @@
  *
  * Dev/loopback -> public client via the turnkey `BrowserOAuthClient`
  * (loopback is public-only by atproto spec; the 2-week cap is accepted in
- * dev). Prod -> CONFIDENTIAL client: base `OAuthClient` with a
+ * dev). Hosted -> PUBLIC by default, or CONFIDENTIAL: base `OAuthClient` with a
  * `private_key_jwt` keyset whose signing is delegated to the stateless
  * assertion Worker (the private key never reaches the browser). Confidential
  * gets unlimited session lifetime + 180-day refresh tokens.
@@ -29,6 +29,7 @@ import {logger} from '#/logger'
 import {
   OAUTH_ASSERTION_URL,
   OAUTH_BASE_URL,
+  OAUTH_CLIENT_MODE,
   OAUTH_CLIENT_NAME,
   OAUTH_DECLARED_SCOPE,
   OAUTH_HANDLE_SCOPE,
@@ -140,7 +141,7 @@ function createLoopbackClient(): WebOAuthClient {
   }
 }
 
-// -- Prod: confidential base OAuthClient -------------------------------------
+// -- Hosted: public or confidential base OAuthClient ------------------------
 
 /**
  * LOW-3: the metadata object needs an `as unknown as` cast (the library's
@@ -170,7 +171,8 @@ function assertConfidentialMetadata(m: Record<string, unknown>): void {
     fail('redirect_uris not pinned to OAUTH_BASE_URL root')
 }
 
-function createConfidentialClient(): WebOAuthClient {
+function createHostedClient(): WebOAuthClient {
+  const confidential = OAUTH_CLIENT_MODE === 'confidential'
   const metadataObj = {
     client_id: `${OAUTH_BASE_URL}/oauth-client-metadata.json`,
     client_name: OAUTH_CLIENT_NAME,
@@ -180,17 +182,19 @@ function createConfidentialClient(): WebOAuthClient {
     // oauth-client-metadata.json from gen-oauth-metadata.js). New logins
     // REQUEST only OAUTH_SCOPE - see the explicit scope in signIn() below.
     scope: OAUTH_DECLARED_SCOPE,
-    token_endpoint_auth_method: 'private_key_jwt',
-    token_endpoint_auth_signing_alg: 'ES256',
     response_types: ['code'],
     grant_types: ['authorization_code', 'refresh_token'],
     application_type: 'web',
     dpop_bound_access_tokens: true,
-    // Public key only (no `d`); kept identical to the generated static
-    // oauth-client-metadata.json by reading the same committed file.
-    jwks: OAUTH_PUBLIC_JWKS,
+    ...(confidential
+      ? {
+          token_endpoint_auth_method: 'private_key_jwt',
+          token_endpoint_auth_signing_alg: 'ES256',
+          jwks: OAUTH_PUBLIC_JWKS,
+        }
+      : {token_endpoint_auth_method: 'none'}),
   }
-  assertConfidentialMetadata(metadataObj)
+  if (confidential) assertConfidentialMetadata(metadataObj)
   // Cast is unavoidable (huge generated union); the assertion above is the
   // real guard - it has already validated every security-sensitive field.
   const clientMetadata =
@@ -199,7 +203,9 @@ function createConfidentialClient(): WebOAuthClient {
   const client = new OAuthClient({
     clientMetadata,
     responseMode: 'fragment',
-    keyset: [createOAuthRemoteKey(OAUTH_PUBLIC_JWKS.keys[0])],
+    ...(confidential
+      ? {keyset: [createOAuthRemoteKey(OAUTH_PUBLIC_JWKS.keys[0])]}
+      : {}),
     identityResolver: createIdentityResolver(),
     runtimeImplementation: createEuroskyOAuthRuntime(),
     stateStore: createOAuthStateStore(),
@@ -241,18 +247,16 @@ function assertConfidentialConfigured(): void {
   if (assertionUrlChecked) return
   assertionUrlChecked = true
   if (!OAUTH_ASSERTION_URL || !/^https:\/\//.test(OAUTH_ASSERTION_URL)) {
-    logger.error(
-      'oauth: confidential client requires a valid OAUTH_ASSERTION_URL ' +
-        '(set EXPO_PUBLIC_OAUTH_ASSERTION_URL to the deployed Worker). ' +
-        'Token refresh will fail until this is configured.',
+    throw new Error(
+      'oauth: confidential client requires EXPO_PUBLIC_OAUTH_ASSERTION_URL',
     )
   }
 }
 
 function createWebOAuthClient(): WebOAuthClient {
   if (isLoopback()) return createLoopbackClient()
-  assertConfidentialConfigured()
-  return createConfidentialClient()
+  if (OAUTH_CLIENT_MODE === 'confidential') assertConfidentialConfigured()
+  return createHostedClient()
 }
 
 let WEB_OAUTH_CLIENT: WebOAuthClient | undefined

@@ -84,7 +84,8 @@ it.each(
 )('balances primary_$stop across all accent families', ({stop, lightness}) => {
   for (const key of ACCENT_KEYS) {
     // Amsky's blue ramp has three explicit brand/accessible color anchors.
-    if (key === 'blue' && (stop === 25 || stop === 300 || stop === 500)) continue
+    const isAnchor = stop === 25 || stop === 300 || stop === 500
+    if (key === 'blue' && isAnchor) continue
     const actual = perceptualLightness(ACCENTS[key][`primary_${stop}`])
     // Allow for rounding sRGB channels to 8-bit hex values.
     expect(Math.abs(actual - lightness)).toBeLessThan(0.002)
@@ -119,9 +120,8 @@ it.each(ACCENT_KEYS)(
   '%s keeps button fills and theme links at WCAG AA contrast',
   key => {
     const themes = buildThemes(key)
-    expect(
-      contrast(ACCENTS[key].primary_500, '#FFFFFF'),
-    ).toBeGreaterThanOrEqual(4.5)
+    const buttonContrast = contrast(ACCENTS[key].primary_500, '#FFFFFF')
+    expect(buttonContrast).toBeGreaterThanOrEqual(4.5)
     for (const mode of ['light', 'dark', 'dim'] as const) {
       const theme = themes[mode]
       expect(
@@ -137,5 +137,6 @@ it('uses the Amsky brand palette and accessible interactive blue', () => {
   expect(brand.colors.neutral.contrast_950).toBe('#14243D')
   expect(ACCENTS.blue.primary_300).toBe('#8DBBFF')
   expect(ACCENTS.blue.primary_500).toBe('#2466DF')
-  expect(contrast(ACCENTS.blue.primary_500, '#FFFFFF')).toBeGreaterThanOrEqual(4.5)
+  const buttonContrast = contrast(ACCENTS.blue.primary_500, '#FFFFFF')
+  expect(buttonContrast).toBeGreaterThanOrEqual(4.5)
 })

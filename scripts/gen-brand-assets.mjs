@@ -26,12 +26,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const BRAND = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'src/config/brand.json'), 'utf8'),
 )
-const LOGOS = JSON.parse(
-  fs.readFileSync(
-    path.join(ROOT, 'src/config/brand-logo.generated.json'),
-    'utf8',
-  ),
-)
+const logoPath = path.join(ROOT, 'src/config/brand-logo.generated.json')
+const LOGOS = JSON.parse(fs.readFileSync(logoPath, 'utf8'))
 const A = BRAND.colors.accents[BRAND.colors.defaultAccent]
 const N = BRAND.colors.neutral
 const CHECK = process.argv.includes('--check')
@@ -86,12 +82,14 @@ function composeLogo({w, h, role, background, foreground, scale}) {
   const logoHeight = logoWidth * logo.ratio
   const x = (w - logoWidth) / 2
   const y = (h - logoHeight) / 2
+  const markup = paint(inner(logo.xml), foreground)
+  const fill = `fill="${foreground}"`
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">` +
     background +
     `<svg x="${x}" y="${y}" width="${logoWidth}" height="${logoHeight}" viewBox="${logo.viewBox}">` +
     // A fixed-color Sevagir mark needs a contrasting variant on blue cards.
-    paint(inner(logo.xml), foreground).replace(/fill="#2466DF"/gi, `fill="${foreground}"`) +
+    markup.replace(/fill="#2466DF"/gi, fill) +
     '</svg></svg>'
   )
 }

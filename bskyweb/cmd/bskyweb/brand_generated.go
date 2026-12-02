@@ -3,7 +3,7 @@
 package main
 
 const brandName = "Sevagir"
-const brandHost = "mu.social"
-const brandHomeURL = "https://mu.social"
-const brandSocialCardURL = "https://mu.social/static/social-card-default-gradient.png"
+const brandHost = "sevagir.vigen-ohanjanyan96.workers.dev"
+const brandHomeURL = "https://sevagir.vigen-ohanjanyan96.workers.dev"
+const brandSocialCardURL = "https://sevagir.vigen-ohanjanyan96.workers.dev/static/social-card-default-gradient.png"
 const brandEmbedService = "https://embed.bsky.app"

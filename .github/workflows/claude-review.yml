@@ -55,7 +55,8 @@ jobs:
 
   review:
     needs: diff-changed
-    if: needs.diff-changed.outputs.changed == 'true'
+    # Optional review integration; forks without credentials still run normal CI.
+    if: vars.SEVAGIR_CLAUDE_REVIEW_ENABLED == 'true' && needs.diff-changed.outputs.changed == 'true'
     uses: bluesky-social/.github/.github/workflows/claude-review.yml@a3e052de61c5f04144a821e2e80f2b3a00c93d15 # v1.0.0
     permissions:
       contents: read

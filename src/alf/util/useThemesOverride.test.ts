@@ -59,7 +59,6 @@ it('hides borders without changing the saved accent or mutating base themes', ()
   }
   mockBorders = 'standard'
   rerender({})
-  expect(result.current?.light.atoms.border_contrast_low).toEqual(
-    expected.light.atoms.border_contrast_low,
-  )
+  // The default accent and standard borders use the base ThemeProvider.
+  expect(result.current).toBeUndefined()
 })
