@@ -48,3 +48,23 @@ EXPO_PUBLIC_GEOLOCATION_URL=https://<site>   # app fetches <url>/geolocation
 
 No `nodejs_compat` / bindings beyond `ASSETS` - the Worker uses only fetch +
 Web APIs. OAuth (confidential) stays its own Worker: see `../../oauth/cloudflare`.
+
+## Sevagir staging (Workers Builds)
+
+The first hosted test uses public OAuth at
+`https://sevagir.vigen-ohanjanyan96.workers.dev`. No assertion Worker or
+private signing key is needed in this mode.
+
+Dashboard configuration (production build of the staging site):
+
+- Git branch: `amsky/development`
+- Root directory: `/`
+- Build command: `pnpm intl:compile && pnpm build-web`
+- Deploy command: `npx wrangler deploy --config services/web/cloudflare/wrangler.jsonc`
+- Preview builds: disabled until a separate preview OAuth origin is configured.
+
+After a successful deployment, verify the home page, the JSON at
+`/oauth-client-metadata.json` (matching HTTPS client ID and redirect origin,
+`token_endpoint_auth_method` set to `none`), and `/geolocation`. Test sign-in,
+sign-out, session restoration and Eurosky signup with a dedicated test account
+before inviting users. Provider endpoints and legal links still need review.
