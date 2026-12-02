@@ -27,6 +27,10 @@ const publicJwks = require(
 )
 
 const baseUrl = process.env.EXPO_PUBLIC_OAUTH_BASE_URL || shared.defaultBaseUrl
+const clientMode = process.env.EXPO_PUBLIC_OAUTH_CLIENT_MODE || shared.clientMode
+if (clientMode !== 'public' && clientMode !== 'confidential') {
+  throw new Error('Invalid OAuth client mode')
+}
 
 // Confidential client: private_key_jwt + inline jwks. The private key lives
 // only in the stateless assertion Worker; this advertises the public half.
@@ -40,13 +44,17 @@ const metadata = {
   // with invalid_scope. Must match the confidential client's local metadata
   // scope in src/state/session/oauth-web-client.ts (OAUTH_DECLARED_SCOPE).
   scope: shared.declaredScope,
-  token_endpoint_auth_method: 'private_key_jwt',
-  token_endpoint_auth_signing_alg: 'ES256',
   response_types: ['code'],
   grant_types: ['authorization_code', 'refresh_token'],
   application_type: 'web',
   dpop_bound_access_tokens: true,
-  jwks: publicJwks,
+  ...(clientMode === 'confidential'
+    ? {
+        token_endpoint_auth_method: 'private_key_jwt',
+        token_endpoint_auth_signing_alg: 'ES256',
+        jwks: publicJwks,
+      }
+    : {token_endpoint_auth_method: 'none'}),
 }
 
 const outDir = path.join(projectRoot, 'web-build')
