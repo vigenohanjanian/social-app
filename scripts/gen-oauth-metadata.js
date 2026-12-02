@@ -27,7 +27,8 @@ const publicJwks = require(
 )
 
 const baseUrl = process.env.EXPO_PUBLIC_OAUTH_BASE_URL || shared.defaultBaseUrl
-const clientMode = process.env.EXPO_PUBLIC_OAUTH_CLIENT_MODE || shared.clientMode
+const clientMode =
+  process.env.EXPO_PUBLIC_OAUTH_CLIENT_MODE || shared.clientMode
 if (clientMode !== 'public' && clientMode !== 'confidential') {
   throw new Error('Invalid OAuth client mode')
 }
