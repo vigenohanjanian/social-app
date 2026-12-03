@@ -197,9 +197,11 @@ export function withNanoGlyph(
       return <SvgIcon {...props} ref={ref} />
     }
 
-    const resolvedFill = (resolveIconColor(t.name, t.palette, fill) || fill ||
+    const resolvedFill = (resolveIconColor(t.name, t.palette, fill) ||
+      fill ||
       resolveIconColor(t.name, t.palette, StyleSheet.flatten(style)?.color) ||
-      StyleSheet.flatten(style)?.color || iconColors(t.name).inactive) as ColorValue
+      StyleSheet.flatten(style)?.color ||
+      iconColors(t.name).inactive) as ColorValue
 
     /*
      * Icons historically accept text styles (to inherit `color`), but the
