@@ -37,7 +37,6 @@ import {formatCount} from '#/view/com/util/numeric/format'
 import {UserAvatar} from '#/view/com/util/UserAvatar'
 import {NavSignupCard} from '#/view/shell/NavSignupCard'
 import {atoms as a, tokens, useTheme, web} from '#/alf'
-import {iconColors} from '#/config/brand-theme'
 import {Button, ButtonIcon, ButtonText} from '#/components/Button'
 import {useDialogControl} from '#/components/Dialog'
 import {Divider} from '#/components/Divider'
@@ -547,12 +546,12 @@ let SearchMenuItem = ({
       icon={
         isActive ? (
           <MagnifyingGlassFilledIcon
-            style={{color: iconColors(t.name).active}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         ) : (
           <MagnifyingGlassIcon
-            style={{color: iconColors(t.name).inactive}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         )
@@ -579,12 +578,12 @@ let HomeMenuItem = ({
       icon={
         isActive ? (
           <HomeFilledIcon
-            style={{color: iconColors(t.name).active}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         ) : (
           <HomeIcon
-            style={{color: iconColors(t.name).inactive}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         )
@@ -611,12 +610,12 @@ let ChatMenuItem = ({
       icon={
         isActive ? (
           <MessageFilledIcon
-            style={{color: iconColors(t.name).active}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         ) : (
           <MessageIcon
-            style={{color: iconColors(t.name).inactive}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         )
@@ -644,12 +643,12 @@ let NotificationsMenuItem = ({
       icon={
         isActive ? (
           <BellFilledIcon
-            style={{color: iconColors(t.name).active}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         ) : (
           <BellIcon
-            style={{color: iconColors(t.name).inactive}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         )
@@ -685,11 +684,7 @@ function AtmosphereMenuItem({
       icon={
         <EarthIcon
           width={iconWidth}
-          style={{
-            color: isActive
-              ? iconColors(t.name).active
-              : iconColors(t.name).inactive,
-          }}
+          style={t.atoms.text}
         />
       }
       label={l`Atmosphere`}
@@ -714,12 +709,12 @@ let FeedsMenuItem = ({
         isActive ? (
           <HashtagFilledIcon
             width={iconWidth}
-            style={{color: iconColors(t.name).active}}
+            style={t.atoms.text}
           />
         ) : (
           <HashtagIcon
             width={iconWidth}
-            style={{color: iconColors(t.name).inactive}}
+            style={t.atoms.text}
           />
         )
       }
@@ -739,7 +734,7 @@ let ListsMenuItem = ({onPress}: {onPress: () => void}): React.ReactNode => {
     <MenuItem
       icon={
         <ListIcon
-          style={{color: iconColors(t.name).inactive}}
+          style={t.atoms.text}
           width={iconWidth}
         />
       }
@@ -758,7 +753,7 @@ let NewsMenuItem = ({onPress}: {onPress: () => void}): React.ReactNode => {
     <MenuItem
       icon={
         <Newspaper
-          style={{color: iconColors(t.name).inactive}}
+          style={t.atoms.text}
           width={iconWidth}
         />
       }
@@ -784,12 +779,12 @@ let BookmarksMenuItem = ({
       icon={
         isActive ? (
           <BookmarkFilledIcon
-            style={{color: iconColors(t.name).active}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         ) : (
           <BookmarkIcon
-            style={{color: iconColors(t.name).inactive}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         )
@@ -815,12 +810,12 @@ let ProfileMenuItem = ({
       icon={
         isActive ? (
           <UserCircleFilledIcon
-            style={{color: iconColors(t.name).active}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         ) : (
           <UserCircleIcon
-            style={{color: iconColors(t.name).inactive}}
+            style={t.atoms.text}
             width={iconWidth}
           />
         )
@@ -852,7 +847,7 @@ let SettingsMenuItem = ({onPress}: {onPress: () => void}): React.ReactNode => {
     <MenuItem
       icon={
         <SettingsIcon
-          style={{color: iconColors(t.name).inactive}}
+          style={t.atoms.text}
           width={iconWidth}
         />
       }
