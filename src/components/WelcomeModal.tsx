@@ -142,10 +142,10 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     gtMobile ? a.text_4xl : a.text_3xl,
                     a.font_semi_bold,
                     a.text_center,
-                    {color: '#302344'},
+                    {color: signatureAccent.primary_900},
                     web({
                       backgroundImage:
-                        'linear-gradient(180deg, #302344 0%, #67547F 83.65%, rgba(87, 68, 111, 0.90) 100%)',
+                        `linear-gradient(180deg, ${signatureAccent.primary_900} 0%, ${signatureAccent.primary_700} 83.65%, ${signatureAccent.primary_800}E6 100%)`,
                       backgroundClip: 'text',
                       WebkitBackgroundClip: 'text',
                       WebkitTextFillColor: 'transparent',
