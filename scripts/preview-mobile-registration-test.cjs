@@ -3,6 +3,9 @@ const {setTheme} = require('./preview-theme-state.cjs')
 const fs = require('node:fs')
 const assert = require('node:assert/strict')
 const out = 'preview-evidence/mobile-registration'
+// Logged-out web uses leftNavMinimal (max-width: 1300px), not gtMobile.
+// See createNativeStackNavigatorWithAuth.tsx and alf/breakpoints.ts.
+const registrationMaxWidth = 1300
 const widths = [320, 360, 375, 390, 414, 430, 499, 500, 501, 767, 799, 800, 801, 1099, 1100, 1299, 1300, 1301]
 fs.mkdirSync(out, {recursive: true})
 ;(async () => {
@@ -29,9 +32,10 @@ fs.mkdirSync(out, {recursive: true})
         const id = mode + '-' + width
         try {
           await page.setViewportSize({width, height: 844})
-          await bar.waitFor({state: width < 800 ? 'visible' : 'hidden', timeout: 15000})
-          if (width >= 800) {
+          await bar.waitFor({state: width <= registrationMaxWidth ? 'visible' : 'hidden', timeout: 15000})
+          if (width > registrationMaxWidth) {
             report.push({id, width, mode, barVisible: false})
+            console.log('PASS', id, 'registration bar hidden above original breakpoint')
             continue
           }
           const register = bar.getByRole('button', {name: 'Գրանցվել', exact: true})
@@ -79,8 +83,10 @@ fs.mkdirSync(out, {recursive: true})
           if (!reference) reference = dimensions
           else assert.deepEqual(dimensions, reference, 'Buttons resized between mobile breakpoints')
           await bar.screenshot({path:out+'/'+id+'.png',animations:'disabled'})
+          console.log('PASS', id, JSON.stringify({bar:info.bar, buttons:dimensions}))
         } catch(e) {
           await page.screenshot({path:out+'/'+id+'-failure.png'}).catch(()=>{})
+          console.error('FAIL', id, String(e))
           report.push({id,error:String(e),pageErrors:errors})
           throw e
         } finally {
