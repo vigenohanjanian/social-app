@@ -1,0 +1,203 @@
+name: Deploy Sevagir V2 preview
+
+on:
+  push:
+    branches: [brand/sevagir-v2-reconstruction]
+    paths: ['.github/workflows/deploy-sevagir-v2-preview.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sevagir-v2-preview
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/brand/sevagir-v2-reconstruction'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CI: 'true'
+      SITE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: package.json
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Verify original icon assets
+        run: node scripts/audit-upstream-icons.cjs
+      - name: Regenerate original UI icon modules and fonts
+        run: |
+          pnpm icons:generate
+          pnpm icons:check
+          pnpm icons:test
+      - name: Regenerate all brand assets from final SVG
+        run: |
+          pnpm brand:gen-logo
+          pnpm brand:sync-web
+          pnpm brand:gen-raster --compose
+          cp assets/app-icons/ios_icon_default_next.png assets/app-icons/android_icon_default_next.png
+          pnpm brand:gen-assets
+          pnpm brand:gen-favicons
+          test "$(git hash-object assets/brand/mark.svg)" = 1bc7e8ac1af386250426301168dac9d371b5ecbc
+          if git grep -in '#7231ff' -- src/config src/alf src/components public/index.html bskyweb/templates/base.html assets/brand scripts/gen-brand-assets.mjs scripts/gen-raster.mjs; then
+            echo "::error::Old primary brand color remains"
+            exit 1
+          fi
+      - name: Validate brand
+        run: |
+          pnpm brand:check
+          pnpm intl:compile
+          pnpm typecheck:web
+          pnpm exec jest --ci --runInBand src/config/brand-theme.test.ts src/config/icon-colors.test.ts src/alf/util/useThemesOverride.test.ts src/alf/util/documentTheme.web.test.ts src/view/com/util/numeric/format.test.ts
+      - name: Record installed ALF source and V2 palette
+        run: |
+          mkdir -p alf-v2-evidence
+          ALF="$(realpath node_modules/@bsky.app/alf)"
+          grep -R -n -E 'DEFAULT_PALETTE|DEFAULT_SUBDUED_PALETTE|createThemes|invertPalette' --include='*.js' --include='*.ts' "$ALF" > alf-v2-evidence/source-index.txt || true
+          tar -czf alf-v2-evidence/alf-0.2.2.tar.gz -C "$ALF" .
+          cp src/config/brand.json alf-v2-evidence/brand-v2.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sevagir-v2-source-and-palette
+          path: alf-v2-evidence/
+      - name: Commit generated assets to V2 branch only
+        run: |
+          test "$GITHUB_REF" = refs/heads/brand/sevagir-v2-reconstruction
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          if ! git diff --cached --quiet; then
+            git commit -m "V2: synchronize generated preview assets"
+            git push origin HEAD:refs/heads/brand/sevagir-v2-reconstruction
+          fi
+      - name: Build isolated preview
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+          EXPO_PUBLIC_ENABLE_GEOLOCATION: 'true'
+          EXPO_PUBLIC_GEOLOCATION_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+          EXPO_PUBLIC_ENABLE_LIVE_EVENTS: 'false'
+          EXPO_PUBLIC_ENABLE_APP_CONFIG: 'false'
+          EXPO_PUBLIC_ENABLE_METRICS: 'false'
+          EXPO_PUBLIC_OAUTH_BASE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+          EXPO_PUBLIC_OAUTH_CLIENT_MODE: public
+        run: |
+          pnpm build-web
+          test -s web-build/index.html
+          test -s web-build/sevagir-signature.png
+          cmp public/sevagir-signature.png web-build/sevagir-signature.png
+          node -e 'const m=require("./web-build/oauth-client-metadata.json"); if(m.client_id!==process.env.SITE_URL+"/oauth-client-metadata.json" || m.token_endpoint_auth_method!=="none" || !m.redirect_uris.includes(process.env.SITE_URL+"/")) process.exit(1)'
+          find web-build -type f -name '*.map' -delete
+          if find web-build -type f -size +26214400c -print | grep .; then exit 1; fi
+          printf '/*\n  X-Robots-Tag: noindex, nofollow\n' > web-build/_headers
+      - name: Deploy ONLY sevagir-preview
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID"
+          node -e 'const c=require("./services/web/cloudflare/wrangler.preview.json"); if(c.name!=="sevagir-preview" || c.routes || c.route || c.env || c.vars.SITE_URL!==process.env.SITE_URL) process.exit(1)'
+          npx --yes wrangler@4 deploy --config services/web/cloudflare/wrangler.preview.json --name sevagir-preview
+      - name: Verify preview and production independently
+        run: |
+          curl -fsS --retry 8 --retry-delay 5 --retry-all-errors "$SITE_URL/" -o /tmp/preview.html
+          grep -q '/_expo/static/' /tmp/preview.html
+          grep -qi '#7245ed' /tmp/preview.html
+          curl -fsS --retry 5 --retry-all-errors "$SITE_URL/oauth-client-metadata.json" -o /tmp/preview-oauth.json
+          curl -fsS https://sevagir.vigen-ohanjanyan96.workers.dev/oauth-client-metadata.json -o /tmp/prod-oauth.json
+          node -e 'for(const [file,origin] of [["preview",process.env.SITE_URL],["prod","https://sevagir.vigen-ohanjanyan96.workers.dev"]]) {const m=require("/tmp/"+file+"-oauth.json"); if(m.client_id!==origin+"/oauth-client-metadata.json" || !m.redirect_uris.includes(origin+"/") || m.token_endpoint_auth_method!=="none") process.exit(1)}'
+          curl -fsS "$SITE_URL/sevagir-signature.png" -o /tmp/sevagir-signature.png
+          cmp public/sevagir-signature.png /tmp/sevagir-signature.png
+          curl -fsS "$SITE_URL/geolocation"
+          curl -fsS "$SITE_URL/fonts/NotoSansArmenian.ttf" -o /tmp/armenian.ttf
+          test -s /tmp/armenian.ttf
+          curl -fsS "$SITE_URL/profile/bsky.app" -o /tmp/profile.html
+          grep -qi 'bsky.app' /tmp/profile.html
+          echo "Preview: $SITE_URL" >> "$GITHUB_STEP_SUMMARY"
+  browser:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      SITE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install Chromium browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund playwright@1.56.1
+          node "$RUNNER_TEMP/browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Browser smoke tests and screenshots
+        run: node scripts/preview-browser-test.cjs
+      - name: Verify Signature Welcome Modal
+        run: node scripts/preview-signature-test.cjs
+      - name: Check icon states and layout across public pages
+        if: always()
+        run: node scripts/preview-icons-test.cjs
+      - name: Upload visual evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sevagir-preview-browser
+          path: preview-evidence/
+          if-no-files-found: warn
+
+  upstream-comparison:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      SITE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+      UPSTREAM_SHA: bdeb25ed84cf12d06362d4a04939f8caf11d0818
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          ref: brand/sevagir-v2-reconstruction
+      - name: Audit original code dimensions
+        run: |
+          mkdir -p parity-evidence
+          git diff --stat "$UPSTREAM_SHA" HEAD -- src/alf src/components src/view src/screens src/lib/themes.ts > parity-evidence/source-stat.txt
+          git diff --unified=0 "$UPSTREAM_SHA" HEAD -- src/alf src/components src/view src/screens src/lib/themes.ts | awk '/^diff --git / {file=$0} /^[+-][^+-]/ && /fontSize|fontWeight|lineHeight|letterSpacing|padding|margin|gap_|borderRadius|width=|height=|width:|height:|breakpoint|text_[a-z0-9]+|rounded_|a\\.p[trblxy]?_|a\\.m[trblxy]?_/ {print file "\\n" $0}' > parity-evidence/source-dimension-diff.txt
+          node scripts/audit-upstream-icons.cjs > parity-evidence/icon-source-audit.json
+          git worktree add --detach "$RUNNER_TEMP/upstream" "$UPSTREAM_SHA"
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+        with:
+          version: 12.16.1
+          run_install: false
+          package_json_file: /dev/null
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24.22.1
+      - name: Build exact upstream revision
+        working-directory: ${{ runner.temp }}/upstream
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+          CI: 'true'
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm intl:compile
+          pnpm build-web
+      - name: Install identical browser and image comparison tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund playwright@1.56.1 pixelmatch@5.3.0 pngjs@7.0.0
+          node "$RUNNER_TEMP/browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Compare upstream and preview at 100 percent zoom
+        run: node scripts/preview-parity-test.cjs
+      - name: Upload comparison and source audit
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sevagir-upstream-parity
+          path: parity-evidence/
+          if-no-files-found: error
