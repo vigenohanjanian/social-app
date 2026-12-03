@@ -107,12 +107,12 @@ const sevagirNeutralSubdued: ContrastRamp = {
 /**
  * ACCENT families (the primary_ ramp). ALF pins *_500 across its light/dark
  * inversion and uses primary_500 as the solid-button fill / link colour, so
- * each ramp anchors _500 on the family's link/accent tone. All families share
- * an OKLCH lightness curve: .98/.95/.90/.84/.77/.70/.55/.50/.44/.38/.32/.26/.20
- * for stops 25 through 975. The .55 anchor balances the picker swatches while
- * retaining WCAG AA contrast for white button text; _400 supplies brighter
- * dark-mode links. Chroma is reduced to fit sRGB without shifting lightness
- * or hue. Yellow stays warm amber and blue stays distinct from cyan.
+ * each ramp anchors _500 on the family's link/accent tone. The default brand
+ * ramp uses the original ALF default/subdued OKLCH lightness curves, piecewise
+ * rescaled around the V2.1 primary_500 anchor, and proportional chroma at the
+ * new hue. Gamut mapping reduces chroma without shifting lightness or hue.
+ * Other selectable accent families are unchanged. _400 supplies brighter
+ * dark-mode links.
  * `brand-theme.test.ts` guards lightness and contrast after hex quantization.
  * `DEFAULT_ACCENT` is what this build ships.
  */
@@ -158,8 +158,7 @@ export const BRAND_SUBDUED_PALETTE: Palette = defaultPalettes.subdued
 /**
  * Brand gradient definitions. Only the primary gradient replaces ALF in
  * src/alf/tokens.ts; named upstream gradients remain unchanged. Mostly decorative (avatar
- * fallbacks, occasional accent fills). The `primary` gradient is pink to
- * match the selected accent; the named gradients each stay within a single
+ * fallbacks, occasional accent fills). The `primary` gradient follows the default brand accent; the named gradients each stay within a single
  * brand family (pink / blue / orange) per the "don't mix colours" rule, while
  * giving default avatars some variety across the palette.
  */
