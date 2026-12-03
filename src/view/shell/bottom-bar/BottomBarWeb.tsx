@@ -4,7 +4,6 @@ import Animated from 'react-native-reanimated'
 import {useSafeAreaInsets} from 'react-native-safe-area-context'
 import {msg, plural} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react'
-import {Trans} from '@lingui/react/macro'
 import {useNavigationState} from '@react-navigation/native'
 
 import {useHideBottomBarBorder} from '#/lib/hooks/useHideBottomBarBorder'
@@ -53,7 +52,11 @@ import {styles} from './BottomBarStyles'
 type NavItemValue = 'home' | 'search' | 'chat' | 'notifications' | 'profile'
 
 export function BottomBarWeb() {
-  const {_} = useLingui()
+  const {_, i18n} = useLingui()
+  // Short Armenian copy belongs only to the logged-out mobile registration bar.
+  const isArmenian = i18n.locale === 'hy'
+  const registerLabel = isArmenian ? _(msg`Register`) : _(msg`Create account`)
+  const signInLabel = isArmenian ? 'Մուտք' : _(msg`Sign in`)
   const {hasSession, currentAccount} = useSession()
   const t = useTheme()
   // Eurosky fork: pad the bottom bar past the iOS home indicator when running
@@ -247,6 +250,7 @@ export function BottomBarWeb() {
         ) : (
           <>
             <View
+              testID="mobile-registration-bar"
               style={[
                 a.w_full,
                 a.flex_row,
@@ -260,33 +264,33 @@ export function BottomBarWeb() {
                   paddingRight: 6,
                 },
               ]}>
-              <View style={[a.flex_row, a.align_center, a.gap_md]}>
+              <View
+                testID="mobile-registration-brand"
+                style={[a.flex_row, a.align_center, a.gap_md, {flexShrink: 0}]}>
                 <Logo width={32} />
                 <View style={{paddingTop: 4}}>
                   <Logotype width={80} fill={t.atoms.text.color} />
                 </View>
               </View>
 
-              <View style={[a.flex_row, a.flex_wrap, a.gap_sm]}>
+              <View
+                testID="mobile-registration-actions"
+                style={[a.flex_row, a.flex_wrap, a.gap_sm, {flexShrink: 1, minWidth: 0}]}>
                 <Button
                   onPress={showCreateAccount}
-                  label={_(msg`Create account`)}
+                  label={registerLabel}
                   size="small"
                   variant="solid"
                   color="primary">
-                  <ButtonText>
-                    <Trans>Create account</Trans>
-                  </ButtonText>
+                  <ButtonText>{registerLabel}</ButtonText>
                 </Button>
                 <Button
                   onPress={showSignIn}
-                  label={_(msg`Sign in`)}
+                  label={signInLabel}
                   size="small"
                   variant="solid"
                   color="secondary">
-                  <ButtonText>
-                    <Trans>Sign in</Trans>
-                  </ButtonText>
+                  <ButtonText>{signInLabel}</ButtonText>
                 </Button>
               </View>
             </View>
