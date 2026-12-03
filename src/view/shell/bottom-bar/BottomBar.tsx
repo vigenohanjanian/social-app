@@ -30,7 +30,6 @@ import {useCloseAllActiveElements} from '#/state/util'
 import {UserAvatar} from '#/view/com/util/UserAvatar'
 import {Logotype} from '#/view/icons/Logotype'
 import {atoms as a, useTheme} from '#/alf'
-import {iconColors} from '#/config/brand-theme'
 import {Button, ButtonText} from '#/components/Button'
 import {useDialogControl} from '#/components/Dialog'
 import {SwitchAccountDialog} from '#/components/dialogs/SwitchAccount'
@@ -187,7 +186,7 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                     width={iconWidth + 1}
                     style={[
                       styles.ctrlIcon,
-                      {color: iconColors(t.name).active},
+                      t.atoms.text,
                       styles.homeIcon,
                     ]}
                   />
@@ -196,7 +195,7 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                     width={iconWidth + 1}
                     style={[
                       styles.ctrlIcon,
-                      {color: iconColors(t.name).inactive},
+                      t.atoms.text,
                       styles.homeIcon,
                     ]}
                   />
@@ -215,7 +214,7 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                     width={iconWidth + 2}
                     style={[
                       styles.ctrlIcon,
-                      {color: iconColors(t.name).active},
+                      t.atoms.text,
                       styles.searchIcon,
                     ]}
                   />
@@ -225,7 +224,7 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                     width={iconWidth + 2}
                     style={[
                       styles.ctrlIcon,
-                      {color: iconColors(t.name).inactive},
+                      t.atoms.text,
                       styles.searchIcon,
                     ]}
                   />
@@ -244,7 +243,7 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                     width={iconWidth - 1}
                     style={[
                       styles.ctrlIcon,
-                      {color: iconColors(t.name).active},
+                      t.atoms.text,
                       styles.feedsIcon,
                     ]}
                   />
@@ -253,7 +252,7 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                     width={iconWidth - 1}
                     style={[
                       styles.ctrlIcon,
-                      {color: iconColors(t.name).inactive},
+                      t.atoms.text,
                       styles.feedsIcon,
                     ]}
                   />
@@ -293,7 +292,7 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                     width={iconWidth}
                     style={[
                       styles.ctrlIcon,
-                      {color: iconColors(t.name).active},
+                      t.atoms.text,
                       styles.bellIcon,
                     ]}
                   />
@@ -302,7 +301,7 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                     width={iconWidth}
                     style={[
                       styles.ctrlIcon,
-                      {color: iconColors(t.name).inactive},
+                      t.atoms.text,
                       styles.bellIcon,
                     ]}
                   />
