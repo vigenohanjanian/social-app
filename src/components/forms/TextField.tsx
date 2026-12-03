@@ -275,7 +275,7 @@ export function createInput(Component: typeof TextInput) {
               ? platform({android: ' '})
               : placeholder || label
           }
-          placeholderTextColor={t.palette.contrast_500}
+          placeholderTextColor={t.palette.contrast_600}
           keyboardAppearance={t.name === 'light' ? 'light' : 'dark'}
           style={flattened}
         />
