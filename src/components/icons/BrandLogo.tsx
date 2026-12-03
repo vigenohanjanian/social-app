@@ -42,7 +42,10 @@ export function BrandLogo({
 }: BrandLogoProps) {
   const t = useTheme()
   const logo = getLogo(variant)
-  const xml = substituteLogoColors(logo.xml, palette ?? t.palette)
+  const xml = substituteLogoColors(logo.xml, palette ?? t.palette).replace(
+    /#7231FF/g,
+    t.atoms.bg.backgroundColor === '#FFFFFF' ? '#7231FF' : '#AA83FF',
+  )
 
   return (
     <SvgXml

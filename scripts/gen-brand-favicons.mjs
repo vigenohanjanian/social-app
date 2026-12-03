@@ -19,7 +19,7 @@ const logos = JSON.parse(
   readFileSync(join(root, 'src/config/brand-logo.generated.json'), 'utf8'),
 )
 const accent = brand.colors.accents[brand.colors.defaultAccent]
-const mark = logos.mark
+const mark = logos.icon ?? logos.mark
 
 /** @type {Array<[string, number, boolean]>} */
 const PNG_TARGETS = [
@@ -51,7 +51,7 @@ function renderIcon(size, transparent) {
   // Use the approved SVG canvas and optical alignment; never crop to the previous mark.
   const viewBox = mark.viewBox
   const ratio = mark.ratio
-  const width = size * (transparent ? 1 : 0.86)
+  const width = size
   const height = width * ratio
   const x = (size - width) / 2
   const y = (size - height) / 2
@@ -67,7 +67,7 @@ function renderIcon(size, transparent) {
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">` +
     (transparent
       ? ''
-      : `<rect width="${size}" height="${size}" fill="#F0F6FF"/>`) +
+      : `<rect width="${size}" height="${size}" fill="${accent.primary_50}"/>`) +
     `<svg x="${x}" y="${y}" width="${width}" height="${height}" viewBox="${viewBox}">` +
     content +
     '</svg></svg>'
@@ -79,7 +79,7 @@ for (const [rel, size, transparent] of PNG_TARGETS) {
   if (!check) console.log(`  ${rel}  ${size}x${size}`)
 }
 
-const safari = mark.xml.replace(/\sfill="[^"]*"/g, '') + '\n'
+const safari = logos.mark.xml.replace(/\sfill="[^"]*"/g, '') + '\n'
 syncFile('bskyweb/static/safari-pinned-tab.svg', Buffer.from(safari))
 
 if (check && drift.length) {

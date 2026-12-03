@@ -14,15 +14,7 @@
 
 /* Self-hosted font served as a static web asset, including in Expo dev. */
 @font-face {
-  font-family: AmskyNotoSansArmenian;
-  src: url('/fonts/NotoSansArmenian.ttf') format('truetype');
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: AmskyArmenianFallback;
+  font-family: 'Noto Sans Armenian';
   src: url('/fonts/NotoSansArmenian.ttf') format('truetype');
   font-style: normal;
   font-weight: 100 900;
@@ -32,7 +24,7 @@
 
 html,
 body {
-  font-family: AmskyNotoSansArmenian, InterVariable, system-ui, sans-serif;
+  font-family: InterVariable, 'Noto Sans Armenian', system-ui, sans-serif;
 }
 
 /* Buttons and inputs have a font set by UA, so we'll have to reset that */
@@ -98,11 +90,11 @@ a[role='link'][data-no-underline='1']:hover {
   pointer-events: none;
 }
 .ProseMirror .mention {
-  color: #0085ff;
+  color: var(--brand-link);
 }
 .ProseMirror a,
 .ProseMirror .autolink {
-  color: #0085ff;
+  color: var(--brand-link);
 }
 /* OLLIE: TODO -- this is not accessible */
 /* Remove focus state on inputs */

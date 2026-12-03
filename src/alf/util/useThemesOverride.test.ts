@@ -41,10 +41,10 @@ it.each(Object.keys(ACCENTS).filter(key => key !== DEFAULT_ACCENT))(
 )
 
 it('hides borders without changing the saved accent or mutating base themes', () => {
-  mockAccent = 'blue'
+  mockAccent = DEFAULT_ACCENT
   mockBorders = 'hidden'
   const {result, rerender} = renderHook(useThemesOverride)
-  const expected = buildThemes('blue')
+  const expected = buildThemes(DEFAULT_ACCENT)
   for (const name of ['light', 'dark', 'dim'] as const) {
     expect(result.current?.[name].atoms.border_contrast_low.borderColor).toBe(
       'transparent',

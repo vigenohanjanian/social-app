@@ -89,7 +89,7 @@ function composeLogo({w, h, role, background, foreground, scale}) {
     background +
     `<svg x="${x}" y="${y}" width="${logoWidth}" height="${logoHeight}" viewBox="${logo.viewBox}">` +
     // A fixed-color Sevagir mark needs a contrasting variant on blue cards.
-    markup.replace(/fill="#2466DF"/gi, fill) +
+    markup.replace(/fill="#7231FF"/gi, fill) +
     '</svg></svg>'
   )
 }
@@ -128,8 +128,8 @@ const gradientSocialCard = renderPng(
     h: 630,
     role: ['lockup', 'wordmark', 'mark'],
     background:
-      '<defs><linearGradient id="brand-gradient" x1="0" y1="0" x2="1" y2="1">' +
-      `<stop offset="0" stop-color="${A.primary_700}"/>` +
+      '<defs><linearGradient id="brand-gradient" x1="0" y1="1" x2="1" y2="0">' +
+      `<stop offset="0" stop-color="${A.primary_500}"/>` +
       `<stop offset="1" stop-color="${A.primary_400}"/>` +
       '</linearGradient></defs>' +
       '<rect width="1200" height="630" fill="url(#brand-gradient)"/>',

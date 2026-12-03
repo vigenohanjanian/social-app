@@ -62,6 +62,7 @@ export function syncDocumentTheme(theme: ThemeName, resolvedTheme: Theme) {
       element.style.backgroundColor = background
       element.style.setProperty('--background', background)
       element.style.setProperty('--text', resolvedTheme.atoms.text.color)
+      element.style.setProperty('--brand-link', resolvedTheme.atoms.text_link.color)
       element.style.setProperty(
         '--backgroundLight',
         theme === 'light'
