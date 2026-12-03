@@ -35,7 +35,7 @@
         "neutral": {"$ref": "#/$defs/contrastRamp"},
         "neutralSubduedOverrides": {
           "type": "object",
-          "description": "Per-key overrides for the dim theme's deep end (softer than pure black).",
+          "description": "Per-key overrides from the original ALF subdued neutral ramp.",
           "patternProperties": {"^contrast_\\d+$": {"$ref": "#/$defs/hex"}},
           "additionalProperties": false
         },
@@ -43,6 +43,11 @@
           "type": "object",
           "minProperties": 1,
           "description": "Selectable accent families (keys are the accent ids used by defaultAccent and the in-app picker).",
+          "additionalProperties": {"$ref": "#/$defs/primaryRamp"}
+        },
+        "accentSubduedOverrides": {
+          "type": "object",
+          "description": "Optional subdued primary ramps for individual accent families.",
           "additionalProperties": {"$ref": "#/$defs/primaryRamp"}
         },
         "defaultAccent": {
