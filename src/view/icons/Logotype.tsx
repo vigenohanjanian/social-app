@@ -1,20 +1,37 @@
-import {type PathProps, type SvgProps} from 'react-native-svg'
+import Svg, {type PathProps, type SvgProps, Text} from 'react-native-svg'
 
 import {usePalette} from '#/lib/hooks/usePalette'
-import {BrandLogo} from '#/components/icons/BrandLogo'
+import {BRAND} from '#/config/brand'
 
-/**
- * mu brand wordmark. The mark and the wordmark are the same glyph for mu, so
- * this renders the shared brand logo. Defaults to the theme text colour (ink on
- * light, cotton on dark); callers can override.
- */
+const ratio = 17 / 64
+
+/** Keep the upstream 64 by 17 wordmark slot; only the brand name changes. */
 export function Logotype({
   fill,
   width,
   ...rest
 }: {fill?: PathProps['fill']} & SvgProps) {
   const pal = usePalette('default')
-  const size = parseInt(`${width ?? 32}`)
+  const size = parseInt(`${width ?? 32}`, 10)
 
-  return <BrandLogo size={size} fill={fill || pal.text.color} {...rest} />
+  return (
+    <Svg
+      {...rest}
+      viewBox="0 0 64 17"
+      width={size}
+      height={size * ratio}>
+      <Text
+        x={32}
+        y={13.209}
+        fontSize={17}
+        fontWeight="600"
+        fontFamily="InterVariable"
+        fill={fill || pal.text.color}
+        textAnchor="middle"
+        textLength={64}
+        lengthAdjust="spacingAndGlyphs">
+        {BRAND.name}
+      </Text>
+    </Svg>
+  )
 }

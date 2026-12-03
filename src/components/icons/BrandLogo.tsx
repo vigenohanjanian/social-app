@@ -23,6 +23,8 @@ import {
 type BrandLogoProps = {
   /** Rendered width in px. Height derives from the logo aspect ratio. */
   size: number
+  /** Original upstream layout slot; SVG is fitted without stretching. */
+  boxHeight?: number
   variant?: LogoVariant
   /** currentColor tint for single-tone marks. */
   fill?: PathProps['fill']
@@ -34,6 +36,7 @@ type BrandLogoProps = {
 
 export function BrandLogo({
   size,
+  boxHeight,
   variant = 'mark',
   fill,
   square,
@@ -52,7 +55,8 @@ export function BrandLogo({
       {...rest}
       xml={xml}
       width={size}
-      height={square ? size : size * logo.ratio}
+      height={boxHeight ?? (square ? size : size * logo.ratio)}
+      preserveAspectRatio="xMidYMid meet"
       color={fill}
     />
   )

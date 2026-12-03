@@ -5,7 +5,8 @@ import {useLingui} from '@lingui/react'
 import {Trans} from '@lingui/react/macro'
 
 import {useHaptics} from '#/lib/haptics'
-import {LogoHero} from '#/view/icons/LogoHero'
+import {Logo} from '#/view/icons/Logo'
+import {Logotype} from '#/view/icons/Logotype'
 import {atoms as a, useBreakpoints, useTheme} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
 
@@ -26,8 +27,10 @@ export function NativeSplashScreen({
       entering={FadeIn.duration(90)}
       exiting={FadeOut.duration(90)}
       style={[a.flex_1, t.atoms.bg]}>
-      <View style={[a.justify_center, a.align_center, {paddingTop: 46}]}>
-        <LogoHero width={120} />
+      <View
+        style={[a.justify_center, a.align_center, {gap: 6, paddingTop: 46}]}>
+        <Logo width={76} />
+        <Logotype width={91} fill={t.atoms.text.color} />
       </View>
 
       <View style={[a.flex_1]} />
