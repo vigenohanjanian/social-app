@@ -38,7 +38,10 @@ function brandTheme(theme: Theme, dark: boolean, accent: AccentKey): Theme {
     atoms: {
       ...atoms,
       text: {...atoms.text, color: text},
-      text_link: {...atoms.text_link, color: dark ? brandAccent.primary_400 : brandAccent.primary_500},
+      text_link: {
+        ...atoms.text_link,
+        color: dark ? brandAccent.primary_400 : brandAccent.primary_500,
+      },
       bg_contrast_50: {backgroundColor: surface},
       border_contrast_low: {borderColor: border},
       border_contrast_medium: {borderColor: border},

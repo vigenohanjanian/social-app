@@ -661,7 +661,10 @@ export function useSharedButtonTextStyles() {
       } else if (color === 'primary_subtle') {
         if (!disabled) {
           baseStyles.push({
-            color: t.name === 'light' ? t.palette.primary_600 : t.atoms.text_link.color,
+            color:
+              t.name === 'light'
+                ? t.palette.primary_600
+                : t.atoms.text_link.color,
           })
         } else {
           baseStyles.push({
@@ -687,16 +690,36 @@ export function useSharedButtonTextStyles() {
         if (variant === 'outline') {
           if (!disabled) {
             baseStyles.push({
-              color: t.name === 'light' ? t.palette.primary_600 : t.atoms.text_link.color,
+              color:
+                t.name === 'light'
+                  ? t.palette.primary_600
+                  : t.atoms.text_link.color,
             })
           } else {
-            baseStyles.push({color: t.name === 'light' ? t.palette.primary_600 : t.atoms.text_link.color, opacity: 0.5})
+            baseStyles.push({
+              color:
+                t.name === 'light'
+                  ? t.palette.primary_600
+                  : t.atoms.text_link.color,
+              opacity: 0.5,
+            })
           }
         } else if (variant === 'ghost') {
           if (!disabled) {
-            baseStyles.push({color: t.name === 'light' ? t.palette.primary_600 : t.atoms.text_link.color})
+            baseStyles.push({
+              color:
+                t.name === 'light'
+                  ? t.palette.primary_600
+                  : t.atoms.text_link.color,
+            })
           } else {
-            baseStyles.push({color: t.name === 'light' ? t.palette.primary_600 : t.atoms.text_link.color, opacity: 0.5})
+            baseStyles.push({
+              color:
+                t.name === 'light'
+                  ? t.palette.primary_600
+                  : t.atoms.text_link.color,
+              opacity: 0.5,
+            })
           }
         }
       } else if (color === 'secondary') {

@@ -143,9 +143,15 @@ it('uses Sevagir official V1.0 colors in both modes', () => {
   expect(dark.palette.primary_50).toBe('#312446')
   expect(light.palette.primary_600).toBe('#6236D8')
   expect(dark.palette.primary_600).toBe('#6236D8')
-  expect(contrast(ACCENTS.purple.primary_600, '#FFFFFF')).toBeGreaterThanOrEqual(4.5)
-  expect(contrast(ACCENTS.purple.primary_700, '#FFFFFF')).toBeGreaterThanOrEqual(4.5)
-  expect(contrast(ACCENTS.purple.primary_500, '#141414')).toBeGreaterThanOrEqual(3)
+  expect(
+    contrast(ACCENTS.purple.primary_600, '#FFFFFF'),
+  ).toBeGreaterThanOrEqual(4.5)
+  expect(
+    contrast(ACCENTS.purple.primary_700, '#FFFFFF'),
+  ).toBeGreaterThanOrEqual(4.5)
+  expect(
+    contrast(ACCENTS.purple.primary_500, '#141414'),
+  ).toBeGreaterThanOrEqual(3)
   for (const theme of [light, dark]) {
     expect(
       contrast(theme.atoms.text.color, theme.atoms.bg.backgroundColor),

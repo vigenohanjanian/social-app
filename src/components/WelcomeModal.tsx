@@ -187,7 +187,10 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     hoverStyle={[a.bg_transparent]}>
                     {({hovered}) => (
                       <ButtonText
-                        style={[hovered && [a.underline], {color: signatureAccent.primary_500}]}>
+                        style={[
+                          hovered && [a.underline],
+                          {color: signatureAccent.primary_500},
+                        ]}>
                         <Trans>Explore Sevagir</Trans>
                       </ButtonText>
                     )}
