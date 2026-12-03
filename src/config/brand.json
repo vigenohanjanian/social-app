@@ -10,26 +10,35 @@
   "colors": {
     "neutral": {
       "contrast_0": "#FFFFFF",
-      "contrast_25": "#FAF9FC",
-      "contrast_50": "#F4F2F7",
-      "contrast_100": "#E5E2EB",
-      "contrast_200": "#D1CDD8",
-      "contrast_300": "#BDB9C6",
-      "contrast_400": "#A5A1AE",
-      "contrast_500": "#8D8996",
-      "contrast_600": "#76727F",
-      "contrast_700": "#666370",
-      "contrast_800": "#494650",
-      "contrast_900": "#34313C",
-      "contrast_950": "#1E1C24",
-      "contrast_975": "#19181D",
+      "contrast_25": "#FAFAFA",
+      "contrast_50": "#F2F1F4",
+      "contrast_100": "#E2E0E5",
+      "contrast_200": "#CAC7D0",
+      "contrast_300": "#B3AFBA",
+      "contrast_400": "#9994A2",
+      "contrast_500": "#7C7688",
+      "contrast_600": "#666071",
+      "contrast_700": "#524D5B",
+      "contrast_800": "#403C49",
+      "contrast_900": "#2F2B35",
+      "contrast_950": "#232027",
+      "contrast_975": "#19161C",
       "contrast_1000": "#141414"
     },
     "neutralSubduedOverrides": {
-      "contrast_900": "#34313C",
-      "contrast_950": "#25222C",
-      "contrast_975": "#211F27",
-      "contrast_1000": "#1E1C24"
+      "contrast_50": "#F4F3F6",
+      "contrast_100": "#E7E6EA",
+      "contrast_200": "#CDCAD3",
+      "contrast_300": "#B8B5BF",
+      "contrast_400": "#9E99A7",
+      "contrast_500": "#847E8F",
+      "contrast_600": "#6D6779",
+      "contrast_700": "#5C5667",
+      "contrast_800": "#4A4553",
+      "contrast_900": "#3B3743",
+      "contrast_950": "#2F2B36",
+      "contrast_975": "#28242E",
+      "contrast_1000": "#1E1B22"
     },
     "accents": {
       "red": {
@@ -153,19 +162,19 @@
         "primary_975": "#0F1036"
       },
       "purple": {
-        "primary_25": "#FAF8FF",
-        "primary_50": "#F4EEFF",
-        "primary_100": "#E7DEFC",
-        "primary_200": "#D7C9FA",
-        "primary_300": "#C1ACF8",
-        "primary_400": "#AA8BF5",
+        "primary_25": "#F8F8FF",
+        "primary_50": "#EDECFE",
+        "primary_100": "#DBD9FC",
+        "primary_200": "#C3BFF9",
+        "primary_300": "#A59AF6",
+        "primary_400": "#8B75F2",
         "primary_500": "#7245ED",
-        "primary_600": "#6236D8",
-        "primary_700": "#5028B9",
-        "primary_800": "#312446",
-        "primary_900": "#291C3C",
-        "primary_950": "#21162F",
-        "primary_975": "#181022"
+        "primary_600": "#5F3AC7",
+        "primary_700": "#4D30A2",
+        "primary_800": "#3D2682",
+        "primary_900": "#2A1B5C",
+        "primary_950": "#1F1544",
+        "primary_975": "#160F32"
       },
       "pink": {
         "primary_25": "#FFF5FA",
@@ -183,7 +192,24 @@
         "primary_975": "#29071D"
       }
     },
-    "defaultAccent": "purple"
+    "defaultAccent": "purple",
+    "accentSubduedOverrides": {
+      "purple": {
+        "primary_25": "#F8F8FF",
+        "primary_50": "#F1F0FE",
+        "primary_100": "#E1E0FD",
+        "primary_200": "#C4C0FA",
+        "primary_300": "#A89DF6",
+        "primary_400": "#8B76F2",
+        "primary_500": "#7245ED",
+        "primary_600": "#6339D1",
+        "primary_700": "#5233AD",
+        "primary_800": "#432E89",
+        "primary_900": "#322760",
+        "primary_950": "#272148",
+        "primary_975": "#201D36"
+      }
+    }
   },
   "oauth": {
     "$comment": "scope = what NEW logins request (keep transitional-only so every PDS accepts it). declaredScope = superset advertised in client metadata (must cover step-ups like identity:handle AND any scope older cached bundles still request). See src/config/oauth.ts.",
