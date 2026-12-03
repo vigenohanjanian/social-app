@@ -37,6 +37,7 @@ const EMBED_SERVICE = brand.services.embed
 const N = colors.neutral
 const S = {...colors.neutral, ...colors.neutralSubduedOverrides}
 const A = colors.accents[colors.defaultAccent]
+const D = {...A, ...colors.accentSubduedOverrides?.[colors.defaultAccent]}
 if (!A) {
   throw new Error(
     `brand.json#colors: defaultAccent "${colors.defaultAccent}" is not in accents`,
@@ -90,6 +91,7 @@ function cssBlock(i) {
     `${p}--text: ${N.contrast_1000};`,
     `${p}--background: ${N.contrast_0};`,
     `${p}--backgroundLight: ${N.contrast_25};`,
+    `${p}--brand-link: ${A.primary_500};`,
     `${i}}`,
     `${i}html.theme--dark,`,
     `${i}html.theme--dark body,`,
@@ -109,7 +111,7 @@ function cssBlock(i) {
     `${p}--text: ${N.contrast_0};`,
     `${p}--background: ${S.contrast_1000};`,
     `${p}--backgroundLight: ${S.contrast_900};`,
-    `${p}--brand-link: ${A.primary_400};`,
+    `${p}--brand-link: ${D.primary_400};`,
     `${i}}`,
   ].join('\n')
 }
