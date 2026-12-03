@@ -12,7 +12,6 @@ import {
 import type Svg from 'react-native-svg'
 
 import {useTheme} from '#/alf'
-import {iconColors, resolveIconColor} from '#/config/brand-theme'
 import {type Props, sizes} from '#/components/icons/common'
 import {
   glyphMaps,
@@ -197,11 +196,9 @@ export function withNanoGlyph(
       return <SvgIcon {...props} ref={ref} />
     }
 
-    const resolvedFill = (resolveIconColor(t.name, t.palette, fill) ||
-      fill ||
-      resolveIconColor(t.name, t.palette, StyleSheet.flatten(style)?.color) ||
+    const resolvedFill = (fill ||
       StyleSheet.flatten(style)?.color ||
-      iconColors(t.name).inactive) as ColorValue
+      t.palette.primary_500) as ColorValue
 
     /*
      * Icons historically accept text styles (to inherit `color`), but the
