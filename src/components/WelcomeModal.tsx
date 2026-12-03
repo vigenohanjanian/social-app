@@ -14,10 +14,12 @@ import {TimesLarge_Stroke2_Corner0_Rounded as XIcon} from '#/components/icons/Ti
 import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
 import {getLogo} from '#/config/brand-logo'
+import {ACCENTS, DEFAULT_ACCENT} from '#/config/brand-theme'
 
 // Web-only modal: serve the unmodified Signature PNG from public/.
 const welcomeModalBg = {uri: '/sevagir-signature.png'}
 const signatureMark = getLogo('mark')
+const signatureAccent = ACCENTS[DEFAULT_ACCENT]
 
 interface WelcomeModalProps {
   control: WelcomeModalControl
@@ -168,9 +170,9 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     color="primary"
                     style={{
                       width: 200,
-                      backgroundColor: '#7231FF',
+                      backgroundColor: signatureAccent.primary_500,
                     }}
-                    hoverStyle={{backgroundColor: '#6021E8'}}>
+                    hoverStyle={{backgroundColor: signatureAccent.primary_600}}>
                     <ButtonText style={{color: '#FFFFFF'}}>
                       <Trans>Register</Trans>
                     </ButtonText>
@@ -185,7 +187,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     hoverStyle={[a.bg_transparent]}>
                     {({hovered}) => (
                       <ButtonText
-                        style={[hovered && [a.underline], {color: '#7231FF'}]}>
+                        style={[hovered && [a.underline], {color: signatureAccent.primary_500}]}>
                         <Trans>Explore Sevagir</Trans>
                       </ButtonText>
                     )}
@@ -210,7 +212,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                         style={[
                           a.font_medium,
                           {
-                            color: '#7231FF',
+                            color: signatureAccent.primary_500,
                             fontSize: undefined,
                           },
                           signInLinkHovered && a.underline,

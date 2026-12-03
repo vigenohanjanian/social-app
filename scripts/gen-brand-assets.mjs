@@ -89,7 +89,7 @@ function composeLogo({w, h, role, background, foreground, scale}) {
     background +
     `<svg x="${x}" y="${y}" width="${logoWidth}" height="${logoHeight}" viewBox="${logo.viewBox}">` +
     // A fixed-color Sevagir mark needs a contrasting variant on blue cards.
-    markup.replace(/fill="#7231FF"/gi, fill) +
+    markup.replaceAll(`fill="${A.primary_500}"`, fill) +
     '</svg></svg>'
   )
 }
