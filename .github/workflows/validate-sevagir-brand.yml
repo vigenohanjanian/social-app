@@ -32,7 +32,7 @@ jobs:
           pnpm brand:gen-assets
           pnpm brand:gen-favicons
           pnpm exec prettier --write src/alf/themes.ts src/alf/fonts.ts src/alf/util/useColorModeTheme.ts src/alf/util/useThemesOverride.test.ts src/config/brand-theme.ts src/config/brand-theme.test.ts src/config/brand.json src/components/icons/BrandLogo.tsx src/style.css scripts/gen-brand-assets.mjs scripts/gen-brand-favicons.mjs scripts/gen-raster.mjs scripts/sync-brand-web.mjs src/lib/themes.ts src/components/WelcomeModal.tsx src/components/Button.tsx
-          pnpm exec prettier --write src/components/icons/common.tsx src/components/icons/nano.tsx src/components/PostControls/PostControlButton.tsx src/components/PostControls/index.tsx src/components/PostControls/util.ts src/lib/custom-animations/LikeIcon.tsx src/view/com/util/numeric/format.ts src/view/shell/desktop/LeftNav.tsx src/view/shell/bottom-bar/BottomBarWeb.tsx src/view/shell/bottom-bar/BottomBar.tsx src/view/com/util/numeric/format.test.ts
+          pnpm exec prettier --write src/components/icons/common.tsx src/components/icons/nano.tsx src/components/PostControls/PostControlButton.tsx src/components/PostControls/index.tsx src/components/PostControls/util.ts src/lib/custom-animations/LikeIcon.tsx src/view/com/util/numeric/format.ts src/view/shell/desktop/LeftNav.tsx src/view/shell/bottom-bar/BottomBarWeb.tsx src/view/shell/bottom-bar/BottomBar.tsx src/view/com/util/numeric/format.test.ts src/view/shell/Drawer.tsx src/config/brand-theme.ts src/config/icon-colors.test.ts
           pnpm icons:check
           pnpm brand:check
       - name: Commit generated assets to review branch only
@@ -48,7 +48,7 @@ jobs:
         run: |
           pnpm intl:compile
           pnpm typecheck:web
-          pnpm exec jest --ci --runInBand src/config/brand-theme.test.ts src/alf/util/useThemesOverride.test.ts src/alf/util/documentTheme.web.test.ts src/view/com/util/numeric/format.test.ts
+          pnpm exec jest --ci --runInBand src/config/brand-theme.test.ts src/alf/util/useThemesOverride.test.ts src/alf/util/documentTheme.web.test.ts src/view/com/util/numeric/format.test.ts src/config/icon-colors.test.ts
       - name: Web build (no deployment)
         env:
           NODE_OPTIONS: --max-old-space-size=8192
