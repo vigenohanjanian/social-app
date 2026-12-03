@@ -13885,3 +13885,18 @@ msgstr "Թարմացնում ենք մեր օգտագործման պայմանն
 
 msgid "www.mylivestream.tv"
 msgstr "www.mylivestream.tv"
+
+msgid "Your thoughts."
+msgstr "Քո մտքերը։"
+
+msgid "Your voice."
+msgstr "Քո ձայնը։"
+
+msgid "Your space."
+msgstr "Քո տարածքը։"
+
+msgid "Register"
+msgstr "Գրանցվել"
+
+msgid "Explore Sevagir"
+msgstr "Բացահայտել Սևագիրը"
