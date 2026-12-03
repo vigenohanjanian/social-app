@@ -1,0 +1,32 @@
+name: Verify published Sevagir preview
+
+on:
+  push:
+    branches: [preview/sevagir-v1-browser]
+
+permissions:
+  contents: read
+
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      SITE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install Chromium browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund playwright@1.56.1
+          node "$RUNNER_TEMP/browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Browser smoke tests and screenshots
+        run: node scripts/preview-browser-test.cjs
+      - name: Upload visual evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sevagir-preview-browser
+          path: preview-evidence/
+          if-no-files-found: warn
