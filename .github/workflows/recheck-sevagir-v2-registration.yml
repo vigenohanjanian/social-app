@@ -1,0 +1,41 @@
+name: Recheck V2 preview registration (no deploy)
+on:
+  push:
+    branches: [brand/sevagir-v2-reconstruction]
+    paths: ['.github/workflows/recheck-sevagir-v2-registration.yml', 'scripts/preview-mobile-registration-test.cjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    if: github.ref == 'refs/heads/brand/sevagir-v2-reconstruction'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      SITE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install Chromium browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund playwright@1.56.1
+          node "$RUNNER_TEMP/browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Check mobile registration in Light, Dark and Dim
+        run: node scripts/preview-mobile-registration-test.cjs
+      - name: Browser smoke tests and screenshots
+        if: always()
+        run: node scripts/preview-browser-test.cjs
+      - name: Verify Signature Welcome Modal
+        if: always()
+        run: node scripts/preview-signature-test.cjs
+      - name: Check icon states and layout across public pages
+        if: always()
+        run: node scripts/preview-icons-test.cjs
+      - name: Upload visual evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sevagir-v2-registration-recheck
+          path: preview-evidence/
+          if-no-files-found: warn
