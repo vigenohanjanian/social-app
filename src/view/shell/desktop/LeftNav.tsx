@@ -53,6 +53,7 @@ import {
   web,
 } from '#/alf'
 import {Button, ButtonIcon, ButtonText} from '#/components/Button'
+import {iconColors} from '#/config/brand-theme'
 import {type DialogControlProps} from '#/components/Dialog'
 import {ArrowBoxLeft_Stroke2_Corner0_Rounded as LeaveIcon} from '#/components/icons/Arrow'
 import {
@@ -549,7 +550,7 @@ function NavItem({
           },
           a.z_10,
         ]}>
-        <Icon aria-hidden={true} width={NAV_ICON_WIDTH} style={t.atoms.text} />
+        <Icon aria-hidden={true} width={NAV_ICON_WIDTH} style={{color: isSelected || (!IS_NATIVE && isRelated) ? iconColors(t.name).active : iconColors(t.name).inactive}} />
         {typeof count === 'string' && count ? (
           <View
             style={[
