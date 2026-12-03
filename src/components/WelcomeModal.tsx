@@ -91,7 +91,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
               maxHeight: 600,
               width: '90%',
               height: '90%',
-              backgroundColor: '#F4EEFF',
+              backgroundColor: signatureAccent.primary_50,
             },
             a.rounded_lg,
             a.overflow_hidden,
