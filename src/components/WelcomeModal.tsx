@@ -186,7 +186,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     {({hovered}) => (
                       <ButtonText
                         style={[hovered && [a.underline], {color: '#7231FF'}]}>
-                        <Trans>Explore the app</Trans>
+                        <Trans>Explore Sevagir</Trans>
                       </ButtonText>
                     )}
                   </Button>
