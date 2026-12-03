@@ -1,4 +1,4 @@
-name: Deploy Sevagir V2 preview
+name: Deploy Sevagir V2.1 preview
 
 on:
   push:
@@ -49,9 +49,9 @@ jobs:
           cp assets/app-icons/ios_icon_default_next.png assets/app-icons/android_icon_default_next.png
           pnpm brand:gen-assets
           pnpm brand:gen-favicons
-          test "$(git hash-object assets/brand/mark.svg)" = 1bc7e8ac1af386250426301168dac9d371b5ecbc
-          if git grep -in '#7231ff' -- src/config src/alf src/components public/index.html bskyweb/templates/base.html assets/brand scripts/gen-brand-assets.mjs scripts/gen-raster.mjs; then
-            echo "::error::Old primary brand color remains"
+          node scripts/audit-v21-brand.cjs
+          if git grep -IinE '7245ed|6650f0|7231ff' -- src public assets bskyweb bskyembed app.config.js plugins ':!**/*.test.*' ':!**/*.spec.*'; then
+            echo "::error::Retired brand color remains in tracked runtime text"
             exit 1
           fi
       - name: Validate brand
@@ -112,7 +112,7 @@ jobs:
         run: |
           curl -fsS --retry 8 --retry-delay 5 --retry-all-errors "$SITE_URL/" -o /tmp/preview.html
           grep -q '/_expo/static/' /tmp/preview.html
-          grep -qi '#7245ed' /tmp/preview.html
+          grep -qi '#6a49f0' /tmp/preview.html
           curl -fsS --retry 5 --retry-all-errors "$SITE_URL/oauth-client-metadata.json" -o /tmp/preview-oauth.json
           curl -fsS https://sevagir.vigen-ohanjanyan96.workers.dev/oauth-client-metadata.json -o /tmp/prod-oauth.json
           node -e 'for(const [file,origin] of [["preview",process.env.SITE_URL],["prod","https://sevagir.vigen-ohanjanyan96.workers.dev"]]) {const m=require("/tmp/"+file+"-oauth.json"); if(m.client_id!==origin+"/oauth-client-metadata.json" || !m.redirect_uris.includes(origin+"/") || m.token_endpoint_auth_method!=="none") process.exit(1)}'
@@ -141,8 +141,10 @@ jobs:
       - name: Check mobile registration in Light, Dark and Dim
         run: node scripts/preview-mobile-registration-test.cjs
       - name: Browser smoke tests and screenshots
+        if: always()
         run: node scripts/preview-browser-test.cjs
       - name: Verify Signature Welcome Modal
+        if: always()
         run: node scripts/preview-signature-test.cjs
       - name: Check icon states and layout across public pages
         if: always()
