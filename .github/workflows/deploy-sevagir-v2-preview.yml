@@ -33,6 +33,7 @@ jobs:
           node-version-file: package.json
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # Validate original layer ordering as well as geometry.
       - name: Verify original icon assets
         run: node scripts/audit-upstream-icons.cjs
       - name: Regenerate original UI icon modules and fonts
