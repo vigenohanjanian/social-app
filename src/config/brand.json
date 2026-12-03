@@ -162,19 +162,19 @@
         "primary_975": "#0F1036"
       },
       "purple": {
-        "primary_25": "#F8F8FF",
-        "primary_50": "#EDECFE",
-        "primary_100": "#DBD9FC",
-        "primary_200": "#C3BFF9",
-        "primary_300": "#A59AF6",
-        "primary_400": "#8B75F2",
-        "primary_500": "#7245ED",
-        "primary_600": "#5F3AC7",
-        "primary_700": "#4D30A2",
-        "primary_800": "#3D2682",
-        "primary_900": "#2A1B5C",
-        "primary_950": "#1F1544",
-        "primary_975": "#160F32"
+        "primary_25": "#F7F8FF",
+        "primary_50": "#ECEDFE",
+        "primary_100": "#D9DBFC",
+        "primary_200": "#BFC2FA",
+        "primary_300": "#9E9FF7",
+        "primary_400": "#817CF4",
+        "primary_500": "#6650F0",
+        "primary_600": "#5543CA",
+        "primary_700": "#4437A4",
+        "primary_800": "#362B83",
+        "primary_900": "#251F5D",
+        "primary_950": "#1B1744",
+        "primary_975": "#131032"
       },
       "pink": {
         "primary_25": "#FFF5FA",
@@ -195,19 +195,19 @@
     "defaultAccent": "purple",
     "accentSubduedOverrides": {
       "purple": {
-        "primary_25": "#F8F8FF",
-        "primary_50": "#F1F0FE",
-        "primary_100": "#E1E0FD",
-        "primary_200": "#C4C0FA",
-        "primary_300": "#A89DF6",
-        "primary_400": "#8B76F2",
-        "primary_500": "#7245ED",
-        "primary_600": "#6339D1",
-        "primary_700": "#5233AD",
-        "primary_800": "#432E89",
-        "primary_900": "#322760",
-        "primary_950": "#272148",
-        "primary_975": "#201D36"
+        "primary_25": "#F7F8FF",
+        "primary_50": "#EFF0FE",
+        "primary_100": "#DFE1FD",
+        "primary_200": "#C0C3FB",
+        "primary_300": "#A0A2F8",
+        "primary_400": "#817DF4",
+        "primary_500": "#6650F0",
+        "primary_600": "#5843D4",
+        "primary_700": "#493AAF",
+        "primary_800": "#3C338A",
+        "primary_900": "#2D2A61",
+        "primary_950": "#242348",
+        "primary_975": "#1D1E36"
       }
     }
   },
