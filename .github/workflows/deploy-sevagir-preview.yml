@@ -1,0 +1,99 @@
+name: Deploy Sevagir V1 preview
+
+on:
+  push:
+    branches: [preview/sevagir-v1]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sevagir-v1-preview
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/preview/sevagir-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CI: 'true'
+      SITE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: package.json
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Validate brand
+        run: |
+          pnpm brand:check
+          pnpm intl:compile
+          pnpm typecheck:web
+          pnpm exec jest --ci --runInBand src/config/brand-theme.test.ts src/alf/util/useThemesOverride.test.ts src/alf/util/documentTheme.web.test.ts
+      - name: Build isolated preview
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+          EXPO_PUBLIC_ENABLE_GEOLOCATION: 'true'
+          EXPO_PUBLIC_GEOLOCATION_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+          EXPO_PUBLIC_ENABLE_LIVE_EVENTS: 'false'
+          EXPO_PUBLIC_ENABLE_APP_CONFIG: 'false'
+          EXPO_PUBLIC_ENABLE_METRICS: 'false'
+          EXPO_PUBLIC_OAUTH_BASE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+          EXPO_PUBLIC_OAUTH_CLIENT_MODE: public
+        run: |
+          pnpm build-web
+          test -s web-build/index.html
+          node -e 'const m=require("./web-build/oauth-client-metadata.json"); if(m.client_id!==process.env.SITE_URL+"/oauth-client-metadata.json" || m.token_endpoint_auth_method!=="none" || !m.redirect_uris.includes(process.env.SITE_URL+"/")) process.exit(1)'
+          find web-build -type f -name '*.map' -delete
+          if find web-build -type f -size +26214400c -print | grep .; then exit 1; fi
+          printf '/*\n  X-Robots-Tag: noindex, nofollow\n' > web-build/_headers
+      - name: Deploy ONLY sevagir-preview
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID"
+          node -e 'const c=require("./services/web/cloudflare/wrangler.preview.json"); if(c.name!=="sevagir-preview" || c.routes || c.route || c.env || c.vars.SITE_URL!==process.env.SITE_URL) process.exit(1)'
+          npx --yes wrangler@4 deploy --config services/web/cloudflare/wrangler.preview.json --name sevagir-preview
+      - name: Verify preview and production independently
+        run: |
+          curl -fsS --retry 8 --retry-delay 5 --retry-all-errors "$SITE_URL/" -o /tmp/preview.html
+          grep -q '/_expo/static/' /tmp/preview.html
+          grep -qi '#7231ff' /tmp/preview.html
+          curl -fsS --retry 5 --retry-all-errors "$SITE_URL/oauth-client-metadata.json" -o /tmp/preview-oauth.json
+          curl -fsS https://sevagir.vigen-ohanjanyan96.workers.dev/oauth-client-metadata.json -o /tmp/prod-oauth.json
+          node -e 'for(const [file,origin] of [["preview",process.env.SITE_URL],["prod","https://sevagir.vigen-ohanjanyan96.workers.dev"]]) {const m=require("/tmp/"+file+"-oauth.json"); if(m.client_id!==origin+"/oauth-client-metadata.json" || !m.redirect_uris.includes(origin+"/") || m.token_endpoint_auth_method!=="none") process.exit(1)}'
+          curl -fsS "$SITE_URL/geolocation"
+          curl -fsS "$SITE_URL/fonts/NotoSansArmenian.ttf" -o /tmp/armenian.ttf
+          test -s /tmp/armenian.ttf
+          curl -fsS "$SITE_URL/profile/bsky.app" -o /tmp/profile.html
+          grep -qi 'bsky.app' /tmp/profile.html
+          echo "Preview: $SITE_URL" >> "$GITHUB_STEP_SUMMARY"
+  browser:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SITE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install Chromium browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund playwright@1.56.1
+          node "$RUNNER_TEMP/browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Browser smoke tests and screenshots
+        run: node scripts/preview-browser-test.cjs
+      - name: Upload visual evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sevagir-preview-browser
+          path: preview-evidence/
+          if-no-files-found: warn
