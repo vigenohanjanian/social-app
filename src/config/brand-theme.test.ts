@@ -5,6 +5,7 @@ import {
   ACCENTS,
   buildPalettes,
   DEFAULT_ACCENT,
+  ICON_COLORS,
 } from '#/config/brand-theme'
 
 const ACCENT_KEYS = Object.keys(ACCENTS) as AccentKey[]
@@ -162,5 +163,15 @@ it('uses Sevagir official V1.0 colors in both modes', () => {
     expect(
       contrast(theme.palette.primary_500, '#FFFFFF'),
     ).toBeGreaterThanOrEqual(4.5)
+  }
+})
+
+it('keeps the approved icon colours readable in both modes', () => {
+  expect(ICON_COLORS.light).toEqual({inactive: '#756C89', active: '#7245ED'})
+  expect(ICON_COLORS.dark).toEqual({inactive: '#A9A1BB', active: '#AA83FF'})
+  for (const mode of ['light', 'dark'] as const) {
+    const bg = mode === 'light' ? '#FFFFFF' : '#141414'
+    expect(contrast(ICON_COLORS[mode].inactive, bg)).toBeGreaterThanOrEqual(4.5)
+    expect(contrast(ICON_COLORS[mode].active, bg)).toBeGreaterThanOrEqual(4.5)
   }
 })

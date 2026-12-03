@@ -29,6 +29,11 @@ jobs:
           node-version-file: package.json
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Regenerate original UI icon modules and fonts
+        run: |
+          pnpm icons:generate
+          pnpm icons:check
+          pnpm icons:test
       - name: Regenerate all brand assets from final SVG
         run: |
           pnpm brand:gen-logo
@@ -47,9 +52,7 @@ jobs:
           pnpm brand:check
           pnpm intl:compile
           pnpm typecheck:web
-          pnpm exec jest --ci --runInBand src/config/brand-theme.test.ts src/alf/util/useThemesOverride.test.ts src/alf/util/documentTheme.web.test.ts src/config/icon-colors.test.ts src/view/com/util/numeric/format.test.ts
-          pnpm icons:check
-          git grep -n -E "notation: ['\"]compact['\"]" -- src || true
+          pnpm exec jest --ci --runInBand src/config/brand-theme.test.ts src/alf/util/useThemesOverride.test.ts src/alf/util/documentTheme.web.test.ts src/view/com/util/numeric/format.test.ts
       - name: Build isolated preview
         env:
           NODE_OPTIONS: --max-old-space-size=8192
@@ -96,7 +99,7 @@ jobs:
   browser:
     needs: deploy
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       SITE_URL: https://sevagir-preview.vigen-ohanjanyan96.workers.dev
     steps:
@@ -111,9 +114,9 @@ jobs:
         run: node scripts/preview-browser-test.cjs
       - name: Verify Signature Welcome Modal
         run: node scripts/preview-signature-test.cjs
-      - name: Audit icon and counter colors in public views
+      - name: Check icon states and layout across public pages
         if: always()
-        run: node scripts/preview-icon-audit.cjs
+        run: node scripts/preview-icons-test.cjs
       - name: Upload visual evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -139,6 +142,7 @@ jobs:
           mkdir -p parity-evidence
           git diff --stat "$UPSTREAM_SHA" HEAD -- src/alf src/components src/view src/screens src/lib/themes.ts > parity-evidence/source-stat.txt
           git diff --unified=0 "$UPSTREAM_SHA" HEAD -- src/alf src/components src/view src/screens src/lib/themes.ts | awk '/^diff --git / {file=$0} /^[+-][^+-]/ && /fontSize|fontWeight|lineHeight|letterSpacing|padding|margin|gap_|borderRadius|width=|height=|width:|height:|breakpoint|text_[a-z0-9]+|rounded_|a\\.p[trblxy]?_|a\\.m[trblxy]?_/ {print file "\\n" $0}' > parity-evidence/source-dimension-diff.txt
+          node scripts/audit-upstream-icons.cjs > parity-evidence/icon-source-audit.json
           git worktree add --detach "$RUNNER_TEMP/upstream" "$UPSTREAM_SHA"
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
         with:

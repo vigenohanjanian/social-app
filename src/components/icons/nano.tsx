@@ -197,8 +197,10 @@ export function withNanoGlyph(
       return <SvgIcon {...props} ref={ref} />
     }
 
-    const resolvedFill = (fill ||
+    const resolvedFill = (resolveIconColor(t.name, t.palette, fill) ||
+      fill ||
       resolveIconColor(t.name, t.palette, StyleSheet.flatten(style)?.color) ||
+      StyleSheet.flatten(style)?.color ||
       iconColors(t.name).inactive) as ColorValue
 
     /*
