@@ -91,7 +91,7 @@ type PrimaryRamp = Pick<
  * by `pnpm brand:sync-web`, so edit brand.json and re-run that, never
  * the HTML by hand.
  */
-const muNeutral = brandColors.neutral
+const sevagirNeutral = brandColors.neutral
 
 /**
  * Subdued variant for the `dim` theme. ALF builds `dim` from
@@ -99,8 +99,8 @@ const muNeutral = brandColors.neutral
  * deep end is lifted to a soft-black (#1A1A1A) instead of pure #000000 - that
  * lift is the entire reason `dim` looks softer than `dark`.
  */
-const muNeutralSubdued: ContrastRamp = {
-  ...muNeutral,
+const sevagirNeutralSubdued: ContrastRamp = {
+  ...sevagirNeutral,
   ...brandColors.neutralSubduedOverrides,
 }
 
@@ -142,9 +142,12 @@ export function buildPalettes(accentKey: AccentKey): {
   subdued: Palette
 } {
   const accent = ACCENTS[accentKey]
+  const subduedAccent = (
+    brandColors.accentSubduedOverrides as Partial<Record<AccentKey, PrimaryRamp>>
+  )[accentKey] ?? accent
   return {
-    default: composeWith(DEFAULT_PALETTE, muNeutral, accent),
-    subdued: composeWith(DEFAULT_SUBDUED_PALETTE, muNeutralSubdued, accent),
+    default: composeWith(DEFAULT_PALETTE, sevagirNeutral, accent),
+    subdued: composeWith(DEFAULT_SUBDUED_PALETTE, sevagirNeutralSubdued, subduedAccent),
   }
 }
 
@@ -162,10 +165,12 @@ export const BRAND_SUBDUED_PALETTE: Palette = defaultPalettes.subdued
 export const BRAND_GRADIENTS = {
   primary: {
     values: [
-      [0, ACCENTS.purple.primary_500],
+      [0, ACCENTS.purple.primary_600],
+      [0.4, ACCENTS.purple.primary_500],
+      [0.6, ACCENTS.purple.primary_500],
       [1, ACCENTS.purple.primary_400],
     ],
-    hover_value: ACCENTS.purple.primary_600,
+    hover_value: ACCENTS.purple.primary_500,
   },
   sky: {
     values: [
