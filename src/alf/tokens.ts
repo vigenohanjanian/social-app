@@ -1,6 +1,6 @@
 import {tokens} from '@bsky.app/alf'
 
-// Eurosky fork: gradients are overridden in src/config/eurosky-theme.ts.
+// Sevagir replaces only the primary brand gradient; all named gradients stay upstream.
 import {BRAND_GRADIENTS} from '#/config/brand-theme'
 
 export * from '@bsky.app/alf/dist/tokens'
@@ -84,8 +84,7 @@ const UPSTREAM_GRADIENTS = {
   },
 } as const
 
-// Eurosky fork: override every gradient with the brand ramps. Separate
-// merge (not a same-literal spread) so there's no duplicate-key (TS2783).
+// Preserve upstream named gradients and the original primary stop positions.
 export const gradients = {
   ...UPSTREAM_GRADIENTS,
   primary: BRAND_GRADIENTS.primary,
