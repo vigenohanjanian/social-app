@@ -1,3 +1,7 @@
+const {setTheme} = require('./preview-theme-state.cjs')
+const brand = require('../src/config/brand.json')
+const accent = brand.colors.accents[brand.colors.defaultAccent]
+const rgb = hex => 'rgb(' + hex.slice(1).match(/../g).map(v=>parseInt(v,16)).join(', ') + ')'
 const {chromium} = require(process.env.RUNNER_TEMP + '/browser/node_modules/playwright')
 const fs = require('node:fs')
 const assert = require('node:assert/strict')
@@ -10,9 +14,11 @@ fs.mkdirSync(out,{recursive:true})
   const report=[]
   try{
     for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
-      for(const colorScheme of ['light','dark']){
-        const id='signature-'+viewport.width+'-'+colorScheme
+      for(const mode of ['light','dark','dim']){
+        const colorScheme=mode==='light'?'light':'dark'
+        const id='signature-'+viewport.width+'-'+mode
         const context=await browser.newContext({viewport,colorScheme,locale:'hy-AM',deviceScaleFactor:1,isMobile:viewport.width===390,hasTouch:viewport.width===390})
+        await setTheme(context,mode,'hy-AM')
         const page=await context.newPage()
         try{
           const asset=await context.request.get(url+'/sevagir-signature.png')
@@ -37,17 +43,17 @@ fs.mkdirSync(out,{recursive:true})
           assert(info.headline,'Approved Armenian headline/gradient missing')
           assert(info.text.includes('Քո ձայնը։')&&info.text.includes('Գրանցվել')&&info.text.includes('Բացահայտել Սևագիրը')&&info.text.includes('Արդեն ունե՞ս հաշիվ։')&&info.text.includes('Մուտք գործել'),'Approved Armenian copy missing')
           assert(info.logo&&Math.abs(info.logo.width-26)<0.5,'Logo width mismatch')
-          assert.equal(await dialog.locator('svg[width="26"] g[fill="#7245ED"]').count(),1,'Final logo color missing')
+          assert.equal(await dialog.locator(`svg[width="26"] g[fill="${accent.primary_500}"]`).count(),1,'Final logo color missing')
           assert(info.panel&&Math.abs(info.panel.width-Math.min(viewport.width*.9,800))<1&&Math.abs(info.panel.height-Math.min(viewport.height*.9,600))<1,'Upstream modal bounds mismatch')
           assert(info.backdrop.includes('15px'),'Backdrop blur mismatch')
           const register=dialog.getByRole('button',{name:'Գրանցվել',exact:true})
           assert(Math.abs((await register.boundingBox()).width-200)<1,'Register button width mismatch')
           await page.mouse.move(0,0)
-          assert.equal(await register.evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(114, 69, 237)')
+          assert.equal(await register.evaluate(e=>getComputedStyle(e).backgroundColor),rgb(accent.primary_500))
           if(viewport.width===1440){
             await register.hover()
             await page.waitForTimeout(250)
-            assert.equal(await register.evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(95, 58, 199)')
+            assert.equal(await register.evaluate(e=>getComputedStyle(e).backgroundColor),rgb(accent.primary_600))
           }
           await page.keyboard.press('Tab')
           assert(await dialog.evaluate(e=>e.contains(document.activeElement)),'Focus escaped modal')
