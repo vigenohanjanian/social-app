@@ -45,7 +45,8 @@ function brandTheme(theme: Theme, dark: boolean, accent: AccentKey): Theme {
 }
 
 function createBrandThemes(accent: AccentKey) {
-  const {default: defaultPalette, subdued: subduedPalette} = buildPalettes(accent)
+  const {default: defaultPalette, subdued: subduedPalette} =
+    buildPalettes(accent)
   const t = createThemes({defaultPalette, subduedPalette})
   return {
     light: brandTheme(t.light, false, accent),

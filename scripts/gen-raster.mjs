@@ -177,7 +177,12 @@ if (fs.existsSync(iconSvgPath)) {
 const ogSvgPath = path.join(BRAND_DIR, 'og.svg')
 if (fs.existsSync(ogSvgPath)) {
   const svg = paint(fs.readFileSync(ogSvgPath, 'utf8'), {current: N.contrast_0})
-  write(OG_IMAGE, await sharp(rasterize(svg, OG_W, OG_H)).jpeg({quality: 85}).toBuffer())
+  write(
+    OG_IMAGE,
+    await sharp(rasterize(svg, OG_W, OG_H))
+      .jpeg({quality: 85})
+      .toBuffer(),
+  )
 } else if (COMPOSE) {
   // Default OG card: the lockup/mark in white on an accent field.
   const svg = compose('lockup', {
@@ -187,7 +192,12 @@ if (fs.existsSync(ogSvgPath)) {
     fg: N.contrast_0,
     scale: 0.4,
   })
-  write(OG_IMAGE, await sharp(rasterize(svg, OG_W, OG_H)).jpeg({quality: 85}).toBuffer())
+  write(
+    OG_IMAGE,
+    await sharp(rasterize(svg, OG_W, OG_H))
+      .jpeg({quality: 85})
+      .toBuffer(),
+  )
 }
 
 /* -- favicons (only if we regenerated the icon master in place) ----------- */
