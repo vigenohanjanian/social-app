@@ -162,19 +162,19 @@
         "primary_975": "#0F1036"
       },
       "purple": {
-        "primary_25": "#F7F8FF",
+        "primary_25": "#F8F8FF",
         "primary_50": "#ECEDFE",
-        "primary_100": "#D9DBFC",
-        "primary_200": "#BFC2FA",
-        "primary_300": "#9E9FF7",
-        "primary_400": "#817CF4",
-        "primary_500": "#6650F0",
-        "primary_600": "#5543CA",
-        "primary_700": "#4437A4",
-        "primary_800": "#362B83",
-        "primary_900": "#251F5D",
-        "primary_950": "#1B1744",
-        "primary_975": "#131032"
+        "primary_100": "#D9DAFC",
+        "primary_200": "#C0C0FA",
+        "primary_300": "#A09CF7",
+        "primary_400": "#8478F4",
+        "primary_500": "#6A49F0",
+        "primary_600": "#593ECA",
+        "primary_700": "#4732A4",
+        "primary_800": "#382883",
+        "primary_900": "#271C5D",
+        "primary_950": "#1C1645",
+        "primary_975": "#140F32"
       },
       "pink": {
         "primary_25": "#FFF5FA",
@@ -195,19 +195,19 @@
     "defaultAccent": "purple",
     "accentSubduedOverrides": {
       "purple": {
-        "primary_25": "#F7F8FF",
-        "primary_50": "#EFF0FE",
-        "primary_100": "#DFE1FD",
-        "primary_200": "#C0C3FB",
-        "primary_300": "#A0A2F8",
-        "primary_400": "#817DF4",
-        "primary_500": "#6650F0",
-        "primary_600": "#5843D4",
-        "primary_700": "#493AAF",
-        "primary_800": "#3C338A",
-        "primary_900": "#2D2A61",
-        "primary_950": "#242348",
-        "primary_975": "#1D1E36"
+        "primary_25": "#F8F8FF",
+        "primary_50": "#F0F0FE",
+        "primary_100": "#E0E0FD",
+        "primary_200": "#C1C1FB",
+        "primary_300": "#A29FF8",
+        "primary_400": "#8479F4",
+        "primary_500": "#6A49F0",
+        "primary_600": "#5C3CD4",
+        "primary_700": "#4C36AF",
+        "primary_800": "#3E308A",
+        "primary_900": "#2F2861",
+        "primary_950": "#252248",
+        "primary_975": "#1E1D36"
       }
     }
   },
