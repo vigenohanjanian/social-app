@@ -241,7 +241,7 @@ export function resolveIconColor(
   if (typeof color !== 'string') return undefined
   if (color === palette.primary_500 || color === palette.primary_400)
     return colors.active
-  if (color === palette.contrast_500 || color === palette.contrast_600)
+  if ([palette.contrast_500, palette.contrast_600, palette.contrast_700].includes(color))
     return colors.inactive
   return color
 }

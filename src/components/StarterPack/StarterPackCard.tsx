@@ -9,7 +9,7 @@ import {precacheResolvedUri} from '#/state/queries/resolve-uri'
 import {precacheStarterPack} from '#/state/queries/starter-packs'
 import {useSession} from '#/state/session'
 import {atoms as a, useTheme} from '#/alf'
-import {Tote as StarterPackIcon} from '#/components/icons/Tote'
+import {StarterPackMultiPathLarge as StarterPackIcon} from '#/components/icons/brands/StarterPackMultiPathLarge'
 import {
   Link as BaseLink,
   type LinkProps as BaseLinkProps,
