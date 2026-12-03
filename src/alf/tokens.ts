@@ -88,5 +88,5 @@ const UPSTREAM_GRADIENTS = {
 // merge (not a same-literal spread) so there's no duplicate-key (TS2783).
 export const gradients = {
   ...UPSTREAM_GRADIENTS,
-  ...BRAND_GRADIENTS,
+  primary: BRAND_GRADIENTS.primary,
 } as const
