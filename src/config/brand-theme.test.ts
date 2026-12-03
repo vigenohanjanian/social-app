@@ -49,7 +49,11 @@ it.each(keys)('%s preserves original ALF semantic mapping and non-brand colors',
     expect(contrast(atoms.text.color, atoms.bg.backgroundColor)).toBeGreaterThanOrEqual(4.5)
     expect(contrast(atoms.text_link.color, atoms.bg.backgroundColor)).toBeGreaterThanOrEqual(4.5)
     expect(contrast(palette.primary_500, '#FFFFFF')).toBeGreaterThanOrEqual(4.5)
-    if (key === DEFAULT_ACCENT) expect(contrast(palette.primary_500, atoms.bg.backgroundColor)).toBeGreaterThanOrEqual(3)
+    if (key === DEFAULT_ACCENT) {
+      expect(contrast(palette.primary_500, atoms.bg.backgroundColor)).toBeGreaterThanOrEqual(3)
+      const hoverText = mode === 'light' ? palette.white : atoms.text_inverted.color
+      expect(contrast(palette.primary_600, hoverText)).toBeGreaterThanOrEqual(4.5)
+    }
     expect(contrast(palette.contrast_600, atoms.bg_contrast_50.backgroundColor)).toBeGreaterThanOrEqual(4.5)
     expect(contrast(palette.contrast_500, atoms.bg.backgroundColor)).toBeGreaterThanOrEqual(3)
   }
