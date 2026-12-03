@@ -24,6 +24,7 @@ import {
 import {atoms as a, flatten, select, useTheme} from '#/alf'
 import {type Props as SVGIconProps} from '#/components/icons/common'
 import {Text} from '#/components/Typography'
+import {ACCENTS, DEFAULT_ACCENT} from '#/config/brand-theme'
 
 /**
  * The `Button` component, and some extensions of it like `Link` are intended
@@ -614,7 +615,7 @@ Button.displayName = 'Button'
 
 export function useSharedButtonTextStyles() {
   const t = useTheme()
-  const {color, variant, disabled, size} = useButtonContext()
+  const {color, variant, disabled, size, hovered, pressed} = useButtonContext()
   return useMemo(() => {
     const baseStyles: TextStyle[] = []
 
@@ -626,7 +627,15 @@ export function useSharedButtonTextStyles() {
     if (variant === 'solid') {
       if (color === 'primary') {
         if (!disabled) {
-          baseStyles.push({color: t.palette.white})
+          // Keep ALF's hover background token; its inverted dark ramp needs ink
+          // rather than white for WCAG AA with the default Sevagir accent.
+          const brandDarkInteraction =
+            t.name !== 'light' &&
+            t.palette.primary_500 === ACCENTS[DEFAULT_ACCENT].primary_500 &&
+            (hovered || pressed)
+          baseStyles.push({
+            color: brandDarkInteraction ? t.atoms.text_inverted.color : t.palette.white,
+          })
         } else {
           baseStyles.push({
             color: select(t.name, {
@@ -788,7 +797,7 @@ export function useSharedButtonTextStyles() {
     }
 
     return flatten(baseStyles)
-  }, [t, variant, color, size, disabled])
+  }, [t, variant, color, size, disabled, hovered, pressed])
 }
 
 export function ButtonText({children, style, ...rest}: ButtonTextProps) {
