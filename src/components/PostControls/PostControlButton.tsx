@@ -44,9 +44,12 @@ export function PostControlButton({
       big,
       active,
       color: {
-        color: activeColor && active
-          ? activeColor === t.palette.primary_500 ? icons.active : activeColor
-          : icons.inactive,
+        color:
+          activeColor && active
+            ? activeColor === t.palette.primary_500
+              ? icons.active
+              : activeColor
+            : icons.inactive,
       },
     }),
     [big, active, activeColor, t.palette.primary_500, icons],

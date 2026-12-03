@@ -550,7 +550,16 @@ function NavItem({
           },
           a.z_10,
         ]}>
-        <Icon aria-hidden={true} width={NAV_ICON_WIDTH} style={{color: isSelected || (!IS_NATIVE && isRelated) ? iconColors(t.name).active : iconColors(t.name).inactive}} />
+        <Icon
+          aria-hidden={true}
+          width={NAV_ICON_WIDTH}
+          style={{
+            color:
+              isSelected || (!IS_NATIVE && isRelated)
+                ? iconColors(t.name).active
+                : iconColors(t.name).inactive,
+          }}
+        />
         {typeof count === 'string' && count ? (
           <View
             style={[

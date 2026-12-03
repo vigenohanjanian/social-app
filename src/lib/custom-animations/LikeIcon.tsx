@@ -90,7 +90,10 @@ export function AnimatedLikeIcon({
           </Animated.View>
         ) : (
           <HeartIconOutline
-            style={[{color: iconColors(t.name).inactive}, {pointerEvents: 'none'}]}
+            style={[
+              {color: iconColors(t.name).inactive},
+              {pointerEvents: 'none'},
+            ]}
             width={size}
           />
         )}

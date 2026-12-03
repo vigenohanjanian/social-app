@@ -61,7 +61,10 @@ export function useCommonSVGProps(props: Props, defaultViewBox = '0 0 24 24') {
         : sizes.md
   const resolvedHeight =
     !size && height !== undefined ? Number(height) : resolvedWidth / ratio
-  let _fill = fill || resolveIconColor(t.name, t.palette, style?.color) || iconColors(t.name).inactive
+  let _fill =
+    fill ||
+    resolveIconColor(t.name, t.palette, style?.color) ||
+    iconColors(t.name).inactive
   let gradientDef = null
 
   if (gradient && tokens.gradients[gradient]) {

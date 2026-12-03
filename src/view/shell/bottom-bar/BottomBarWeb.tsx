@@ -129,7 +129,15 @@ export function BottomBarWeb() {
                   <Icon
                     aria-hidden={true}
                     width={iconWidth + 1}
-                    style={[styles.ctrlIcon, {color: isActive ? iconColors(t.name).active : iconColors(t.name).inactive}, styles.homeIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {
+                        color: isActive
+                          ? iconColors(t.name).active
+                          : iconColors(t.name).inactive,
+                      },
+                      styles.homeIcon,
+                    ]}
                   />
                 )
               }}
@@ -141,7 +149,15 @@ export function BottomBarWeb() {
                   <Icon
                     aria-hidden={true}
                     width={iconWidth + 2}
-                    style={[styles.ctrlIcon, {color: isActive ? iconColors(t.name).active : iconColors(t.name).inactive}, styles.searchIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {
+                        color: isActive
+                          ? iconColors(t.name).active
+                          : iconColors(t.name).inactive,
+                      },
+                      styles.searchIcon,
+                    ]}
                   />
                 )
               }}
@@ -169,7 +185,11 @@ export function BottomBarWeb() {
                         width={iconWidth - 1}
                         style={[
                           styles.ctrlIcon,
-                          {color: isActive ? iconColors(t.name).active : iconColors(t.name).inactive},
+                          {
+                            color: isActive
+                              ? iconColors(t.name).active
+                              : iconColors(t.name).inactive,
+                          },
                           styles.messagesIcon,
                         ]}
                       />
@@ -187,7 +207,15 @@ export function BottomBarWeb() {
                       <Icon
                         aria-hidden={true}
                         width={iconWidth}
-                        style={[styles.ctrlIcon, {color: isActive ? iconColors(t.name).active : iconColors(t.name).inactive}, styles.bellIcon]}
+                        style={[
+                          styles.ctrlIcon,
+                          {
+                            color: isActive
+                              ? iconColors(t.name).active
+                              : iconColors(t.name).inactive,
+                          },
+                          styles.bellIcon,
+                        ]}
                       />
                     )
                   }}

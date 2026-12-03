@@ -185,12 +185,20 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                 isAtHome ? (
                   <HomeFilled
                     width={iconWidth + 1}
-                    style={[styles.ctrlIcon, {color: iconColors(t.name).active}, styles.homeIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).active},
+                      styles.homeIcon,
+                    ]}
                   />
                 ) : (
                   <Home
                     width={iconWidth + 1}
-                    style={[styles.ctrlIcon, {color: iconColors(t.name).inactive}, styles.homeIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).inactive},
+                      styles.homeIcon,
+                    ]}
                   />
                 )
               }
@@ -205,13 +213,21 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                 isAtSearch ? (
                   <MagnifyingGlassFilled
                     width={iconWidth + 2}
-                    style={[styles.ctrlIcon, {color: iconColors(t.name).active}, styles.searchIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).active},
+                      styles.searchIcon,
+                    ]}
                   />
                 ) : (
                   <MagnifyingGlass
                     testID="bottomBarSearchBtn"
                     width={iconWidth + 2}
-                    style={[styles.ctrlIcon, {color: iconColors(t.name).inactive}, styles.searchIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).inactive},
+                      styles.searchIcon,
+                    ]}
                   />
                 )
               }
@@ -226,12 +242,20 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                 isAtMessages ? (
                   <MessageFilled
                     width={iconWidth - 1}
-                    style={[styles.ctrlIcon, {color: iconColors(t.name).active}, styles.feedsIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).active},
+                      styles.feedsIcon,
+                    ]}
                   />
                 ) : (
                   <Message
                     width={iconWidth - 1}
-                    style={[styles.ctrlIcon, {color: iconColors(t.name).inactive}, styles.feedsIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).inactive},
+                      styles.feedsIcon,
+                    ]}
                   />
                 )
               }
@@ -267,12 +291,20 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                 isAtNotifications ? (
                   <BellFilled
                     width={iconWidth}
-                    style={[styles.ctrlIcon, {color: iconColors(t.name).active}, styles.bellIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).active},
+                      styles.bellIcon,
+                    ]}
                   />
                 ) : (
                   <Bell
                     width={iconWidth}
-                    style={[styles.ctrlIcon, {color: iconColors(t.name).inactive}, styles.bellIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).inactive},
+                      styles.bellIcon,
+                    ]}
                   />
                 )
               }
