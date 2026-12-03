@@ -1,0 +1,102 @@
+name: Audit Sevagir V2 upstream ALF
+
+on:
+  push:
+    branches: [brand/sevagir-v2-reconstruction]
+    paths: ['.github/workflows/audit-sevagir-alf-v2.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  extract:
+    if: github.ref == 'refs/heads/brand/sevagir-v2-reconstruction'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: package.json
+          cache: pnpm
+      - name: Install locked dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Verify reference and archive exact package
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/alf-audit"
+          export ALF_AUDIT_DIR="$RUNNER_TEMP/alf-audit"
+          ALF="$(realpath node_modules/@bsky.app/alf)"
+          node -e 'const p = require(process.argv[1]); if (p.version !== "0.2.2") throw Error("Expected ALF 0.2.2, found " + p.version); console.log(p.name, p.version)' "$ALF/package.json"
+          git show bdeb25ed84cf12d06362d4a04939f8caf11d0818:package.json > "$ALF_AUDIT_DIR/upstream-app-package.json"
+          git show bdeb25ed84cf12d06362d4a04939f8caf11d0818:pnpm-lock.yaml > "$ALF_AUDIT_DIR/upstream-pnpm-lock.yaml"
+          grep -n -A 4 -B 1 '@bsky.app/alf' "$ALF_AUDIT_DIR/upstream-pnpm-lock.yaml" > "$ALF_AUDIT_DIR/upstream-alf-lock-excerpt.txt"
+          grep -n -A 4 -B 1 '@bsky.app/alf' pnpm-lock.yaml > "$ALF_AUDIT_DIR/current-alf-lock-excerpt.txt"
+          grep -F '@bsky.app/alf@0.2.2' "$ALF_AUDIT_DIR/upstream-pnpm-lock.yaml"
+          cp "$ALF/package.json" "$ALF_AUDIT_DIR/alf-package.json"
+          tar -czf "$ALF_AUDIT_DIR/alf-0.2.2-installed.tar.gz" -C "$ALF" .
+          (cd "$ALF" && rg -n --max-columns 400 --max-columns-preview -g '!*.map' 'DEFAULT_PALETTE|DEFAULT_SUBDUED_PALETTE|createThemes|invertPalette' . > "$ALF_AUDIT_DIR/source-matches.txt") || true
+          git show bdeb25ed84cf12d06362d4a04939f8caf11d0818:src/alf/themes.ts > "$ALF_AUDIT_DIR/upstream-app-themes.ts"
+          git show bdeb25ed84cf12d06362d4a04939f8caf11d0818:src/alf/tokens.ts > "$ALF_AUDIT_DIR/upstream-app-tokens.ts"
+          cat "$ALF_AUDIT_DIR/upstream-alf-lock-excerpt.txt"
+      - name: Extract resolved palettes and semantic atoms
+        shell: bash
+        env:
+          ALF_AUDIT_DIR: ${{ runner.temp }}/alf-audit
+        run: |
+          set -euo pipefail
+          cat > src/config/alf-upstream-extract.test.ts <<'EOF'
+          import {writeFileSync} from 'node:fs'
+          import {join} from 'node:path'
+          import {
+            DEFAULT_PALETTE,
+            DEFAULT_SUBDUED_PALETTE,
+            createThemes,
+            tokens,
+          } from '@bsky.app/alf'
+          import {buildThemes} from '#/alf/themes'
+          import {ACCENTS, DEFAULT_ACCENT, type AccentKey} from '#/config/brand-theme'
+
+          it('extracts the original ALF palettes, resolved theme atoms and current brand themes', () => {
+            const directory = process.env.ALF_AUDIT_DIR!
+            const originalThemes = createThemes({
+              defaultPalette: DEFAULT_PALETTE,
+              subduedPalette: DEFAULT_SUBDUED_PALETTE,
+            })
+            const report = {
+              version: '0.2.2',
+              referenceCommit: 'bdeb25ed84cf12d06362d4a04939f8caf11d0818',
+              DEFAULT_PALETTE,
+              DEFAULT_SUBDUED_PALETTE,
+              originalThemes,
+              tokens,
+              defaultAccent: DEFAULT_ACCENT,
+              currentBrandThemes: Object.fromEntries(
+                (Object.keys(ACCENTS) as AccentKey[]).map(key => [key, buildThemes(key)]),
+              ),
+            }
+            expect(Object.keys(DEFAULT_PALETTE).length).toBeGreaterThan(0)
+            expect(originalThemes.light.atoms).toBeDefined()
+            expect(originalThemes.dark.atoms).toBeDefined()
+            expect(originalThemes.dim.atoms).toBeDefined()
+            writeFileSync(join(directory, 'resolved-alf-and-brand.json'), JSON.stringify(report, null, 2))
+            console.log(JSON.stringify({
+              DEFAULT_PALETTE,
+              DEFAULT_SUBDUED_PALETTE,
+              originalThemes,
+            }, null, 2))
+          })
+          EOF
+          pnpm exec jest --ci --runInBand --runTestsByPath src/config/alf-upstream-extract.test.ts
+      - name: Upload exact source and extracted audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sevagir-v2-alf-audit
+          path: ${{ runner.temp }}/alf-audit/
+          if-no-files-found: error
