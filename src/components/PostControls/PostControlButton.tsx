@@ -124,12 +124,13 @@ export function PostControlButtonIcon({
 }
 
 export function PostControlButtonText({style, ...props}: TextProps) {
-  const {big, active, color} = useContext(PostControlContext)
+  const {big, active} = useContext(PostControlContext)
+  const t = useTheme()
 
   return (
     <Text
       style={[
-        color,
+        {color: t.palette.contrast_600},
         a.user_select_none,
         big ? a.text_md : a.text_sm,
         active && a.font_semi_bold,
