@@ -165,22 +165,40 @@ function nativeIcon(relativePath, foreground, background, scale) {
   const h = previous.readUInt32BE(20)
   const image = renderPng(
     composeLogo({
-      w, h, role: ['mark'],
+      w,
+      h,
+      role: ['mark'],
       background: background
         ? `<rect width="${w}" height="${h}" fill="${background}"/>`
         : '',
-      foreground, scale,
+      foreground,
+      scale,
     }),
   )
   targets.set(relativePath, image)
 }
 
 for (const role of ['default', 'testflight']) {
-  nativeIcon(`assets/app-icons/ios_icon_${role}.icon/Assets/iOS transparent.png`, A.primary_500, null, 0.75)
+  nativeIcon(
+    `assets/app-icons/ios_icon_${role}.icon/Assets/iOS transparent.png`,
+    A.primary_500,
+    null,
+    0.75,
+  )
 }
 for (const platform of ['ios', 'android']) {
-  nativeIcon(`assets/app-icons/${platform}_icon_legacy_light.png`, A.primary_500, N.contrast_0, 0.75)
-  nativeIcon(`assets/app-icons/${platform}_icon_legacy_dark.png`, A.primary_400, N.contrast_1000, 0.75)
+  nativeIcon(
+    `assets/app-icons/${platform}_icon_legacy_light.png`,
+    A.primary_500,
+    N.contrast_0,
+    0.75,
+  )
+  nativeIcon(
+    `assets/app-icons/${platform}_icon_legacy_dark.png`,
+    A.primary_400,
+    N.contrast_1000,
+    0.75,
+  )
 }
 // Android's adaptive foreground sits on the existing primary-colored tile.
 nativeIcon('assets/icon-android-foreground.png', N.contrast_0, null, 0.55)

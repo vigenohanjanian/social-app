@@ -78,6 +78,7 @@ import {OTAChannelNotice} from '#/components/OTAChannelNotice'
 import {ProfileBadges} from '#/components/ProfileBadges'
 import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
+import {iconColors} from '#/config/brand-theme'
 import {BRAND} from '#/config/brand'
 import {IS_NATIVE, IS_WEB} from '#/env'
 import {InviteFriendsDialog} from '#/features/inviteFriends'
@@ -545,9 +546,9 @@ let SearchMenuItem = ({
     <MenuItem
       icon={
         isActive ? (
-          <MagnifyingGlassFilledIcon style={[t.atoms.text]} width={iconWidth} />
+          <MagnifyingGlassFilledIcon style={{color: iconColors(t.name).active}} width={iconWidth} />
         ) : (
-          <MagnifyingGlassIcon style={[t.atoms.text]} width={iconWidth} />
+          <MagnifyingGlassIcon style={{color: iconColors(t.name).inactive}} width={iconWidth} />
         )
       }
       label={l`Explore`}
@@ -571,9 +572,9 @@ let HomeMenuItem = ({
     <MenuItem
       icon={
         isActive ? (
-          <HomeFilledIcon style={[t.atoms.text]} width={iconWidth} />
+          <HomeFilledIcon style={{color: iconColors(t.name).active}} width={iconWidth} />
         ) : (
-          <HomeIcon style={[t.atoms.text]} width={iconWidth} />
+          <HomeIcon style={{color: iconColors(t.name).inactive}} width={iconWidth} />
         )
       }
       label={l`Home`}
@@ -597,9 +598,9 @@ let ChatMenuItem = ({
     <MenuItem
       icon={
         isActive ? (
-          <MessageFilledIcon style={[t.atoms.text]} width={iconWidth} />
+          <MessageFilledIcon style={{color: iconColors(t.name).active}} width={iconWidth} />
         ) : (
-          <MessageIcon style={[t.atoms.text]} width={iconWidth} />
+          <MessageIcon style={{color: iconColors(t.name).inactive}} width={iconWidth} />
         )
       }
       label={l`Chat`}
@@ -624,9 +625,9 @@ let NotificationsMenuItem = ({
     <MenuItem
       icon={
         isActive ? (
-          <BellFilledIcon style={[t.atoms.text]} width={iconWidth} />
+          <BellFilledIcon style={{color: iconColors(t.name).active}} width={iconWidth} />
         ) : (
-          <BellIcon style={[t.atoms.text]} width={iconWidth} />
+          <BellIcon style={{color: iconColors(t.name).inactive}} width={iconWidth} />
         )
       }
       label={l`Notifications`}
@@ -657,7 +658,7 @@ function AtmosphereMenuItem({
   const t = useTheme()
   return (
     <MenuItem
-      icon={<EarthIcon width={iconWidth} style={[t.atoms.text]} />}
+      icon={<EarthIcon width={iconWidth} style={{color: isActive ? iconColors(t.name).active : iconColors(t.name).inactive}} />}
       label={l`Atmosphere`}
       bold={isActive}
       onPress={onPress}
@@ -678,9 +679,9 @@ let FeedsMenuItem = ({
     <MenuItem
       icon={
         isActive ? (
-          <HashtagFilledIcon width={iconWidth} style={[t.atoms.text]} />
+          <HashtagFilledIcon width={iconWidth} style={{color: iconColors(t.name).active}} />
         ) : (
-          <HashtagIcon width={iconWidth} style={[t.atoms.text]} />
+          <HashtagIcon width={iconWidth} style={{color: iconColors(t.name).inactive}} />
         )
       }
       label={l`Feeds`}
@@ -697,7 +698,7 @@ let ListsMenuItem = ({onPress}: {onPress: () => void}): React.ReactNode => {
 
   return (
     <MenuItem
-      icon={<ListIcon style={[t.atoms.text]} width={iconWidth} />}
+      icon={<ListIcon style={{color: iconColors(t.name).inactive}} width={iconWidth} />}
       label={l`Lists`}
       onPress={onPress}
     />
@@ -711,7 +712,7 @@ let NewsMenuItem = ({onPress}: {onPress: () => void}): React.ReactNode => {
 
   return (
     <MenuItem
-      icon={<Newspaper style={[t.atoms.text]} width={iconWidth} />}
+      icon={<Newspaper style={{color: iconColors(t.name).inactive}} width={iconWidth} />}
       label={l`News`}
       onPress={onPress}
     />
@@ -733,9 +734,9 @@ let BookmarksMenuItem = ({
     <MenuItem
       icon={
         isActive ? (
-          <BookmarkFilledIcon style={[t.atoms.text]} width={iconWidth} />
+          <BookmarkFilledIcon style={{color: iconColors(t.name).active}} width={iconWidth} />
         ) : (
-          <BookmarkIcon style={[t.atoms.text]} width={iconWidth} />
+          <BookmarkIcon style={{color: iconColors(t.name).inactive}} width={iconWidth} />
         )
       }
       label={l({message: 'Saved', context: 'link to bookmarks screen'})}
@@ -758,9 +759,9 @@ let ProfileMenuItem = ({
     <MenuItem
       icon={
         isActive ? (
-          <UserCircleFilledIcon style={[t.atoms.text]} width={iconWidth} />
+          <UserCircleFilledIcon style={{color: iconColors(t.name).active}} width={iconWidth} />
         ) : (
-          <UserCircleIcon style={[t.atoms.text]} width={iconWidth} />
+          <UserCircleIcon style={{color: iconColors(t.name).inactive}} width={iconWidth} />
         )
       }
       label={l`Profile`}
@@ -788,7 +789,7 @@ let SettingsMenuItem = ({onPress}: {onPress: () => void}): React.ReactNode => {
 
   return (
     <MenuItem
-      icon={<SettingsIcon style={[t.atoms.text]} width={iconWidth} />}
+      icon={<SettingsIcon style={{color: iconColors(t.name).inactive}} width={iconWidth} />}
       label={l`Settings`}
       count={count}
       accessibilityHint={

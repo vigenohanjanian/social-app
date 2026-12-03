@@ -1,23 +1,12 @@
 import {useCallback} from 'react'
-import {useLingui} from '@lingui/react'
 
-/**
- * This matches `formatCount` from `view/com/util/numeric/format.ts`, but has
- * additional truncation logic for large numbers. `roundingMode` should always
- * match the original impl, regardless of if we add more formatting here.
- */
+import {formatCompactCount} from '#/view/com/util/numeric/format'
+
+/** Preserve upstream truncation and the 10,000 threshold. */
 export function useFormatPostStatCount() {
-  const {i18n} = useLingui()
-
   return useCallback(
-    (postStatCount: number) => {
-      const isOver10k = postStatCount >= 10_000
-      return i18n.number(postStatCount, {
-        notation: 'compact',
-        maximumFractionDigits: isOver10k ? 0 : 1,
-        roundingMode: 'trunc',
-      })
-    },
-    [i18n],
+    (postStatCount: number) =>
+      formatCompactCount(postStatCount, postStatCount >= 10_000 ? 0 : 1),
+    [],
   )
 }

@@ -4,6 +4,7 @@ import {Defs, LinearGradient, Stop} from 'react-native-svg'
 import {nanoid} from 'nanoid/non-secure'
 
 import {tokens, useTheme} from '#/alf'
+import {iconColors, resolveIconColor} from '#/config/brand-theme'
 
 export type Props = {
   fill?: PathProps['fill']
@@ -60,7 +61,10 @@ export function useCommonSVGProps(props: Props, defaultViewBox = '0 0 24 24') {
         : sizes.md
   const resolvedHeight =
     !size && height !== undefined ? Number(height) : resolvedWidth / ratio
-  let _fill = fill || style?.color || t.palette.primary_500
+  let _fill =
+    fill ||
+    resolveIconColor(t.name, t.palette, style?.color) ||
+    iconColors(t.name).inactive
   let gradientDef = null
 
   if (gradient && tokens.gradients[gradient]) {

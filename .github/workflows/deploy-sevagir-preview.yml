@@ -47,7 +47,9 @@ jobs:
           pnpm brand:check
           pnpm intl:compile
           pnpm typecheck:web
-          pnpm exec jest --ci --runInBand src/config/brand-theme.test.ts src/alf/util/useThemesOverride.test.ts src/alf/util/documentTheme.web.test.ts
+          pnpm exec jest --ci --runInBand src/config/brand-theme.test.ts src/alf/util/useThemesOverride.test.ts src/alf/util/documentTheme.web.test.ts src/config/icon-colors.test.ts src/view/com/util/numeric/format.test.ts
+          pnpm icons:check
+          git grep -n -E "notation: ['\"]compact['\"]" -- src || true
       - name: Build isolated preview
         env:
           NODE_OPTIONS: --max-old-space-size=8192
@@ -109,6 +111,9 @@ jobs:
         run: node scripts/preview-browser-test.cjs
       - name: Verify Signature Welcome Modal
         run: node scripts/preview-signature-test.cjs
+      - name: Audit icon and counter colors in public views
+        if: always()
+        run: node scripts/preview-icon-audit.cjs
       - name: Upload visual evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
