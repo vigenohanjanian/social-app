@@ -93,6 +93,7 @@ export function Splash({
           <BrandLogo
             variant="hero"
             size={size}
+            boxHeight={(size * 57) / 64}
             fill={accent.primary_500}
             palette={accent}
             style={[a.relative, {top: -50}]}

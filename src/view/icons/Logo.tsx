@@ -18,5 +18,13 @@ export function Logo(props: Props) {
   const _fill = fill || styles?.color || t.atoms.text.color
   const size = parseInt(`${width ?? 32}`, 10)
 
-  return <BrandLogo variant="mark" size={size} fill={_fill} style={styles} />
+  return (
+    <BrandLogo
+      variant="mark"
+      size={size}
+      boxHeight={(size * 57) / 64}
+      fill={_fill}
+      style={styles}
+    />
+  )
 }

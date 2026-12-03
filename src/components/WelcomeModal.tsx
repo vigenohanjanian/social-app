@@ -5,7 +5,7 @@ import * as FocusGuards from '@radix-ui/react-focus-guards'
 import * as FocusScope from '@radix-ui/react-focus-scope'
 
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
-import {LogoHero} from '#/view/icons/LogoHero'
+import {Logo} from '#/view/icons/Logo'
 import {atoms as a, flatten, useBreakpoints, useTheme, web} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
 import {type WelcomeModalControl} from '#/components/hooks/useWelcomeModal.shared'
@@ -95,14 +95,36 @@ export function WelcomeModal({control}: WelcomeModalProps) {
           ])}>
           <View style={[a.flex_1, a.justify_center]}>
             <View style={[a.gap_2xl, a.align_center, a.p_4xl]}>
-              <View style={[a.align_center, a.justify_center, a.w_full]}>
-                <LogoHero
-                  width={140}
-                  accessibilityLabel={BRAND.name}
-                  accessibilityHint=""
-                />
+              <View
+                style={[
+                  a.flex_row,
+                  a.align_center,
+                  a.justify_center,
+                  a.w_full,
+                  a.p_0,
+                ]}>
+                <View style={[a.flex_row, a.align_center, a.gap_xs]}>
+                  <Logo width={26} />
+                  <Text
+                    style={[
+                      a.text_2xl,
+                      a.font_semi_bold,
+                      a.user_select_none,
+                      t.atoms.text,
+                      {letterSpacing: -0.5},
+                    ]}>
+                    {BRAND.name}
+                  </Text>
+                </View>
               </View>
-              <View style={[a.gap_sm, a.align_center, a.pt_lg, a.pb_3xl]}>
+              <View
+                style={[
+                  a.gap_sm,
+                  a.align_center,
+                  a.pt_5xl,
+                  a.pb_3xl,
+                  a.mt_2xl,
+                ]}>
                 <Text
                   style={[
                     gtMobile ? a.text_4xl : a.text_3xl,
@@ -111,7 +133,11 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     t.atoms.text,
                     web({lineHeight: 1.2, letterSpacing: -0.5}),
                   ]}>
-                  <Trans>A social network that belongs to the people.</Trans>
+                  <Trans>Real people.</Trans>
+                  {'\n'}
+                  <Trans>Real conversations.</Trans>
+                  {'\n'}
+                  <Trans>Social media you control.</Trans>
                 </Text>
               </View>
               <View style={[a.gap_md, a.align_center]}>

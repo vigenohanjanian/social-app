@@ -254,17 +254,17 @@ export const defaultTheme: Theme = {
     },
 
     'title-2xl': {
-      fontSize: 32,
+      fontSize: 34,
       letterSpacing: tokens.TRACKING,
-      fontWeight: fontWeight.bold,
+      fontWeight: fontWeight.semiBold,
     },
     'title-xl': {
-      fontSize: 24,
+      fontSize: 28,
       letterSpacing: tokens.TRACKING,
       fontWeight: fontWeight.semiBold,
     },
     'title-lg': {
-      fontSize: 20,
+      fontSize: 22,
       fontWeight: fontWeight.semiBold,
     },
     title: {
