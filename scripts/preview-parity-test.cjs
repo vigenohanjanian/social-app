@@ -10,7 +10,7 @@ fs.mkdirSync(out, {recursive: true})
 const mime = {'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.woff2':'font/woff2','.ttf':'font/ttf','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.webp':'image/webp'}
 const server = http.createServer((req,res)=>{
   const rel = decodeURIComponent(new URL(req.url,'http://localhost').pathname).replace(/^\/+/, '')
-  let file = path.resolve(root,rel)
+  let file = path.resolve(root,rel.replace(/^static\//, ''))
   if(!file.startsWith(root+path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) file=path.join(root,'index.html')
   res.setHeader('Content-Type',mime[path.extname(file)]||'application/octet-stream')
   fs.createReadStream(file).pipe(res)
@@ -29,17 +29,16 @@ const server = http.createServer((req,res)=>{
           const page=await context.newPage()
           const errors=[]
           page.on('pageerror',e=>errors.push(e.message))
+          page.on('requestfailed',r=>errors.push(r.url()+': '+r.failure()?.errorText))
           await page.goto(origin,{waitUntil:'domcontentloaded',timeout:60000})
-          await page.waitForFunction(()=>document.querySelector('#root')?.innerText.trim().length>0 && !document.querySelector('#splash'),{},{timeout:60000})
-          await page.evaluate(()=>document.fonts.ready)
-          // Compare identical English locale and logged-out state where available.
-          const lang=page.getByRole('button',{name:/language|լեզու/i}).first()
-          if(await lang.count() && await lang.isVisible()) {
-            await lang.click().catch(()=>{})
-            const english=page.getByText('English',{exact:true}).first()
-            if(await english.count() && await english.isVisible()) await english.click().catch(()=>{})
-            else await page.keyboard.press('Escape')
+          try {
+            await page.getByRole('dialog').filter({has:page.getByRole('button',{name:/Close welcome modal|Փակել/i})}).first().waitFor({timeout:60000})
+          } catch(e) {
+            await page.screenshot({path:out+'/'+id+'-'+name+'-failure.png'}).catch(()=>{})
+            fs.writeFileSync(out+'/'+id+'-'+name+'-errors.json',JSON.stringify({errors,body:await page.locator('body').innerText().catch(()=> '')},null,2))
+            throw e
           }
+          await page.evaluate(()=>document.fonts.ready)
           await page.screenshot({path:out+'/'+id+'-'+name+'.png',animations:'disabled'})
           result.pages[name]=await page.evaluate(()=>{
             const rect=(el)=>{const r=el.getBoundingClientRect(),s=getComputedStyle(el);return {x:r.x,y:r.y,width:r.width,height:r.height,fontSize:s.fontSize,fontWeight:s.fontWeight,lineHeight:s.lineHeight,letterSpacing:s.letterSpacing,padding:s.padding,margin:s.margin,gap:s.gap,borderRadius:s.borderRadius}}

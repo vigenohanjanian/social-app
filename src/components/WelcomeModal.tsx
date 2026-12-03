@@ -1,18 +1,23 @@
 import {useEffect, useEffectEvent, useState} from 'react'
 import {Pressable, View} from 'react-native'
+import {SvgXml} from 'react-native-svg'
+import {ImageBackground} from 'expo-image'
 import {Trans, useLingui} from '@lingui/react/macro'
 import * as FocusGuards from '@radix-ui/react-focus-guards'
 import * as FocusScope from '@radix-ui/react-focus-scope'
 
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
-import {Logo} from '#/view/icons/Logo'
-import {atoms as a, flatten, useBreakpoints, useTheme, web} from '#/alf'
+import {atoms as a, flatten, useBreakpoints, web} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
 import {type WelcomeModalControl} from '#/components/hooks/useWelcomeModal.shared'
 import {TimesLarge_Stroke2_Corner0_Rounded as XIcon} from '#/components/icons/Times'
 import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
-import {BRAND} from '#/config/brand'
+import {getLogo} from '#/config/brand-logo'
+
+// Web-only modal: serve the unmodified Signature PNG from public/.
+const welcomeModalBg = {uri: '/sevagir-signature.png'}
+const signatureMark = getLogo('mark')
 
 interface WelcomeModalProps {
   control: WelcomeModalControl
@@ -20,14 +25,11 @@ interface WelcomeModalProps {
 
 export function WelcomeModal({control}: WelcomeModalProps) {
   const {t: l} = useLingui()
-  const t = useTheme()
   const ax = useAnalytics()
   const {requestSwitchToAccount} = useLoggedOutViewControls()
   const {gtMobile} = useBreakpoints()
   const [isExiting, setIsExiting] = useState(false)
   const [signInLinkHovered, setSignInLinkHovered] = useState(false)
-
-  const linkColor = t.palette.primary_500
 
   const fadeOutAndClose = (callback?: () => void) => {
     setIsExiting(true)
@@ -87,13 +89,16 @@ export function WelcomeModal({control}: WelcomeModalProps) {
               maxHeight: 600,
               width: '90%',
               height: '90%',
+              backgroundColor: '#F4EEFF',
             },
-            t.atoms.bg,
             a.rounded_lg,
             a.overflow_hidden,
             a.zoom_in,
           ])}>
-          <View style={[a.flex_1, a.justify_center]}>
+          <ImageBackground
+            source={welcomeModalBg}
+            style={[a.flex_1, a.justify_center]}
+            contentFit="cover">
             <View style={[a.gap_2xl, a.align_center, a.p_4xl]}>
               <View
                 style={[
@@ -104,16 +109,21 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                   a.p_0,
                 ]}>
                 <View style={[a.flex_row, a.align_center, a.gap_xs]}>
-                  <Logo width={26} />
+                  <SvgXml
+                    xml={signatureMark.xml}
+                    width={26}
+                    height={(26 * 57) / 64}
+                    preserveAspectRatio="xMidYMid meet"
+                    accessibilityLabel="sevagir"
+                  />
                   <Text
                     style={[
                       a.text_2xl,
                       a.font_semi_bold,
                       a.user_select_none,
-                      t.atoms.text,
-                      {letterSpacing: -0.5},
+                      {color: '#141414', letterSpacing: -0.5},
                     ]}>
-                    {BRAND.name}
+                    sevagir
                   </Text>
                 </View>
               </View>
@@ -130,34 +140,44 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     gtMobile ? a.text_4xl : a.text_3xl,
                     a.font_semi_bold,
                     a.text_center,
-                    t.atoms.text,
-                    web({lineHeight: 1.2, letterSpacing: -0.5}),
+                    {color: '#302344'},
+                    web({
+                      backgroundImage:
+                        'linear-gradient(180deg, #302344 0%, #67547F 83.65%, rgba(87, 68, 111, 0.90) 100%)',
+                      backgroundClip: 'text',
+                      WebkitBackgroundClip: 'text',
+                      WebkitTextFillColor: 'transparent',
+                      color: 'transparent',
+                      lineHeight: 1.2,
+                      letterSpacing: -0.5,
+                    }),
                   ]}>
-                  <Trans>Real people.</Trans>
+                  <Trans>Your thoughts.</Trans>
                   {'\n'}
-                  <Trans>Real conversations.</Trans>
+                  <Trans>Your voice.</Trans>
                   {'\n'}
-                  <Trans>Social media you control.</Trans>
+                  <Trans>Your space.</Trans>
                 </Text>
               </View>
               <View style={[a.gap_md, a.align_center]}>
                 <View>
                   <Button
                     onPress={onPressCreateAccount}
-                    label={l`Create account`}
+                    label={l`Register`}
                     size="large"
                     color="primary"
                     style={{
                       width: 200,
-                      backgroundColor: t.palette.primary_500,
-                    }}>
-                    <ButtonText>
-                      <Trans>Create account</Trans>
+                      backgroundColor: '#7231FF',
+                    }}
+                    hoverStyle={{backgroundColor: '#6021E8'}}>
+                    <ButtonText style={{color: '#FFFFFF'}}>
+                      <Trans>Register</Trans>
                     </ButtonText>
                   </Button>
                   <Button
                     onPress={onPressExplore}
-                    label={l`Explore the app`}
+                    label={l`Explore Sevagir`}
                     size="large"
                     color="primary"
                     variant="ghost"
@@ -165,8 +185,8 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     hoverStyle={[a.bg_transparent]}>
                     {({hovered}) => (
                       <ButtonText
-                        style={[hovered && [a.underline], {color: linkColor}]}>
-                        <Trans>Explore the app</Trans>
+                        style={[hovered && [a.underline], {color: '#7231FF'}]}>
+                        <Trans>Explore Sevagir</Trans>
                       </ButtonText>
                     )}
                   </Button>
@@ -176,8 +196,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     style={[
                       a.text_md,
                       a.text_center,
-                      t.atoms.text_contrast_medium,
-                      {lineHeight: 24},
+                      {color: '#666370', lineHeight: 24},
                     ]}>
                     <Trans>Already have an account?</Trans>{' '}
                     <Pressable
@@ -190,7 +209,10 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                       <Text
                         style={[
                           a.font_medium,
-                          {color: linkColor, fontSize: undefined},
+                          {
+                            color: '#7231FF',
+                            fontSize: undefined,
+                          },
                           signInLinkHovered && a.underline,
                         ]}>
                         <Trans>Sign in</Trans>
@@ -222,14 +244,14 @@ export function WelcomeModal({control}: WelcomeModalProps) {
               {({hovered, pressed, focused}) => (
                 <XIcon
                   size="md"
-                  style={[
-                    t.atoms.text_contrast_medium,
-                    {opacity: hovered || pressed || focused ? 1 : 0.7},
-                  ]}
+                  style={{
+                    color: '#141414',
+                    opacity: hovered || pressed || focused ? 1 : 0.7,
+                  }}
                 />
               )}
             </Button>
-          </View>
+          </ImageBackground>
         </View>
       </FocusScope.FocusScope>
     </View>

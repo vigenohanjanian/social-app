@@ -48,6 +48,8 @@ jobs:
         run: |
           pnpm build-web
           test -s web-build/index.html
+          test -s web-build/sevagir-signature.png
+          cmp public/sevagir-signature.png web-build/sevagir-signature.png
           node -e 'const m=require("./web-build/oauth-client-metadata.json"); if(m.client_id!==process.env.SITE_URL+"/oauth-client-metadata.json" || m.token_endpoint_auth_method!=="none" || !m.redirect_uris.includes(process.env.SITE_URL+"/")) process.exit(1)'
           find web-build -type f -name '*.map' -delete
           if find web-build -type f -size +26214400c -print | grep .; then exit 1; fi
@@ -68,6 +70,8 @@ jobs:
           curl -fsS --retry 5 --retry-all-errors "$SITE_URL/oauth-client-metadata.json" -o /tmp/preview-oauth.json
           curl -fsS https://sevagir.vigen-ohanjanyan96.workers.dev/oauth-client-metadata.json -o /tmp/prod-oauth.json
           node -e 'for(const [file,origin] of [["preview",process.env.SITE_URL],["prod","https://sevagir.vigen-ohanjanyan96.workers.dev"]]) {const m=require("/tmp/"+file+"-oauth.json"); if(m.client_id!==origin+"/oauth-client-metadata.json" || !m.redirect_uris.includes(origin+"/") || m.token_endpoint_auth_method!=="none") process.exit(1)}'
+          curl -fsS "$SITE_URL/sevagir-signature.png" -o /tmp/sevagir-signature.png
+          cmp public/sevagir-signature.png /tmp/sevagir-signature.png
           curl -fsS "$SITE_URL/geolocation"
           curl -fsS "$SITE_URL/fonts/NotoSansArmenian.ttf" -o /tmp/armenian.ttf
           test -s /tmp/armenian.ttf
@@ -90,6 +94,8 @@ jobs:
           node "$RUNNER_TEMP/browser/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Browser smoke tests and screenshots
         run: node scripts/preview-browser-test.cjs
+      - name: Verify Signature Welcome Modal
+        run: node scripts/preview-signature-test.cjs
       - name: Upload visual evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
