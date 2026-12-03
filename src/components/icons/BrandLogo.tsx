@@ -45,17 +45,16 @@ export function BrandLogo({
 }: BrandLogoProps) {
   const t = useTheme()
   const logo = getLogo(variant)
-  const xml = substituteLogoColors(logo.xml, palette ?? t.palette).replace(
-    /#7231FF/g,
-    t.atoms.bg.backgroundColor === '#FFFFFF' ? '#7231FF' : '#AA83FF',
-  )
+  const xml = substituteLogoColors(logo.xml, palette ?? t.palette)
+  // Keep the previous layout slot, fitting the final SVG without distortion.
+  const layoutRatio = variant === 'icon' ? 1 : 485.410196625 / 627.050983125
 
   return (
     <SvgXml
       {...rest}
       xml={xml}
       width={size}
-      height={boxHeight ?? (square ? size : size * logo.ratio)}
+      height={boxHeight ?? (square ? size : size * layoutRatio)}
       preserveAspectRatio="xMidYMid meet"
       color={fill}
     />

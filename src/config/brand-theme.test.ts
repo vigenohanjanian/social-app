@@ -137,12 +137,21 @@ it('uses Sevagir official V1.0 colors in both modes', () => {
   expect(dark.atoms.bg.backgroundColor).toBe('#141414')
   expect(light.atoms.text.color).toBe('#141414')
   expect(dark.atoms.text.color).toBe('#FFFFFF')
-  expect(light.atoms.text_link.color).toBe('#7231FF')
-  expect(dark.atoms.text_link.color).toBe('#AA83FF')
+  expect(light.atoms.text_link.color).toBe('#7245ED')
+  expect(dark.atoms.text_link.color).toBe('#AA8BF5')
   expect(light.palette.primary_50).toBe('#F4EEFF')
-  expect(dark.palette.primary_50).toBe('#302046')
-  expect(light.palette.primary_600).toBe('#6021E8')
-  expect(dark.palette.primary_600).toBe('#6021E8')
+  expect(dark.palette.primary_50).toBe('#312446')
+  expect(light.palette.primary_600).toBe('#6236D8')
+  expect(dark.palette.primary_600).toBe('#6236D8')
+  expect(
+    contrast(ACCENTS.purple.primary_600, '#FFFFFF'),
+  ).toBeGreaterThanOrEqual(4.5)
+  expect(
+    contrast(ACCENTS.purple.primary_700, '#FFFFFF'),
+  ).toBeGreaterThanOrEqual(4.5)
+  expect(
+    contrast(ACCENTS.purple.primary_500, '#141414'),
+  ).toBeGreaterThanOrEqual(3)
   for (const theme of [light, dark]) {
     expect(
       contrast(theme.atoms.text.color, theme.atoms.bg.backgroundColor),

@@ -29,6 +29,19 @@ jobs:
           node-version-file: package.json
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Regenerate all brand assets from final SVG
+        run: |
+          pnpm brand:gen-logo
+          pnpm brand:sync-web
+          pnpm brand:gen-raster --compose
+          cp assets/app-icons/ios_icon_default_next.png assets/app-icons/android_icon_default_next.png
+          pnpm brand:gen-assets
+          pnpm brand:gen-favicons
+          test "$(git hash-object assets/brand/mark.svg)" = 1bc7e8ac1af386250426301168dac9d371b5ecbc
+          if git grep -in '#7231ff' -- src/config src/alf src/components public/index.html bskyweb/templates/base.html assets/brand scripts/gen-brand-assets.mjs scripts/gen-raster.mjs; then
+            echo "::error::Old primary brand color remains"
+            exit 1
+          fi
       - name: Validate brand
         run: |
           pnpm brand:check
@@ -66,7 +79,7 @@ jobs:
         run: |
           curl -fsS --retry 8 --retry-delay 5 --retry-all-errors "$SITE_URL/" -o /tmp/preview.html
           grep -q '/_expo/static/' /tmp/preview.html
-          grep -qi '#7231ff' /tmp/preview.html
+          grep -qi '#7245ed' /tmp/preview.html
           curl -fsS --retry 5 --retry-all-errors "$SITE_URL/oauth-client-metadata.json" -o /tmp/preview-oauth.json
           curl -fsS https://sevagir.vigen-ohanjanyan96.workers.dev/oauth-client-metadata.json -o /tmp/prod-oauth.json
           node -e 'for(const [file,origin] of [["preview",process.env.SITE_URL],["prod","https://sevagir.vigen-ohanjanyan96.workers.dev"]]) {const m=require("/tmp/"+file+"-oauth.json"); if(m.client_id!==origin+"/oauth-client-metadata.json" || !m.redirect_uris.includes(origin+"/") || m.token_endpoint_auth_method!=="none") process.exit(1)}'

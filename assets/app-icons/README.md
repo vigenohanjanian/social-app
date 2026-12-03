@@ -1,9 +1,5 @@
-# Mu app icons
+# Sevagir app icons
 
-The app icons in this directory use Mu branding and replace the Bluesky app icons inherited from
-the upstream repository. The upstream Bluesky+ icon variants have been removed.
+Default, legacy light/dark, adaptive and TestFlight logo layers are generated from the approved Sevagir SVG and current brand palette. Run `pnpm brand:gen-logo`, `pnpm brand:gen-raster --compose`, `pnpm brand:gen-assets` and `pnpm brand:gen-favicons` to refresh.
 
-The repository's MIT software license does not itself grant rights to use Mu's name or branding
-as the identity of another product. Forks should provide their own app icons.
-
-See [`ASSETS.md`](../../ASSETS.md) for the repository's full asset licensing inventory.
+See [`ASSETS.md`](../../ASSETS.md) for the repository's asset licensing inventory.

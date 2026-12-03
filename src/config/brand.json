@@ -153,19 +153,19 @@
         "primary_975": "#0F1036"
       },
       "purple": {
-        "primary_25": "#FAF7FF",
+        "primary_25": "#FAF8FF",
         "primary_50": "#F4EEFF",
-        "primary_100": "#E8DAFF",
-        "primary_200": "#D8C4FF",
-        "primary_300": "#C5A8FF",
-        "primary_400": "#AA83FF",
-        "primary_500": "#7231FF",
-        "primary_600": "#6021E8",
-        "primary_700": "#4D1DBB",
-        "primary_800": "#302046",
-        "primary_900": "#291541",
-        "primary_950": "#211033",
-        "primary_975": "#180B25"
+        "primary_100": "#E7DEFC",
+        "primary_200": "#D7C9FA",
+        "primary_300": "#C1ACF8",
+        "primary_400": "#AA8BF5",
+        "primary_500": "#7245ED",
+        "primary_600": "#6236D8",
+        "primary_700": "#5028B9",
+        "primary_800": "#312446",
+        "primary_900": "#291C3C",
+        "primary_950": "#21162F",
+        "primary_975": "#181022"
       },
       "pink": {
         "primary_25": "#FFF5FA",

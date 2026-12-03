@@ -29,7 +29,7 @@ jobs:
           cp assets/app-icons/ios_icon_default_next.png assets/app-icons/android_icon_default_next.png
           pnpm brand:gen-assets
           pnpm brand:gen-favicons
-          pnpm exec prettier --write src/alf/themes.ts src/alf/fonts.ts src/alf/util/useColorModeTheme.ts src/alf/util/useThemesOverride.test.ts src/config/brand-theme.ts src/config/brand-theme.test.ts src/config/brand.json src/components/icons/BrandLogo.tsx src/style.css scripts/gen-brand-assets.mjs scripts/gen-brand-favicons.mjs scripts/gen-raster.mjs scripts/sync-brand-web.mjs src/lib/themes.ts
+          pnpm exec prettier --write src/alf/themes.ts src/alf/fonts.ts src/alf/util/useColorModeTheme.ts src/alf/util/useThemesOverride.test.ts src/config/brand-theme.ts src/config/brand-theme.test.ts src/config/brand.json src/components/icons/BrandLogo.tsx src/style.css scripts/gen-brand-assets.mjs scripts/gen-brand-favicons.mjs scripts/gen-raster.mjs scripts/sync-brand-web.mjs src/lib/themes.ts src/components/WelcomeModal.tsx src/components/Button.tsx
           pnpm brand:check
       - name: Commit generated assets to review branch only
         run: |

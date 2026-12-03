@@ -128,7 +128,7 @@ function compose(role, {w, h, bg, fg, scale}) {
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">` +
     `<rect width="${w}" height="${h}" fill="${bg}"/>` +
     `<svg x="${x}" y="${y}" width="${lw}" height="${lh}" viewBox="${logo.viewBox}">` +
-    paint(inner(logo.xml), {current: fg}).replace(/#7231FF/gi, fg) +
+    paint(inner(logo.xml), {current: fg}).replaceAll(A.primary_500, fg) +
     `</svg></svg>`
   )
 }
