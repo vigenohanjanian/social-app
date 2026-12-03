@@ -3,7 +3,6 @@ import {type GestureResponderEvent, type Insets, type View} from 'react-native'
 
 import {useHaptics} from '#/lib/haptics'
 import {atoms as a, useTheme} from '#/alf'
-import {iconColors} from '#/config/brand-theme'
 import {Button, type ButtonProps} from '#/components/Button'
 import {type Props as SVGIconProps} from '#/components/icons/common'
 import {Text, type TextProps} from '#/components/Typography'
@@ -37,22 +36,16 @@ export function PostControlButton({
 }) {
   const t = useTheme()
   const haptics = useHaptics()
-  const icons = iconColors(t.name)
 
   const ctx = useMemo(
     () => ({
       big,
       active,
       color: {
-        color:
-          activeColor && active
-            ? activeColor === t.palette.primary_500
-              ? icons.active
-              : activeColor
-            : icons.inactive,
+        color: activeColor && active ? activeColor : t.palette.contrast_500,
       },
     }),
-    [big, active, activeColor, t.palette.primary_500, icons],
+    [big, active, activeColor, t.palette.contrast_500],
   )
 
   const style = useMemo(
@@ -131,13 +124,12 @@ export function PostControlButtonIcon({
 }
 
 export function PostControlButtonText({style, ...props}: TextProps) {
-  const {big, active} = useContext(PostControlContext)
-  const t = useTheme()
+  const {big, active, color} = useContext(PostControlContext)
 
   return (
     <Text
       style={[
-        {color: iconColors(t.name).inactive},
+        color,
         a.user_select_none,
         big ? a.text_md : a.text_sm,
         active && a.font_semi_bold,
