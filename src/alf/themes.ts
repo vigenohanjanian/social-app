@@ -1,18 +1,66 @@
-import {createThemes} from '@bsky.app/alf'
+import {createThemes, type Theme} from '@bsky.app/alf'
 
 // Eurosky fork: palette is overridden in src/config/brand-theme.ts. This is
 // one of only two upstream files that redirect into that module.
 import {
   type AccentKey,
-  BRAND_PALETTE,
-  BRAND_SUBDUED_PALETTE,
+  ACCENTS,
   buildPalettes,
+  DEFAULT_ACCENT,
 } from '#/config/brand-theme'
 
-const DEFAULT_THEMES = createThemes({
-  defaultPalette: BRAND_PALETTE,
-  subduedPalette: BRAND_SUBDUED_PALETTE,
-})
+// ALF's dark inversion swaps ramp stops. Keep Sevagir's semantic colors
+// explicit where the design specifies different light and dark roles.
+function brandTheme(theme: Theme, dark: boolean, accent: AccentKey): Theme {
+  if (accent !== DEFAULT_ACCENT) return theme
+  const {palette, atoms} = theme
+  const brandAccent = ACCENTS[accent]
+  const text = dark ? '#FFFFFF' : '#141414'
+  const secondary = dark ? '#A5A1AE' : '#666370'
+  const border = dark ? '#34313C' : '#E5E2EB'
+  const surface = dark ? '#1E1C24' : '#FAF9FC'
+  return {
+    ...theme,
+    palette: {
+      ...palette,
+      contrast_25: surface,
+      contrast_50: surface,
+      contrast_100: border,
+      contrast_700: secondary,
+      ...(dark
+        ? {
+            primary_400: brandAccent.primary_400,
+            primary_600: brandAccent.primary_600,
+            primary_50: brandAccent.primary_800,
+          }
+        : {}),
+    },
+    atoms: {
+      ...atoms,
+      text: {...atoms.text, color: text},
+      text_link: {
+        ...atoms.text_link,
+        color: dark ? brandAccent.primary_400 : brandAccent.primary_500,
+      },
+      bg_contrast_50: {backgroundColor: surface},
+      border_contrast_low: {borderColor: border},
+      border_contrast_medium: {borderColor: border},
+    },
+  }
+}
+
+function createBrandThemes(accent: AccentKey) {
+  const {default: defaultPalette, subdued: subduedPalette} =
+    buildPalettes(accent)
+  const t = createThemes({defaultPalette, subduedPalette})
+  return {
+    light: brandTheme(t.light, false, accent),
+    dark: brandTheme(t.dark, true, accent),
+    dim: brandTheme(t.dim, true, accent),
+  }
+}
+
+const DEFAULT_THEMES = createBrandThemes(DEFAULT_ACCENT)
 
 export const themes = {
   lightPalette: DEFAULT_THEMES.light.palette,
@@ -30,9 +78,7 @@ export const themes = {
  * above is the DEFAULT_ACCENT build.
  */
 export function buildThemes(accent: AccentKey): typeof themes {
-  const {default: defaultPalette, subdued: subduedPalette} =
-    buildPalettes(accent)
-  const t = createThemes({defaultPalette, subduedPalette})
+  const t = createBrandThemes(accent)
   return {
     lightPalette: t.light.palette,
     darkPalette: t.dark.palette,

@@ -30,6 +30,7 @@ import {useCloseAllActiveElements} from '#/state/util'
 import {UserAvatar} from '#/view/com/util/UserAvatar'
 import {Logotype} from '#/view/icons/Logotype'
 import {atoms as a, useTheme} from '#/alf'
+import {iconColors} from '#/config/brand-theme'
 import {Button, ButtonText} from '#/components/Button'
 import {useDialogControl} from '#/components/Dialog'
 import {SwitchAccountDialog} from '#/components/dialogs/SwitchAccount'
@@ -184,12 +185,20 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                 isAtHome ? (
                   <HomeFilled
                     width={iconWidth + 1}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.homeIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).active},
+                      styles.homeIcon,
+                    ]}
                   />
                 ) : (
                   <Home
                     width={iconWidth + 1}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.homeIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).inactive},
+                      styles.homeIcon,
+                    ]}
                   />
                 )
               }
@@ -204,13 +213,21 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                 isAtSearch ? (
                   <MagnifyingGlassFilled
                     width={iconWidth + 2}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.searchIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).active},
+                      styles.searchIcon,
+                    ]}
                   />
                 ) : (
                   <MagnifyingGlass
                     testID="bottomBarSearchBtn"
                     width={iconWidth + 2}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.searchIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).inactive},
+                      styles.searchIcon,
+                    ]}
                   />
                 )
               }
@@ -225,12 +242,20 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                 isAtMessages ? (
                   <MessageFilled
                     width={iconWidth - 1}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.feedsIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).active},
+                      styles.feedsIcon,
+                    ]}
                   />
                 ) : (
                   <Message
                     width={iconWidth - 1}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.feedsIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).inactive},
+                      styles.feedsIcon,
+                    ]}
                   />
                 )
               }
@@ -266,12 +291,20 @@ export function BottomBar({navigation}: BottomTabBarProps) {
                 isAtNotifications ? (
                   <BellFilled
                     width={iconWidth}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.bellIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).active},
+                      styles.bellIcon,
+                    ]}
                   />
                 ) : (
                   <Bell
                     width={iconWidth}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.bellIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {color: iconColors(t.name).inactive},
+                      styles.bellIcon,
+                    ]}
                   />
                 )
               }

@@ -5,7 +5,7 @@ import {type Device, device} from '#/storage'
 
 export type MutableTextStyle = {-readonly [K in keyof TextStyle]: TextStyle[K]}
 
-const WEB_FONT_FAMILIES = `AmskyArmenianFallback, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"`
+const WEB_FONT_FAMILIES = `"Noto Sans Armenian", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"`
 
 /**
  * Monospace family for rendered code (code blocks, inline code, fenced blocks).
@@ -88,21 +88,15 @@ export function applyFonts(
       delete style.fontWeight
       delete style.fontStyle
     } else {
-      // Amsky's web typeface supports Armenian natively. Preserve native
-      // typography and explicit partner overrides until the native rebrand.
+      // Inter covers Latin/Cyrillic; the Unicode-scoped Armenian face is
+      // in the web fallback stack. Keep explicit partner overrides.
       const themeFont = IS_WEB
-        ? process.env.EXPO_PUBLIC_THEME_FONT_FAMILY || 'AmskyNotoSansArmenian'
+        ? process.env.EXPO_PUBLIC_THEME_FONT_FAMILY || 'InterVariable'
         : 'InterVariable'
       style.fontFamily = themeFont
 
       if (style.fontStyle === 'italic' && themeFont === 'InterVariable') {
         style.fontFamily += 'Italic'
-      }
-      if (IS_WEB && themeFont === 'AmskyNotoSansArmenian') {
-        style.fontFamily +=
-          style.fontStyle === 'italic'
-            ? ', InterVariableItalic'
-            : ', InterVariable'
       }
     }
 

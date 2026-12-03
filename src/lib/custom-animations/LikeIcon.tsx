@@ -6,6 +6,7 @@ import Animated, {
 } from 'react-native-reanimated'
 
 import {useTheme} from '#/alf'
+import {iconColors} from '#/config/brand-theme'
 import {
   Heart2_Filled_Stroke2_Corner0_Rounded as HeartIconFilled,
   Heart2_Stroke2_Corner0_Rounded as HeartIconOutline,
@@ -89,7 +90,10 @@ export function AnimatedLikeIcon({
           </Animated.View>
         ) : (
           <HeartIconOutline
-            style={[{color: t.palette.contrast_500}, {pointerEvents: 'none'}]}
+            style={[
+              {color: iconColors(t.name).inactive},
+              {pointerEvents: 'none'},
+            ]}
             width={size}
           />
         )}

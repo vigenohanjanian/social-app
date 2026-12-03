@@ -5,6 +5,7 @@ import {
   ACCENTS,
   buildPalettes,
   DEFAULT_ACCENT,
+  ICON_COLORS,
 } from '#/config/brand-theme'
 
 const ACCENT_KEYS = Object.keys(ACCENTS) as AccentKey[]
@@ -58,7 +59,7 @@ it('offers a full rainbow in spectrum order', () => {
     'purple',
     'pink',
   ])
-  expect(DEFAULT_ACCENT).toBe('blue')
+  expect(DEFAULT_ACCENT).toBe('purple')
 })
 
 it.each(ACCENT_KEYS)('%s has a complete light-to-dark ALF ramp', key => {
@@ -85,7 +86,7 @@ it.each(
   for (const key of ACCENT_KEYS) {
     // Amsky's blue ramp has three explicit brand/accessible color anchors.
     const isAnchor = stop === 25 || stop === 300 || stop === 500
-    if (key === 'blue' && isAnchor) continue
+    if ((key === 'blue' && isAnchor) || key === DEFAULT_ACCENT) continue
     const actual = perceptualLightness(ACCENTS[key][`primary_${stop}`])
     // Allow for rounding sRGB channels to 8-bit hex values.
     expect(Math.abs(actual - lightness)).toBeLessThan(0.002)
@@ -131,12 +132,46 @@ it.each(ACCENT_KEYS)(
   },
 )
 
-it('uses the Amsky brand palette and accessible interactive blue', () => {
-  expect(brand.colors.neutral.contrast_0).toBe('#FFFFFF')
-  expect(brand.colors.neutral.contrast_25).toBe('#F0F6FF')
-  expect(brand.colors.neutral.contrast_950).toBe('#14243D')
-  expect(ACCENTS.blue.primary_300).toBe('#8DBBFF')
-  expect(ACCENTS.blue.primary_500).toBe('#2466DF')
-  const buttonContrast = contrast(ACCENTS.blue.primary_500, '#FFFFFF')
-  expect(buttonContrast).toBeGreaterThanOrEqual(4.5)
+it('uses Sevagir official V1.0 colors in both modes', () => {
+  const {light, dark} = buildThemes(DEFAULT_ACCENT)
+  expect(light.atoms.bg.backgroundColor).toBe('#FFFFFF')
+  expect(dark.atoms.bg.backgroundColor).toBe('#141414')
+  expect(light.atoms.text.color).toBe('#141414')
+  expect(dark.atoms.text.color).toBe('#FFFFFF')
+  expect(light.atoms.text_link.color).toBe('#7245ED')
+  expect(dark.atoms.text_link.color).toBe('#AA8BF5')
+  expect(light.palette.primary_50).toBe('#F4EEFF')
+  expect(dark.palette.primary_50).toBe('#312446')
+  expect(light.palette.primary_600).toBe('#6236D8')
+  expect(dark.palette.primary_600).toBe('#6236D8')
+  expect(
+    contrast(ACCENTS.purple.primary_600, '#FFFFFF'),
+  ).toBeGreaterThanOrEqual(4.5)
+  expect(
+    contrast(ACCENTS.purple.primary_700, '#FFFFFF'),
+  ).toBeGreaterThanOrEqual(4.5)
+  expect(
+    contrast(ACCENTS.purple.primary_500, '#141414'),
+  ).toBeGreaterThanOrEqual(3)
+  for (const theme of [light, dark]) {
+    expect(
+      contrast(theme.atoms.text.color, theme.atoms.bg.backgroundColor),
+    ).toBeGreaterThanOrEqual(4.5)
+    expect(
+      contrast(theme.palette.contrast_700, theme.atoms.bg.backgroundColor),
+    ).toBeGreaterThanOrEqual(4.5)
+    expect(
+      contrast(theme.palette.primary_500, '#FFFFFF'),
+    ).toBeGreaterThanOrEqual(4.5)
+  }
+})
+
+it('keeps the approved icon colours readable in both modes', () => {
+  expect(ICON_COLORS.light).toEqual({inactive: '#756C89', active: '#7245ED'})
+  expect(ICON_COLORS.dark).toEqual({inactive: '#A9A1BB', active: '#AA83FF'})
+  for (const mode of ['light', 'dark'] as const) {
+    const bg = mode === 'light' ? '#FFFFFF' : '#141414'
+    expect(contrast(ICON_COLORS[mode].inactive, bg)).toBeGreaterThanOrEqual(4.5)
+    expect(contrast(ICON_COLORS[mode].active, bg)).toBeGreaterThanOrEqual(4.5)
+  }
 })

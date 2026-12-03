@@ -89,7 +89,7 @@ function composeLogo({w, h, role, background, foreground, scale}) {
     background +
     `<svg x="${x}" y="${y}" width="${logoWidth}" height="${logoHeight}" viewBox="${logo.viewBox}">` +
     // A fixed-color Sevagir mark needs a contrasting variant on blue cards.
-    markup.replace(/fill="#2466DF"/gi, fill) +
+    markup.replaceAll(`fill="${A.primary_500}"`, fill) +
     '</svg></svg>'
   )
 }
@@ -128,8 +128,8 @@ const gradientSocialCard = renderPng(
     h: 630,
     role: ['lockup', 'wordmark', 'mark'],
     background:
-      '<defs><linearGradient id="brand-gradient" x1="0" y1="0" x2="1" y2="1">' +
-      `<stop offset="0" stop-color="${A.primary_700}"/>` +
+      '<defs><linearGradient id="brand-gradient" x1="0" y1="1" x2="1" y2="0">' +
+      `<stop offset="0" stop-color="${A.primary_500}"/>` +
       `<stop offset="1" stop-color="${A.primary_400}"/>` +
       '</linearGradient></defs>' +
       '<rect width="1200" height="630" fill="url(#brand-gradient)"/>',
@@ -157,6 +157,53 @@ const targets = new Map([
   ['bskyweb/static/social-card-default.png', socialCard],
   ['bskyweb/static/social-card-default-gradient.png', gradientSocialCard],
 ])
+
+// Keep existing native icon canvases; regenerate only their artwork.
+function nativeIcon(relativePath, foreground, background, scale) {
+  const previous = fs.readFileSync(path.join(ROOT, relativePath))
+  const w = previous.readUInt32BE(16)
+  const h = previous.readUInt32BE(20)
+  const image = renderPng(
+    composeLogo({
+      w,
+      h,
+      role: ['mark'],
+      background: background
+        ? `<rect width="${w}" height="${h}" fill="${background}"/>`
+        : '',
+      foreground,
+      scale,
+    }),
+  )
+  targets.set(relativePath, image)
+}
+
+for (const role of ['default', 'testflight']) {
+  nativeIcon(
+    `assets/app-icons/ios_icon_${role}.icon/Assets/iOS transparent.png`,
+    A.primary_500,
+    null,
+    0.75,
+  )
+}
+for (const platform of ['ios', 'android']) {
+  nativeIcon(
+    `assets/app-icons/${platform}_icon_legacy_light.png`,
+    A.primary_500,
+    N.contrast_0,
+    0.75,
+  )
+  nativeIcon(
+    `assets/app-icons/${platform}_icon_legacy_dark.png`,
+    A.primary_400,
+    N.contrast_1000,
+    0.75,
+  )
+}
+// Android's adaptive foreground sits on the existing primary-colored tile.
+nativeIcon('assets/icon-android-foreground.png', N.contrast_0, null, 0.55)
+nativeIcon('assets/icon-android-monochrome.png', N.contrast_1000, null, 0.55)
+nativeIcon('assets/icon-android-notification.png', N.contrast_0, null, 0.8)
 
 const drift = []
 for (const [relativePath, next] of targets) {

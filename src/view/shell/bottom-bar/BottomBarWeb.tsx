@@ -22,9 +22,11 @@ import {useShellLayout} from '#/state/shell/shell-layout'
 import {useCloseAllActiveElements} from '#/state/util'
 import {Link} from '#/view/com/util/Link'
 import {UserAvatar} from '#/view/com/util/UserAvatar'
+import {Logo} from '#/view/icons/Logo'
 import {Logotype} from '#/view/icons/Logotype'
 import {atoms as a, useTheme} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
+import {iconColors} from '#/config/brand-theme'
 import {useDialogControl} from '#/components/Dialog'
 import {SwitchAccountDialog} from '#/components/dialogs/SwitchAccount'
 import {
@@ -127,7 +129,15 @@ export function BottomBarWeb() {
                   <Icon
                     aria-hidden={true}
                     width={iconWidth + 1}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.homeIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {
+                        color: isActive
+                          ? iconColors(t.name).active
+                          : iconColors(t.name).inactive,
+                      },
+                      styles.homeIcon,
+                    ]}
                   />
                 )
               }}
@@ -139,7 +149,15 @@ export function BottomBarWeb() {
                   <Icon
                     aria-hidden={true}
                     width={iconWidth + 2}
-                    style={[styles.ctrlIcon, t.atoms.text, styles.searchIcon]}
+                    style={[
+                      styles.ctrlIcon,
+                      {
+                        color: isActive
+                          ? iconColors(t.name).active
+                          : iconColors(t.name).inactive,
+                      },
+                      styles.searchIcon,
+                    ]}
                   />
                 )
               }}
@@ -167,7 +185,11 @@ export function BottomBarWeb() {
                         width={iconWidth - 1}
                         style={[
                           styles.ctrlIcon,
-                          t.atoms.text,
+                          {
+                            color: isActive
+                              ? iconColors(t.name).active
+                              : iconColors(t.name).inactive,
+                          },
                           styles.messagesIcon,
                         ]}
                       />
@@ -185,7 +207,15 @@ export function BottomBarWeb() {
                       <Icon
                         aria-hidden={true}
                         width={iconWidth}
-                        style={[styles.ctrlIcon, t.atoms.text, styles.bellIcon]}
+                        style={[
+                          styles.ctrlIcon,
+                          {
+                            color: isActive
+                              ? iconColors(t.name).active
+                              : iconColors(t.name).inactive,
+                          },
+                          styles.bellIcon,
+                        ]}
                       />
                     )
                   }}
@@ -248,8 +278,9 @@ export function BottomBarWeb() {
                 },
               ]}>
               <View style={[a.flex_row, a.align_center, a.gap_md]}>
+                <Logo width={32} />
                 <View style={{paddingTop: 4}}>
-                  <Logotype width={44} fill={t.atoms.text.color} />
+                  <Logotype width={80} fill={t.atoms.text.color} />
                 </View>
               </View>
 

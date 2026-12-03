@@ -162,10 +162,10 @@ export const BRAND_SUBDUED_PALETTE: Palette = defaultPalettes.subdued
 export const BRAND_GRADIENTS = {
   primary: {
     values: [
-      [0, '#8DBBFF'],
-      [1, '#3478F6'],
+      [0, ACCENTS.purple.primary_500],
+      [1, ACCENTS.purple.primary_400],
     ],
-    hover_value: '#2466DF',
+    hover_value: ACCENTS.purple.primary_600,
   },
   sky: {
     values: [
@@ -220,3 +220,32 @@ export const BRAND_GRADIENTS = {
     hover_value: '#F2571F',
   },
 } as const
+
+/** Semantic UI icon colours, independent of the text and surface ramps. */
+export const ICON_COLORS = {
+  light: {inactive: '#756C89', active: '#7245ED'},
+  dark: {inactive: '#A9A1BB', active: '#AA83FF'},
+} as const
+
+export function iconColors(mode: string) {
+  return mode === 'light' ? ICON_COLORS.light : ICON_COLORS.dark
+}
+
+/** Preserve semantic/action paints and explicit inverted colours. */
+export function resolveIconColor(
+  mode: string,
+  palette: Palette,
+  color?: unknown,
+): string | undefined {
+  const colors = iconColors(mode)
+  if (typeof color !== 'string') return undefined
+  if (color === palette.primary_500 || color === palette.primary_400)
+    return colors.active
+  if (
+    [palette.contrast_500, palette.contrast_600, palette.contrast_700].includes(
+      color,
+    )
+  )
+    return colors.inactive
+  return color
+}

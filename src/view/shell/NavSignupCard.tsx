@@ -6,7 +6,7 @@ import {Trans} from '@lingui/react/macro'
 
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {useCloseAllActiveElements} from '#/state/util'
-import {LogoHero} from '#/view/icons/LogoHero'
+import {Logo} from '#/view/icons/Logo'
 import {atoms as a} from '#/alf'
 import {AppLanguageDropdown} from '#/components/AppLanguageDropdown'
 import {Button, ButtonText} from '#/components/Button'
@@ -33,7 +33,7 @@ let NavSignupCard = ({}: {}): React.ReactNode => {
   return (
     <View style={[{maxWidth: 245}]}>
       <Link to="/" label={`${BRAND.name} - Home`}>
-        <LogoHero width={56} />
+        <Logo width={32} />
       </Link>
 
       <View style={[a.pt_lg]}>

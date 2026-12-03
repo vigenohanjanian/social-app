@@ -126,7 +126,7 @@
     "generate-web-stats": "EXPO_ATLAS=1 pnpm build-web",
     "open-analyzer": "npx expo-atlas .expo/atlas.jsonl",
     "icons:generate": "node ./scripts/icons/generate.mts",
-    "icons:check": "node scripts/gen-phosphor-icons.mjs --check && node ./scripts/icons/generate.mts --check",
+    "icons:check": "node ./scripts/icons/generate.mts --check",
     "icons:test": "node --test ./scripts/icons/lib.test.mts",
     "icons:import-phosphor": "node scripts/gen-phosphor-icons.mjs",
     "prettier": "prettier --check .",

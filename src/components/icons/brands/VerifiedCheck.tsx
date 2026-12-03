@@ -5,18 +5,20 @@ import {createSVG} from '../TEMPLATE'
 export const VerifiedCheck = createSVG({
   elements: [
     {
+      fill: 'currentColor',
+      stroke: 'none',
+      type: 'circle',
+      cx: 12,
+      cy: 12,
+      r: 11.5,
+    },
+    {
       fill: '#fff',
       stroke: 'none',
       type: 'path',
-      d: 'M6 12a6 6 0 1 0 12 0 6 6 0 1 0-12 0Z',
+      d: 'M17.659 8.175a1.36 1.36 0 0 1 0 1.925l-6.224 6.223a1.36 1.36 0 0 1-1.925 0L6.4 13.212a1.361 1.361 0 0 1 1.925-1.925l2.149 2.148 5.26-5.26a1.36 1.36 0 0 1 1.925 0Z',
       fillRule: 'evenodd',
-    },
-    {
-      fill: 'currentColor',
-      stroke: 'none',
-      type: 'path',
-      d: 'M12 2.25A9.75 9.75 0 1 0 21.75 12 9.76 9.76 0 0 0 12 2.25Zm4.28 8.03-5.25 5.25a.75.75 0 0 1-1.06 0l-2.25-2.25a.75.75 0 0 1 1.06-1.06l1.72 1.72 4.72-4.72a.75.75 0 0 1 1.06 1.06Z',
-      fillRule: 'evenodd',
+      clipRule: 'evenodd',
     },
   ],
   viewBox: '0 0 24 24',
