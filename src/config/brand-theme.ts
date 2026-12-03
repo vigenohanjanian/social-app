@@ -81,8 +81,9 @@ type PrimaryRamp = Pick<
 >
 
 /**
- * NEUTRAL (contrast_ ramp). contrast_0 stays pure white; contrast_25 is the mu
- * base off-white; contrast_950 = ink.
+ * NEUTRAL: preserve ALF's original stop order and OKLCH lightness; rotate
+ * neutral hue toward the Sevagir violet-gray reference and reduce chroma.
+ * contrast_0 stays white and contrast_1000 is anchored to Sevagir ink.
  *
  * !! SYNC: ALF derives the page background from this ramp (light = contrast_0,
  * dark = contrast_1000, dim = subdued contrast_1000). The static <style> blocks
@@ -96,8 +97,7 @@ const sevagirNeutral = brandColors.neutral
 /**
  * Subdued variant for the `dim` theme. ALF builds `dim` from
  * invertPalette(SUBDUED), so its background is this ramp's contrast_1000. The
- * deep end is lifted to a soft-black (#1A1A1A) instead of pure #000000 - that
- * lift is the entire reason `dim` looks softer than `dark`.
+ * subdued ramp is derived separately from the original ALF subdued palette.
  */
 const sevagirNeutralSubdued: ContrastRamp = {
   ...sevagirNeutral,
@@ -156,7 +156,8 @@ export const BRAND_PALETTE: Palette = defaultPalettes.default
 export const BRAND_SUBDUED_PALETTE: Palette = defaultPalettes.subdued
 
 /**
- * Gradient overrides for `src/alf/tokens.ts`. Mostly decorative (avatar
+ * Brand gradient definitions. Only the primary gradient replaces ALF in
+ * src/alf/tokens.ts; named upstream gradients remain unchanged. Mostly decorative (avatar
  * fallbacks, occasional accent fills). The `primary` gradient is pink to
  * match the selected accent; the named gradients each stay within a single
  * brand family (pink / blue / orange) per the "don't mix colours" rule, while
@@ -225,32 +226,3 @@ export const BRAND_GRADIENTS = {
     hover_value: '#F2571F',
   },
 } as const
-
-/** Semantic UI icon colours, independent of the text and surface ramps. */
-export const ICON_COLORS = {
-  light: {inactive: '#756C89', active: '#7245ED'},
-  dark: {inactive: '#A9A1BB', active: '#AA83FF'},
-} as const
-
-export function iconColors(mode: string) {
-  return mode === 'light' ? ICON_COLORS.light : ICON_COLORS.dark
-}
-
-/** Preserve semantic/action paints and explicit inverted colours. */
-export function resolveIconColor(
-  mode: string,
-  palette: Palette,
-  color?: unknown,
-): string | undefined {
-  const colors = iconColors(mode)
-  if (typeof color !== 'string') return undefined
-  if (color === palette.primary_500 || color === palette.primary_400)
-    return colors.active
-  if (
-    [palette.contrast_500, palette.contrast_600, palette.contrast_700].includes(
-      color,
-    )
-  )
-    return colors.inactive
-  return color
-}
