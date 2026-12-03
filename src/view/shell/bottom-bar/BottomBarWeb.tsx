@@ -26,7 +26,6 @@ import {Logo} from '#/view/icons/Logo'
 import {Logotype} from '#/view/icons/Logotype'
 import {atoms as a, useTheme} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
-import {iconColors} from '#/config/brand-theme'
 import {useDialogControl} from '#/components/Dialog'
 import {SwitchAccountDialog} from '#/components/dialogs/SwitchAccount'
 import {
@@ -131,11 +130,7 @@ export function BottomBarWeb() {
                     width={iconWidth + 1}
                     style={[
                       styles.ctrlIcon,
-                      {
-                        color: isActive
-                          ? iconColors(t.name).active
-                          : iconColors(t.name).inactive,
-                      },
+                      t.atoms.text,
                       styles.homeIcon,
                     ]}
                   />
@@ -151,11 +146,7 @@ export function BottomBarWeb() {
                     width={iconWidth + 2}
                     style={[
                       styles.ctrlIcon,
-                      {
-                        color: isActive
-                          ? iconColors(t.name).active
-                          : iconColors(t.name).inactive,
-                      },
+                      t.atoms.text,
                       styles.searchIcon,
                     ]}
                   />
@@ -185,11 +176,7 @@ export function BottomBarWeb() {
                         width={iconWidth - 1}
                         style={[
                           styles.ctrlIcon,
-                          {
-                            color: isActive
-                              ? iconColors(t.name).active
-                              : iconColors(t.name).inactive,
-                          },
+                          t.atoms.text,
                           styles.messagesIcon,
                         ]}
                       />
@@ -209,11 +196,7 @@ export function BottomBarWeb() {
                         width={iconWidth}
                         style={[
                           styles.ctrlIcon,
-                          {
-                            color: isActive
-                              ? iconColors(t.name).active
-                              : iconColors(t.name).inactive,
-                          },
+                          t.atoms.text,
                           styles.bellIcon,
                         ]}
                       />
