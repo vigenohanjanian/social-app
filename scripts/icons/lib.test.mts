@@ -266,10 +266,10 @@ test('verification marks keep white ticks on light, dark, and dim backgrounds', 
     assert.doesNotMatch(source, /\btransform=/, `${name} must bake transforms before component codegen`)
     assert.deepEqual(
       glyphmap.i[name][1].map(([, color]) => color),
-      ['#fff', 'currentColor'],
+      ['currentColor', '#fff'],
       `${name} must preserve the white tick in its native font layers`,
     )
-    for (const background of ['#FFFFFF', '#000000', '#1A1A1A']) {
+    for (const background of ['#FFFFFF', '#141414', '#1E1B22']) {
       const svg = source.replaceAll('currentColor', '#BB2D8C').replace(
         /(<svg[^>]*>)/,
         `$1<rect width="24" height="24" fill="${background}"/>`,
